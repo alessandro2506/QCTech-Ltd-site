@@ -804,6 +804,70 @@ body {
   transition: transform 0.3s ease;
 }
 
+/* Home: progetti, carosello a scorrimento solo su mobile */
+.carousel-dots {
+  display: none;
+}
+
+@media (max-width: 639.98px) {
+  .home-carousel {
+    display: flex;
+    gap: 12px;
+    margin-inline: -16px;
+    overflow-x: auto;
+    padding: 4px 16px 10px;
+    scroll-padding-inline: 16px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .home-carousel::-webkit-scrollbar {
+    display: none;
+  }
+
+  .home-carousel > li {
+    flex: 0 0 80%;
+    scroll-snap-align: start;
+  }
+
+  .carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    margin-top: 4px;
+  }
+
+  .carousel-dot {
+    position: relative;
+    width: 24px;
+    height: 24px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .carousel-dot::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--light-border);
+    transform: translate(-50%, -50%);
+    transition:
+      width 0.25s,
+      background-color 0.25s;
+  }
+
+  .carousel-dot[aria-current="true"]::after {
+    width: 22px;
+    background: var(--light-primary);
+  }
+}
+
 /* Home: servizi in un unico riquadro a schede */
 .svt {
   display: grid;
