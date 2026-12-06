@@ -816,28 +816,21 @@ body {
 }
 
 .svt-list {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
-  overflow-x: auto;
   padding: 12px;
   border-bottom: 1px solid var(--light-border);
   background: var(--light-surface);
-  scroll-snap-type: x proximity;
-  scrollbar-width: none;
-}
-
-.svt-list::-webkit-scrollbar {
-  display: none;
 }
 
 .svt-tab {
   --svc-tint: #1e6fdb;
   display: flex;
-  flex: none;
+  min-width: 0;
   flex-direction: column;
   align-items: flex-start;
   gap: 2px;
-  scroll-snap-align: start;
   border: 1px solid var(--light-border);
   border-radius: 14px;
   background: #fff;
@@ -870,14 +863,16 @@ body {
   font-weight: 700;
   line-height: 1.25;
   color: var(--light-text);
-  white-space: nowrap;
 }
 
 .svt-tab-price {
   font-size: 12px;
   line-height: 1.3;
   color: var(--light-text-muted);
-  white-space: nowrap;
+}
+
+.svt-tab:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
 }
 
 .svt-tab[aria-selected="true"] .svt-tab-price {
@@ -959,8 +954,8 @@ body {
   }
 
   .svt-list {
+    display: flex;
     flex-direction: column;
-    overflow: visible;
     padding: 16px;
     border-right: 1px solid var(--light-border);
     border-bottom: 0;
@@ -977,11 +972,6 @@ body {
 
   .svt-tab-name {
     font-size: 15px;
-    white-space: normal;
-  }
-
-  .svt-tab-price {
-    white-space: normal;
   }
 
   .svt-stage {
