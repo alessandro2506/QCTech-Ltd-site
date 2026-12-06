@@ -80,18 +80,21 @@ export function HomeProductTabs({
         ))}
       </div>
 
-      {items.map((item, index) => (
-        <div
-          key={item.id}
-          id={`svp-panel-${item.id}`}
-          role="tabpanel"
-          aria-labelledby={`svp-tab-${item.id}`}
-          hidden={active !== index}
-          className="svp-panel"
-        >
-          {item.content}
-        </div>
-      ))}
+      <div className="svp-stage">
+        {items.map((item, index) => (
+          <div
+            key={item.id}
+            id={`svp-panel-${item.id}`}
+            role="tabpanel"
+            aria-labelledby={`svp-tab-${item.id}`}
+            data-state={active === index ? "active" : "inactive"}
+            inert={active !== index}
+            className="svp-panel"
+          >
+            {item.content}
+          </div>
+        ))}
+      </div>
     </div>
   );
 }
