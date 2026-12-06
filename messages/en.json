@@ -967,6 +967,17 @@
         "Professional practices"
       ]
     },
+    "demo": {
+      "greeting": "Hi, I'm Quantis, your personal assistant.",
+      "user": "Do you have a quiet room for two nights this weekend?",
+      "steps": [
+        "Reading your question",
+        "Checking the approved content",
+        "Writing the answer"
+      ],
+      "answer": "Yes, the Garden Room faces the quiet side of the hotel. Shall I prepare a booking request for you?",
+      "example": "Example with sample content"
+    },
     "notes": "Minimum term 6 months. Visitors are told an AI is answering. Integrations with ERP, catalogue, CRM or booking systems are quoted separately. Client name and logo customisation £600 one-off.",
     "finalCta": "Request a quote"
   },

@@ -1,7 +1,7 @@
-import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import { QuantisOpenButton } from "@/components/quantis-open-button";
+import { QuantisPaDemo } from "@/components/quantis-pa-demo";
 
 type Plan = {
   name: string;
@@ -41,24 +41,8 @@ export async function QuantisPaPage() {
               />
             </div>
           </div>
-          <div className="mx-auto">
-            <div className="hero-quantis-halo">
-              <div className="quantis-float quantis-float--hero" data-state="idle" data-ai-state="idle" aria-hidden>
-                <span className="quantis-float-core">
-                  <span className="quantis-float-stars" />
-                  <span className="quantis-float-mark">
-                    <Image
-                      src="/quantis/quantis-mark-512.webp"
-                      alt=""
-                      width={512}
-                      height={512}
-                      sizes="(min-width: 1280px) 300px, 240px"
-                      draggable={false}
-                    />
-                  </span>
-                </span>
-              </div>
-            </div>
+          <div className="mx-auto w-full">
+            <QuantisPaDemo />
           </div>
         </div>
       </section>

@@ -967,6 +967,17 @@
         "Studi professionali"
       ]
     },
+    "demo": {
+      "greeting": "Ciao, sono Quantis, il tuo Assistente Personale.",
+      "user": "Avete una camera tranquilla per due notti nel weekend?",
+      "steps": [
+        "Leggo la tua domanda",
+        "Cerco nei contenuti approvati",
+        "Scrivo la risposta"
+      ],
+      "answer": "Sì, la camera Giardino affaccia sul lato più tranquillo dell'hotel. Vuoi che prepari una richiesta di prenotazione?",
+      "example": "Esempio con contenuti di prova"
+    },
     "notes": "Durata minima 6 mesi. Il visitatore è informato che risponde un'AI. Integrazioni con gestionale, catalogo, CRM o prenotazioni quotate a parte. Personalizzazione con nome e logo del cliente €700 una tantum.",
     "finalCta": "Richiedi un preventivo"
   },
