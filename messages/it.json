@@ -896,6 +896,80 @@
       "button": "Contattaci →"
     }
   },
+  "quantisPa": {
+    "meta": {
+      "title": "Q.U.A.N.T.I.S P.A. assistente AI per il tuo sito",
+      "description": "Un assistente AI che risponde dai contenuti che approvi e accompagna i visitatori a contatti, prenotazione o acquisto."
+    },
+    "hero": {
+      "title": "Q.U.A.N.T.I.S P.A., l'assistente AI per il tuo sito",
+      "subtitle": "Risponde dai contenuti che approvi, capisce cosa cerca il visitatore e lo accompagna al modulo contatti, alla prenotazione o all'acquisto.",
+      "ctaPrimary": "Richiedi un preventivo",
+      "ctaSecondary": "Provalo su questo sito"
+    },
+    "how": {
+      "title": "Come funziona",
+      "steps": [
+        {
+          "title": "I tuoi contenuti",
+          "body": "Risponde solo da FAQ, servizi e pagine approvate da te, nella lingua del visitatore."
+        },
+        {
+          "title": "Ascolta e consiglia",
+          "body": "Capisce l'esigenza e indica il servizio o prodotto adatto."
+        },
+        {
+          "title": "Porta all'azione",
+          "body": "Bozza di richiesta precompilata nel modulo, prenotazione o acquisto."
+        }
+      ]
+    },
+    "plans": {
+      "title": "Quattro livelli",
+      "billing": "Setup una tantum + canone mensile",
+      "items": [
+        {
+          "name": "P.A. FAQ",
+          "price": "da €95/mese",
+          "setup": "Setup da €1.100",
+          "conversations": "Fino a 1.000 conversazioni/mese",
+          "body": "Risponde da FAQ, servizi e pagine approvate."
+        },
+        {
+          "name": "P.A. Consulente",
+          "price": "da €175/mese",
+          "setup": "Setup da €2.250",
+          "conversations": "Fino a 2.500 conv./mese",
+          "body": "Tutto FAQ + ascolto dell'esigenza, consiglio, bozza richiesta precompilata, eventi di conversione."
+        },
+        {
+          "name": "P.A. Commesso e-commerce",
+          "price": "da €295/mese",
+          "setup": "Setup da €4.200",
+          "conversations": "Fino a 5.000 conv./mese",
+          "body": "Tutto Consulente + abbinamenti in base a prodotto e carrello, confronto prodotti, senza integrazione al gestionale."
+        },
+        {
+          "name": "P.A. Concierge",
+          "price": "da €355/mese",
+          "setup": "Setup da €5.300",
+          "conversations": "Fino a 5.000 conv./mese",
+          "body": "Tutto Consulente + flusso guidato di disponibilità e prenotazione collegato al sistema del cliente (integrazione quotata a parte)."
+        }
+      ]
+    },
+    "where": {
+      "title": "Dove funziona",
+      "chips": [
+        "Hotel e strutture ricettive",
+        "Negozi ed e-commerce",
+        "Ristoranti",
+        "Studi professionali"
+      ]
+    },
+    "notes": "Durata minima 6 mesi. Il visitatore è informato che risponde un'AI. Integrazioni con gestionale, catalogo, CRM o prenotazioni quotate a parte. Personalizzazione con nome e logo del cliente €700 una tantum.",
+    "finalCta": "Richiedi un preventivo"
+  },
   "homeProducts": {
     "title": "I nostri prodotti",
     "subtitle": "Strumenti per imprese nel Regno Unito e in Italia, realizzati dal team che costruisce il tuo sito.",

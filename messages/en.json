@@ -896,6 +896,80 @@
       "button": "Get in touch →"
     }
   },
+  "quantisPa": {
+    "meta": {
+      "title": "Q.U.A.N.T.I.S P.A. AI assistant for your website",
+      "description": "An AI assistant that answers from content you approve and guides visitors to contact, booking or purchase."
+    },
+    "hero": {
+      "title": "Q.U.A.N.T.I.S P.A., the AI assistant for your website",
+      "subtitle": "It answers from the content you approve, understands what the visitor needs and takes them to your contact form, booking or purchase.",
+      "ctaPrimary": "Request a quote",
+      "ctaSecondary": "Try it on this site"
+    },
+    "how": {
+      "title": "How it works",
+      "steps": [
+        {
+          "title": "Your content",
+          "body": "It answers only from FAQs, services and pages you approve, in the visitor's language."
+        },
+        {
+          "title": "It listens and advises",
+          "body": "It understands the need and points to the right service or product."
+        },
+        {
+          "title": "It takes them to action",
+          "body": "A pre-filled request draft in the form, booking or purchase."
+        }
+      ]
+    },
+    "plans": {
+      "title": "Four levels",
+      "billing": "One-off setup + monthly fee",
+      "items": [
+        {
+          "name": "P.A. FAQ",
+          "price": "from £79/month",
+          "setup": "Setup from £900",
+          "conversations": "Up to 1,000 conversations/month",
+          "body": "Answers from FAQs, services and pages you approve."
+        },
+        {
+          "name": "P.A. Advisor",
+          "price": "from £149/month",
+          "setup": "Setup from £1,900",
+          "conversations": "Up to 2,500 conversations/month",
+          "body": "Everything in FAQ plus listening to the need, advice, a pre-filled request draft and conversion events."
+        },
+        {
+          "name": "P.A. E-commerce assistant",
+          "price": "from £249/month",
+          "setup": "Setup from £3,500",
+          "conversations": "Up to 5,000 conversations/month",
+          "body": "Everything in Advisor plus matching by product and cart, and product comparison, without ERP integration."
+        },
+        {
+          "name": "P.A. Concierge",
+          "price": "from £299/month",
+          "setup": "Setup from £4,500",
+          "conversations": "Up to 5,000 conversations/month",
+          "body": "Everything in Advisor plus a guided availability and booking flow connected to the client's system (integration quoted separately)."
+        }
+      ]
+    },
+    "where": {
+      "title": "Where it works",
+      "chips": [
+        "Hotels and accommodation",
+        "Shops and e-commerce",
+        "Restaurants",
+        "Professional practices"
+      ]
+    },
+    "notes": "Minimum term 6 months. Visitors are told an AI is answering. Integrations with ERP, catalogue, CRM or booking systems are quoted separately. Client name and logo customisation £600 one-off.",
+    "finalCta": "Request a quote"
+  },
   "homeProducts": {
     "title": "Our products",
     "subtitle": "Tools for UK and Italian businesses, built by the team that builds your website.",
