@@ -804,6 +804,224 @@ body {
   transition: transform 0.3s ease;
 }
 
+/* Home: servizi in un unico riquadro a schede */
+.svt {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: 2.5rem;
+  overflow: hidden;
+  border: 1px solid var(--light-border);
+  border-radius: 20px;
+  background: #fff;
+}
+
+.svt-list {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 12px;
+  border-bottom: 1px solid var(--light-border);
+  background: var(--light-surface);
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.svt-list::-webkit-scrollbar {
+  display: none;
+}
+
+.svt-tab {
+  --svc-tint: #1e6fdb;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  scroll-snap-align: start;
+  border: 1px solid var(--light-border);
+  border-radius: 14px;
+  background: #fff;
+  padding: 10px 14px;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.svt-tab:hover {
+  border-color: color-mix(in srgb, var(--svc-tint) 40%, var(--light-border));
+}
+
+.svt-tab:focus-visible {
+  outline: 2px solid var(--light-primary);
+  outline-offset: 2px;
+}
+
+.svt-tab[aria-selected="true"] {
+  border-color: var(--svc-tint);
+  background: color-mix(in srgb, var(--svc-tint) 8%, #fff);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--svc-tint) 18%, transparent);
+}
+
+.svt-tab-name {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--light-text);
+  white-space: nowrap;
+}
+
+.svt-tab-price {
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--light-text-muted);
+  white-space: nowrap;
+}
+
+.svt-tab[aria-selected="true"] .svt-tab-price {
+  color: var(--svc-tint);
+  font-weight: 600;
+}
+
+.svt-stage {
+  padding: 22px 20px 26px;
+}
+
+.svt-panel {
+  --svc-tint: #1e6fdb;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 26px;
+  align-items: center;
+  animation: svt-in 0.35s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.svt-panel[hidden] {
+  display: none;
+}
+
+.svt-text h3 {
+  margin: 0;
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--light-text);
+}
+
+.svt-text p {
+  margin: 0.6rem 0 0;
+  max-width: 46ch;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--light-text-muted);
+}
+
+.svt-text .svc-tags {
+  justify-content: flex-start;
+  margin-top: 1rem;
+}
+
+.svt-cta {
+  width: auto;
+  min-width: 176px;
+  margin-top: 1.4rem;
+  padding: 0.7rem 1.4rem;
+  text-decoration: none;
+}
+
+.svt-shot {
+  position: relative;
+  display: none;
+}
+
+@keyframes svt-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svt-panel {
+    animation: none;
+  }
+}
+
+@media (min-width: 981px) {
+  .svt {
+    grid-template-columns: 290px minmax(0, 1fr);
+  }
+
+  .svt-list {
+    flex-direction: column;
+    overflow: visible;
+    padding: 16px;
+    border-right: 1px solid var(--light-border);
+    border-bottom: 0;
+  }
+
+  .svt-list {
+    gap: 6px;
+  }
+
+  .svt-tab {
+    width: 100%;
+    padding: 10px 16px;
+  }
+
+  .svt-tab-name {
+    font-size: 15px;
+    white-space: normal;
+  }
+
+  .svt-tab-price {
+    white-space: normal;
+  }
+
+  .svt-stage {
+    display: flex;
+    min-height: 340px;
+    padding: 36px 40px;
+  }
+
+  .svt-panel {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 36px;
+  }
+
+  .svt-shot {
+    display: block;
+  }
+
+  .svt-shot::before {
+    content: "";
+    position: absolute;
+    inset: -14%;
+    z-index: 0;
+    background: radial-gradient(circle, color-mix(in srgb, var(--svc-tint) 24%, transparent), transparent 68%);
+  }
+
+  .svt-shot img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: auto;
+    max-height: 190px;
+    border: 1px solid var(--light-border);
+    border-radius: 10px;
+    object-fit: contain;
+    background: #fff;
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.16);
+  }
+}
+
 .svc-cursor {
   position: fixed;
   top: 0;
