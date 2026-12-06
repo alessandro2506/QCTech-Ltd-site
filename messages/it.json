@@ -83,7 +83,7 @@
     "headlineLead": "Siti e restyle per aziende nel Regno Unito.",
     "headlineEmphasis": "Con un preventivo che non cambia.",
     "ctaPrimary": "Richiedi un preventivo",
-    "ctaSecondary": "Vedi i progetti",
+    "ctaSecondary": "Audit gratuito del sito",
     "availability": "Disponibili per nuovi progetti",
     "intro": "Siti web, web app ed e-commerce per studi, artigiani e ristoranti.",
     "trust": ["Società britannica registrata a Bishop's Stortford", "Al servizio di Hertfordshire, Cambridge e Londra", "Risposta entro 48 ore"],
@@ -894,6 +894,26 @@
     "cta": {
       "title": "Pronti a lavorare insieme?",
       "button": "Contattaci →"
+    }
+  },
+  "homeProducts": {
+    "title": "I nostri prodotti",
+    "subtitle": "Strumenti per imprese nel Regno Unito e in Italia, realizzati dal team che costruisce il tuo sito.",
+    "copilot": {
+      "title": "Copilot Ltd",
+      "badge": "Nuovo"
+    },
+    "quantis": {
+      "title": "Q.U.A.N.T.I.S P.A.",
+      "body": "Un assistente AI per il tuo sito. Risponde solo da contenuti approvati da te e accompagna il visitatore al modulo contatti.",
+      "price": "da €95/mese",
+      "cta": "Scopri Q.U.A.N.T.I.S P.A."
+    },
+    "ownmenu": {
+      "title": "OwnMenu",
+      "body": "Il menù digitale per ristoranti, caffè e bar. QR sul tavolo, 14 allergeni con icone, nella lingua dell'ospite. Lo aggiorniamo noi.",
+      "price": "da €35/mese",
+      "cta": "Scopri OwnMenu"
     }
   },
   "copilotPromo": {

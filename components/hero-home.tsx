@@ -157,9 +157,9 @@ export function HeroHome() {
               {t("ctaPrimary")}
               <ArrowRight className="h-5 w-5" aria-hidden />
             </Link>
-            <a href="#progetti" className="hero-home-cta-secondary">
+            <Link href="/contatti" className="hero-home-cta-secondary">
               {t("ctaSecondary")}
-            </a>
+            </Link>
           </div>
 
           <ul className="hero-home-trust" aria-label="QC Tech">

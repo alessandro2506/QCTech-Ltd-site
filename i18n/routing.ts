@@ -15,6 +15,7 @@ export const routing = defineRouting({
     "/progetti/[slug]": { it: "/progetti/[slug]", en: "/projects/[slug]" },
     "/contatti": { it: "/contatti", en: "/contacts" },
     "/copilot-ltd": "/copilot-ltd",
+    "/quantis-pa": "/quantis-pa",
     "/privacy": "/privacy",
     "/termini": { it: "/termini", en: "/terms" },
     "/careers": { it: "/lavora-con-noi", en: "/careers" },

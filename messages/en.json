@@ -83,7 +83,7 @@
     "headlineLead": "Websites and redesigns for UK businesses.",
     "headlineEmphasis": "With a quote that won't change.",
     "ctaPrimary": "Request a quote",
-    "ctaSecondary": "See our work",
+    "ctaSecondary": "Free website audit",
     "availability": "Taking on new projects",
     "intro": "Websites, web apps and e-commerce for studios, trades and restaurants.",
     "trust": ["UK company registered in Bishop's Stortford", "Serving Hertfordshire, Cambridge and London", "Reply within 48 hours"],
@@ -894,6 +894,26 @@
     "cta": {
       "title": "Ready to work together?",
       "button": "Get in touch →"
+    }
+  },
+  "homeProducts": {
+    "title": "Our products",
+    "subtitle": "Tools for UK and Italian businesses, built by the team that builds your website.",
+    "copilot": {
+      "title": "Copilot Ltd",
+      "badge": "New"
+    },
+    "quantis": {
+      "title": "Q.U.A.N.T.I.S P.A.",
+      "body": "An AI assistant for your website. It answers only from content you approve and guides visitors to your contact form.",
+      "price": "from £79/month",
+      "cta": "Discover Q.U.A.N.T.I.S P.A."
+    },
+    "ownmenu": {
+      "title": "OwnMenu",
+      "body": "A digital menu for restaurants, cafes and bars. QR code, 14 allergens with icons, your guests' language. We keep it updated for you.",
+      "price": "from £29/month",
+      "cta": "See OwnMenu"
     }
   },
   "copilotPromo": {
