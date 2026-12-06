@@ -1012,6 +1012,171 @@ body {
   }
 }
 
+/* Home: prodotti in un unico riquadro a schede (3 in linea) */
+.svp {
+  margin-top: 2rem;
+  overflow: hidden;
+  border: 1px solid var(--light-border);
+  border-radius: 20px;
+  background: #fff;
+}
+
+.svp-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding: 12px;
+  border-bottom: 1px solid var(--light-border);
+  background: var(--light-surface);
+}
+
+.svp-tab {
+  display: flex;
+  min-width: 0;
+  min-height: 52px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 1px solid var(--light-border);
+  border-radius: 14px;
+  background: #fff;
+  padding: 10px 6px;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.svp-tab:hover {
+  border-color: color-mix(in srgb, var(--light-primary) 40%, var(--light-border));
+}
+
+.svp-tab:focus-visible {
+  outline: 2px solid var(--light-primary);
+  outline-offset: 2px;
+}
+
+.svp-tab[aria-selected="true"] {
+  border-color: var(--light-primary);
+  background: color-mix(in srgb, var(--light-primary) 8%, #fff);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--light-primary) 18%, transparent);
+}
+
+.svp-tab-name {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--light-text);
+}
+
+.svp-tab-badge {
+  border-radius: 999px;
+  background: var(--light-primary);
+  padding: 1px 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.svp-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  padding: 22px 20px 26px;
+  animation: svt-in 0.35s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.svp-panel[hidden] {
+  display: none;
+}
+
+.svp-text h3 {
+  margin: 0;
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--light-emphasis);
+}
+
+.svp-text p {
+  margin: 0.6rem 0 0;
+  max-width: 62ch;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--light-text-muted);
+}
+
+.svp-text .svp-price {
+  font-weight: 700;
+  color: var(--light-text);
+}
+
+.svp-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: start;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--light-primary), var(--light-emphasis));
+  padding: 0.7rem 1.4rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  transition: filter 0.2s;
+}
+
+.svp-cta:hover {
+  filter: brightness(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svp-panel {
+    animation: none;
+  }
+}
+
+@media (min-width: 640px) {
+  .svp-tab-name {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 981px) {
+  .svp-list {
+    padding: 16px;
+    gap: 10px;
+  }
+
+  .svp-tab {
+    min-height: 58px;
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .svp-tab-name {
+    font-size: 16px;
+  }
+
+  .svp-panel {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 40px;
+    min-height: 190px;
+    padding: 34px 40px;
+  }
+
+  .svp-cta {
+    justify-self: end;
+  }
+}
+
 .svc-cursor {
   position: fixed;
   top: 0;

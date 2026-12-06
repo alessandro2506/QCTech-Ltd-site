@@ -1,5 +1,6 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
+import { HomeProductTabs } from "@/components/home-product-tabs";
 
 export async function HomeProducts() {
   const t = await getTranslations("homeProducts");
@@ -18,71 +19,67 @@ export async function HomeProducts() {
       </h2>
       <p className="mt-2 max-w-2xl text-[var(--light-text-muted)]">{t("subtitle")}</p>
 
-      <div className="mt-8 grid gap-4 lg:grid-cols-3">
-        <article className="flex flex-col rounded-2xl border border-[var(--light-border)] bg-white p-6 sm:p-8">
-          <div className="flex flex-wrap items-center gap-2">
-            <h3 className="text-lg font-bold text-[var(--light-emphasis)]">
-              {t("copilot.title")}
-            </h3>
-            <span className="rounded-full bg-[var(--light-primary)] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">
-              {t("copilot.badge")}
-            </span>
-          </div>
-          <p className="mt-3 text-sm leading-relaxed text-[var(--light-text-muted)]">
-            {tPromo("body")}
-          </p>
-          <div className="mt-auto pt-5">
-            <Link
-              href={{ pathname: "/copilot-ltd", hash: "lista" }}
-              className="inline-flex items-center justify-center self-start rounded-full bg-[var(--light-primary)] px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110"
-            >
-              {tPromo("cta")}
-            </Link>
-          </div>
-        </article>
-
-        <article className="flex flex-col rounded-2xl border border-[var(--light-border)] bg-white p-6 sm:p-8">
-          <h3 className="text-lg font-bold text-[var(--light-emphasis)]">
-            {t("quantis.title")}
-          </h3>
-          <p className="mt-3 text-sm leading-relaxed text-[var(--light-text-muted)]">
-            {t("quantis.body")}
-          </p>
-          <p className="mt-3 text-sm font-semibold text-[var(--light-text)]">
-            {t("quantis.price")}
-          </p>
-          <div className="mt-auto pt-5">
-            <Link
-              href="/quantis-pa"
-              className="inline-flex items-center justify-center self-start rounded-full bg-[var(--light-primary)] px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110"
-            >
-              {t("quantis.cta")}
-            </Link>
-          </div>
-        </article>
-
-        <article className="flex flex-col rounded-2xl border border-[var(--light-border)] bg-white p-6 sm:p-8">
-          <h3 className="text-lg font-bold text-[var(--light-emphasis)]">
-            {t("ownmenu.title")}
-          </h3>
-          <p className="mt-3 text-sm leading-relaxed text-[var(--light-text-muted)]">
-            {t("ownmenu.body")}
-          </p>
-          <p className="mt-3 text-sm font-semibold text-[var(--light-text)]">
-            {t("ownmenu.price")}
-          </p>
-          <div className="mt-auto pt-5">
-            <a
-              href={ownMenuHref}
-              target="_blank"
-              rel="noopener"
-              className="inline-flex items-center justify-center self-start rounded-full bg-[var(--light-primary)] px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110"
-            >
-              {t("ownmenu.cta")}
-            </a>
-          </div>
-        </article>
-      </div>
+      <HomeProductTabs
+        label={t("title")}
+        items={[
+          {
+            id: "copilot",
+            title: t("copilot.title"),
+            badge: t("copilot.badge"),
+            content: (
+              <>
+                <div className="svp-text">
+                  <h3>{t("copilot.title")}</h3>
+                  <p>{tPromo("body")}</p>
+                </div>
+                <Link
+                  href={{ pathname: "/copilot-ltd", hash: "lista" }}
+                  className="svp-cta"
+                >
+                  {tPromo("cta")}
+                </Link>
+              </>
+            ),
+          },
+          {
+            id: "quantis",
+            title: t("quantis.title"),
+            content: (
+              <>
+                <div className="svp-text">
+                  <h3>{t("quantis.title")}</h3>
+                  <p>{t("quantis.body")}</p>
+                  <p className="svp-price">{t("quantis.price")}</p>
+                </div>
+                <Link href="/quantis-pa" className="svp-cta">
+                  {t("quantis.cta")}
+                </Link>
+              </>
+            ),
+          },
+          {
+            id: "ownmenu",
+            title: t("ownmenu.title"),
+            content: (
+              <>
+                <div className="svp-text">
+                  <h3>{t("ownmenu.title")}</h3>
+                  <p>{t("ownmenu.body")}</p>
+                  <p className="svp-price">{t("ownmenu.price")}</p>
+                </div>
+                <a
+                  href={ownMenuHref}
+                  target="_blank"
+                  rel="noopener"
+                  className="svp-cta"
+                >
+                  {t("ownmenu.cta")}
+                </a>
+              </>
+            ),
+          },
+        ]}
+      />
     </section>
   );
 }
