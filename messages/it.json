@@ -986,17 +986,18 @@
     "subtitle": "Strumenti per imprese nel Regno Unito e in Italia, realizzati dal team che costruisce il tuo sito.",
     "copilot": {
       "title": "Copilot Ltd",
-      "badge": "Nuovo"
+      "badge": "Nuovo",
+      "body": "La tua società in Inghilterra, aperta passo dopo passo e in italiano. Controlliamo i tuoi dati prima che tu depositi."
     },
     "quantis": {
       "title": "Q.U.A.N.T.I.S P.A.",
-      "body": "Un assistente AI sul tuo sito, attivo a ogni ora e nella lingua del visitatore. Risponde dai contenuti che approvi, consiglia il servizio o il prodotto giusto, prepara la richiesta già compilata e, nei livelli superiori, guida acquisto e prenotazione.",
+      "body": "Un assistente AI che risponde ai tuoi clienti a ogni ora e nella loro lingua, consiglia il servizio giusto e prepara la richiesta già compilata.",
       "price": "da €95/mese",
       "cta": "Scopri Q.U.A.N.T.I.S P.A."
     },
     "ownmenu": {
       "title": "OwnMenu",
-      "body": "Il menù digitale per ristoranti, caffè e bar. QR sul tavolo, 14 allergeni con icone, nella lingua dell'ospite. Lo aggiorniamo noi.",
+      "body": "Il menù digitale per ristoranti, caffè e bar: gli ospiti scansionano il QR e lo leggono nella loro lingua, con i 14 allergeni in chiaro. Gli aggiornamenti li facciamo noi.",
       "price": "da €35/mese",
       "cta": "Scopri OwnMenu"
     }

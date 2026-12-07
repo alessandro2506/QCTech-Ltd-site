@@ -986,17 +986,18 @@
     "subtitle": "Tools for UK and Italian businesses, built by the team that builds your website.",
     "copilot": {
       "title": "Copilot Ltd",
-      "badge": "New"
+      "badge": "New",
+      "body": "Your UK company, opened step by step and in Italian. We check your details before you file."
     },
     "quantis": {
       "title": "Q.U.A.N.T.I.S P.A.",
-      "body": "An AI assistant on your website, working at any hour in your visitor's language. It answers from the content you approve, recommends the right service or product, pre-fills the request for you and, on higher levels, guides purchase and booking.",
+      "body": "An AI assistant that answers your customers at any hour in their own language, recommends the right service and pre-fills the request for you.",
       "price": "from £79/month",
       "cta": "Discover Q.U.A.N.T.I.S P.A."
     },
     "ownmenu": {
       "title": "OwnMenu",
-      "body": "A digital menu for restaurants, cafes and bars. QR code, 14 allergens with icons, your guests' language. We keep it updated for you.",
+      "body": "The digital menu for restaurants, cafes and bars: guests scan a QR code and read it in their own language, with all 14 allergens clearly shown. We handle every update.",
       "price": "from £29/month",
       "cta": "See OwnMenu"
     }

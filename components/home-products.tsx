@@ -30,7 +30,7 @@ export async function HomeProducts() {
               <>
                 <div className="svp-text">
                   <h3>{t("copilot.title")}</h3>
-                  <p>{tPromo("body")}</p>
+                  <p>{t("copilot.body")}</p>
                 </div>
                 <Link
                   href={{ pathname: "/copilot-ltd", hash: "lista" }}
