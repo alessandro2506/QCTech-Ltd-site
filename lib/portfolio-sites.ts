@@ -25,6 +25,7 @@ export const HOME_PORTFOLIO_IDS: readonly PortfolioId[] = [
   "ecommerce-demo",
   "traslochi",
   "hotel-boutique",
+  "ambulatorio-veterinario",
 ];
 
 const QUI_URL = projects.find((item) => item.id === "quipalermo")?.externalUrl;
