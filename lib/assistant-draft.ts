@@ -119,6 +119,11 @@ export function draftFromModelOutput(
 
 export function inferTopic(text: string): ContactTopic {
   const t = text.toLowerCase();
+  if (/ownmenu|men[uù] digital|digital menu|qr menu|men[uù] qr/.test(t)) return "ownmenu";
+  if (/quantis/.test(t)) return "quantis";
+  if (/copilot|aprire una ltd|apertura ltd|open a (uk )?(ltd|limited)|set up a (uk )?(ltd|limited)/.test(t)) {
+    return "copilot";
+  }
   if (
     /ristorant|hotel|b&b|bed and breakfast|prenotaz|booking/.test(t) &&
     !/e-?commerce|negozio online|shop online/.test(t)
@@ -170,6 +175,12 @@ function serviceWithoutPrice(topic: ContactTopic, locale: "it" | "en"): string {
       return locale === "it" ? "la presenza digitale" : "digital presence";
     case "web":
       return locale === "it" ? "un sito vetrina" : "a brochure website";
+    case "ownmenu":
+      return locale === "it" ? "OwnMenu, il menù digitale" : "OwnMenu, the digital menu";
+    case "quantis":
+      return "Quantis PA";
+    case "copilot":
+      return locale === "it" ? "Copilot Ltd" : "Copilot Ltd";
     case "other":
       return locale === "it" ? "un servizio QC Tech" : "a QC Tech service";
     default: {
@@ -193,6 +204,12 @@ function serviceWithPrice(topic: ContactTopic, locale: "it" | "en"): string {
       return locale === "it"
         ? "un sito vetrina da 1.100 €"
         : "a brochure website from £900";
+    case "ownmenu":
+      return locale === "it" ? "OwnMenu, il menù digitale" : "OwnMenu, the digital menu";
+    case "quantis":
+      return "Quantis PA";
+    case "copilot":
+      return locale === "it" ? "Copilot Ltd" : "Copilot Ltd";
     case "other":
       return locale === "it" ? "un servizio QC Tech" : "a QC Tech service";
     default: {

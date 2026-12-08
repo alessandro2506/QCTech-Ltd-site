@@ -132,7 +132,13 @@ export function ContactForm({
                 ? "topicEcommerce"
                 : value === "presence"
                   ? "topicPresence"
-                  : "topicOther",
+                  : value === "ownmenu"
+                    ? "topicOwnmenu"
+                    : value === "quantis"
+                      ? "topicQuantis"
+                      : value === "copilot"
+                        ? "topicCopilot"
+                        : "topicOther",
         ),
       })),
     ],
@@ -147,6 +153,10 @@ export function ContactForm({
     if (topic === "web") return t("topicWeb");
     if (topic === "mobile") return t("topicMobile");
     if (topic === "ecommerce") return t("topicEcommerce");
+    if (topic === "presence") return t("topicPresence");
+    if (topic === "ownmenu") return t("topicOwnmenu");
+    if (topic === "quantis") return t("topicQuantis");
+    if (topic === "copilot") return t("topicCopilot");
     if (topic === "other") return t("topicOther");
     return "";
   }, [topic, t]);

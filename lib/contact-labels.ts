@@ -21,6 +21,12 @@ export function contactTopicLabel(
       return f.topicEcommerce;
     case "presence":
       return f.topicPresence;
+    case "ownmenu":
+      return f.topicOwnmenu;
+    case "quantis":
+      return f.topicQuantis;
+    case "copilot":
+      return f.topicCopilot;
     case "other":
       return f.topicOther;
   }

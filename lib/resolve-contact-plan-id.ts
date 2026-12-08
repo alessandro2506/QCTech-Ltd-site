@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { isContactTopic, type ContactTopic } from "@/lib/contact";
 
-const TOPIC_PRICING_NS: Record<Exclude<ContactTopic, "other">, string> = {
+const TOPIC_PRICING_NS: Partial<Record<ContactTopic, string>> = {
   web: "pricingWeb",
   mobile: "pricingMobile",
   ecommerce: "pricingEcommerce",
@@ -18,7 +18,7 @@ export async function resolveContactInitialPlanId(
   planQuery: string | undefined,
 ): Promise<string> {
   const rawTopic = topic?.trim().toLowerCase() ?? "";
-  if (!rawTopic || !isContactTopic(rawTopic) || rawTopic === "other") {
+  if (!rawTopic || !isContactTopic(rawTopic) || !TOPIC_PRICING_NS[rawTopic]) {
     return "";
   }
   const nameRaw = planQuery?.trim() ?? "";
@@ -32,7 +32,7 @@ export async function resolveContactInitialPlanId(
     }
   })();
 
-  const ns = TOPIC_PRICING_NS[rawTopic];
+  const ns = TOPIC_PRICING_NS[rawTopic] as string;
   const tr = await getTranslations({ locale, namespace: ns });
   const plans =
     (tr.raw("plans") as { id: string; name: string }[] | undefined) ?? [];
