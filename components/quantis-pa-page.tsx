@@ -30,7 +30,7 @@ export async function QuantisPaPage() {
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <Link
-                href="/contatti"
+                href={{ pathname: "/contatti", query: { topic: "quantis" } }}
                 className="inline-flex items-center justify-center rounded-full bg-[var(--light-primary)] px-7 py-3.5 text-sm font-semibold text-white transition hover:brightness-110"
               >
                 {t("hero.ctaPrimary")}
@@ -124,7 +124,7 @@ export async function QuantisPaPage() {
 
       <section className="mx-auto mt-16 max-w-xl px-4 text-center sm:px-6">
         <Link
-          href="/contatti"
+          href={{ pathname: "/contatti", query: { topic: "quantis" } }}
           className="inline-flex items-center justify-center rounded-full bg-[var(--light-primary)] px-8 py-3.5 text-sm font-semibold text-white transition hover:brightness-110"
         >
           {t("finalCta")}

@@ -116,7 +116,10 @@ export default async function ProjectDetailPage({ params }: PageProps) {
         </section>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link
-            href="/contatti"
+            href={{
+              pathname: "/contatti",
+              query: { topic: slug === "ecommerce-demo" ? "ecommerce" : "web" },
+            }}
             className="inline-flex h-11 items-center rounded-full bg-[var(--light-primary)] px-5 text-sm font-semibold text-white transition hover:brightness-110"
           >
             {tNav("quote")}
