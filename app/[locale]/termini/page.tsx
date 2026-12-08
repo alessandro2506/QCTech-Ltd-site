@@ -48,7 +48,7 @@ export default async function TerminiPage({ params }: PageProps) {
           {isIt ? "Termini e Condizioni" : "Terms & Conditions"}
         </h1>
         <p className="mt-3 text-sm text-[var(--light-text-muted)]">
-          {isIt ? "Ultimo aggiornamento: 8 luglio 2026" : "Last updated: 8 July 2026"}
+          {isIt ? "Ultimo aggiornamento: 8 dicembre 2026" : "Last updated: 8 December 2026"}
         </p>
 
         {isIt ? (
@@ -77,7 +77,16 @@ export default async function TerminiPage({ params }: PageProps) {
               </p>
             </Section>
 
-            <Section title="4. Limitazione di responsabilità">
+            <Section title="4. Prezzi e valuta">
+              <p>
+                Il corrispettivo è espresso in GBP (£). L&apos;equivalente in EUR
+                è puramente orientativo, perché calcolato sul valore della
+                sterlina al tasso di cambio del giorno di emissione, e non
+                costituisce importo contrattualmente vincolante.
+              </p>
+            </Section>
+
+            <Section title="5. Limitazione di responsabilità">
               <p>
                 QC Tech non garantisce l&apos;assenza di interruzioni del
                 servizio. Non è responsabile per danni indiretti derivanti
@@ -85,14 +94,14 @@ export default async function TerminiPage({ params }: PageProps) {
               </p>
             </Section>
 
-            <Section title="5. Link esterni">
+            <Section title="6. Link esterni">
               <p>
                 Il sito può contenere link a siti terzi. QC Tech non è
                 responsabile del contenuto di siti esterni.
               </p>
             </Section>
 
-            <Section title="6. Legge applicabile">
+            <Section title="7. Legge applicabile">
               <p>
                 I presenti T&amp;C sono regolati dalla legge inglese (England and
                 Wales). Foro competente esclusivo: tribunali di England and
@@ -100,7 +109,7 @@ export default async function TerminiPage({ params }: PageProps) {
               </p>
             </Section>
 
-            <Section title="7. Modifiche">
+            <Section title="8. Modifiche">
               <p>
                 QC Tech si riserva il diritto di modificare i presenti T&amp;C in
                 qualsiasi momento. Le modifiche saranno pubblicate su questa
@@ -108,7 +117,7 @@ export default async function TerminiPage({ params }: PageProps) {
               </p>
             </Section>
 
-            <Section title="8. Contatti">
+            <Section title="9. Contatti">
               <p>
                 Quantum Code Technologies Ltd,{" "}
                 <a
@@ -146,35 +155,44 @@ export default async function TerminiPage({ params }: PageProps) {
               </p>
             </Section>
 
-            <Section title="4. Limitation of Liability">
+            <Section title="4. Prices and currency">
+              <p>
+                Fees are expressed in GBP (£). The EUR equivalent is indicative
+                only, as it is calculated on the value of the pound at the
+                exchange rate on the date of issue, and is not contractually
+                binding.
+              </p>
+            </Section>
+
+            <Section title="5. Limitation of Liability">
               <p>
                 QC Tech does not guarantee uninterrupted service. It is not
                 liable for indirect damages arising from use of the site.
               </p>
             </Section>
 
-            <Section title="5. External Links">
+            <Section title="6. External Links">
               <p>
                 The site may contain links to third-party websites. QC Tech is
                 not responsible for the content of external sites.
               </p>
             </Section>
 
-            <Section title="6. Governing Law">
+            <Section title="7. Governing Law">
               <p>
                 These T&amp;C are governed by the laws of England and Wales.
                 Exclusive jurisdiction: courts of England and Wales.
               </p>
             </Section>
 
-            <Section title="7. Changes">
+            <Section title="8. Changes">
               <p>
                 QC Tech reserves the right to modify these T&amp;C at any time.
                 Changes will be published on this page.
               </p>
             </Section>
 
-            <Section title="8. Contact">
+            <Section title="9. Contact">
               <p>
                 Quantum Code Technologies Ltd,{" "}
                 <a
