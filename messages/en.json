@@ -368,7 +368,7 @@
         ]
       }
     ],
-    "paymentNote": "Projects under £700, 100% on signing. Above £700, 40% on signing · 30% at mid-project/approval · 30% on delivery."
+    "paymentNote": "Projects under £700: 50% on signing · 50% on delivery. From £700 to £15,000: 50% on signing · 25% at mid-project/approval · 25% on delivery. Over £15,000: 40% on signing · 30% at mid-project · 20% at acceptance testing · 10% on delivery."
   },
   "pricingPresence": {
     "eyebrow": "Digital Presence Management",

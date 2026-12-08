@@ -368,7 +368,7 @@
         ]
       }
     ],
-    "paymentNote": "Progetti sotto €850, 100% alla firma. Sopra €850, 40% alla firma · 30% a metà progetto/approvazione · 30% alla consegna."
+    "paymentNote": "Progetti sotto €850: 50% alla firma · 50% alla consegna. Da €850 a €18.000: 50% alla firma · 25% a metà progetto/approvazione · 25% alla consegna. Oltre €18.000: 40% alla firma · 30% a metà progetto · 20% al collaudo · 10% alla consegna."
   },
   "pricingPresence": {
     "eyebrow": "Gestione Presenza Digitale",
