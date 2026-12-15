@@ -30,3 +30,13 @@ export function buildAlternates(
     },
   };
 }
+
+/** Shared social preview image (round QC Tech logo, safe for square crops such as Instagram DMs). */
+export const OG_IMAGES = [
+  {
+    url: `${siteConfig.url}/og-image.png`,
+    width: 1200,
+    height: 630,
+    alt: "Quantum Code Technologies Ltd, QC Tech",
+  },
+];

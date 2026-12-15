@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Check } from "lucide-react";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 import { FreeAuditForm } from "@/components/free-audit-form";
 
 type PageProps = { params: Promise<{ locale: string }> };
@@ -20,6 +20,7 @@ export async function generateMetadata({
     description: t("meta.description"),
     alternates: buildAlternates("/audit-gratuito", loc),
     openGraph: {
+      images: OG_IMAGES,
       url: buildAlternates("/audit-gratuito", loc).canonical as string,
     },
   };

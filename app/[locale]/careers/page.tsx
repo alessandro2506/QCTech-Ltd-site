@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CareersPortal } from "@/components/careers-portal";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -17,7 +17,10 @@ export async function generateMetadata({
     title: t("title"),
     description: t("description"),
     alternates: buildAlternates("/careers", loc),
-    openGraph: { url: buildAlternates("/careers", loc).canonical as string },
+    openGraph: {
+      images: OG_IMAGES,
+      url: buildAlternates("/careers", loc).canonical as string,
+    },
   };
 }
 

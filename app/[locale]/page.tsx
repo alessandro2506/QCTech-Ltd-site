@@ -9,7 +9,7 @@ import { HomeFaq } from "@/components/home-faq";
 import { HomeBlog } from "@/components/home-blog";
 import { HomeFinalCta } from "@/components/home-final-cta";
 import { HomeProducts } from "@/components/home-products";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -21,7 +21,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     alternates,
-    openGraph: { url: alternates.canonical as string },
+    openGraph: {
+      images: OG_IMAGES,
+      url: alternates.canonical as string,
+    },
     title: t("title"),
     description: t("description"),
   };

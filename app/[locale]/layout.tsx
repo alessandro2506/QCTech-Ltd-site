@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/seo";
 import { Geist, Geist_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
@@ -70,26 +71,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     openGraph: {
+      images: OG_IMAGES,
       type: "website",
       locale: locale === "it" ? "it_IT" : "en_GB",
       alternateLocale: locale === "it" ? "en_GB" : "it_IT",
       siteName: "QC Tech",
       title: t("title"),
       description: t("description"),
-      images: [
-        {
-          url: `${siteConfig.url}/logo-full.svg`,
-          width: 1200,
-          height: 630,
-          alt: "Quantum Code Technologies Ltd, QC Tech",
-        },
-      ],
     },
     twitter: {
       card: "summary_large_image",
       title: t("title"),
       description: t("description"),
-      images: [`${siteConfig.url}/logo-full.svg`],
+      images: OG_IMAGES.map((i) => i.url),
     },
     verification: {
       google: "qkkUA1oP7CJy4tFCJIoq4MZHzHYxqcg9rdR9SXpwqp8",

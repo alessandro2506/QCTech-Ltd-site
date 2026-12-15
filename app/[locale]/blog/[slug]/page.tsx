@@ -1,4 +1,5 @@
 import { getAllPosts, getBlogHreflang, getPostBySlug } from "@/lib/blog";
+import { OG_IMAGES } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
@@ -38,6 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     openGraph: {
+      images: OG_IMAGES,
       title: post.title,
       description: post.excerpt,
       type: "article",

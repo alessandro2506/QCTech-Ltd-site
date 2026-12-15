@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import { FaqAccordion } from "@/components/faq-accordion";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -14,7 +14,10 @@ export async function generateMetadata({
   return {
     title: "FAQ",
     alternates: buildAlternates("/faq", loc),
-    openGraph: { url: buildAlternates("/faq", loc).canonical as string },
+    openGraph: {
+      images: OG_IMAGES,
+      url: buildAlternates("/faq", loc).canonical as string,
+    },
   };
 }
 

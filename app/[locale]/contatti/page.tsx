@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { getTranslations } from "next-intl/server";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 import { Mail, MapPin } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
@@ -24,7 +24,10 @@ export async function generateMetadata({
     title: t("contactsTitle"),
     description: t("contactsDescription"),
     alternates: buildAlternates("/contatti", loc),
-    openGraph: { url: buildAlternates("/contatti", loc).canonical as string },
+    openGraph: {
+      images: OG_IMAGES,
+      url: buildAlternates("/contatti", loc).canonical as string,
+    },
   };
 }
 

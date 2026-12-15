@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { QuantisPaPage } from "@/components/quantis-pa-page";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -16,7 +16,10 @@ export async function generateMetadata({
     title: t("meta.title"),
     description: t("meta.description"),
     alternates: buildAlternates("/quantis-pa", loc),
-    openGraph: { url: buildAlternates("/quantis-pa", loc).canonical as string },
+    openGraph: {
+      images: OG_IMAGES,
+      url: buildAlternates("/quantis-pa", loc).canonical as string,
+    },
   };
 }
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Link } from "@/i18n/routing";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -18,7 +18,10 @@ export async function generateMetadata({
         ? "Termini e condizioni d'uso del sito qc-tech.co.uk, Quantum Code Technologies Ltd."
         : "Terms and conditions for qc-tech.co.uk, Quantum Code Technologies Ltd.",
     alternates: buildAlternates("/termini", loc),
-    openGraph: { url: buildAlternates("/termini", loc).canonical as string },
+    openGraph: {
+      images: OG_IMAGES,
+      url: buildAlternates("/termini", loc).canonical as string,
+    },
   };
 }
 

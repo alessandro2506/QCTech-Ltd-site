@@ -3,7 +3,7 @@ import { getAllPosts } from "@/lib/blog";
 import { getTranslations } from "next-intl/server";
 import Link from "next/link";
 import { CtaBanner } from "@/components/cta-banner";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -16,7 +16,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: t("title"),
     description: t("subtitle"),
     alternates: buildAlternates("/blog", loc),
-    openGraph: { url: buildAlternates("/blog", loc).canonical as string },
+    openGraph: {
+      images: OG_IMAGES,
+      url: buildAlternates("/blog", loc).canonical as string,
+    },
   };
 }
 

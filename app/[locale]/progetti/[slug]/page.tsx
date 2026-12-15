@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/seo";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -49,7 +50,10 @@ export async function generateMetadata({
         "x-default": `${siteConfig.url}${projectPath("en", slug)}`,
       },
     },
-    openGraph: { url: `${siteConfig.url}${path}` },
+    openGraph: {
+      images: OG_IMAGES,
+      url: `${siteConfig.url}${path}`,
+    },
   };
 }
 

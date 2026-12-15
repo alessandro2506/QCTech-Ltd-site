@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Link } from "@/i18n/routing";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -17,7 +17,10 @@ export async function generateMetadata({
         ? "Informativa sulla privacy di QC Tech, Quantum Code Technologies Ltd."
         : "QC Tech privacy policy, Quantum Code Technologies Ltd.",
     alternates: buildAlternates("/privacy", loc),
-    openGraph: { url: buildAlternates("/privacy", loc).canonical as string },
+    openGraph: {
+      images: OG_IMAGES,
+      url: buildAlternates("/privacy", loc).canonical as string,
+    },
   };
 }
 

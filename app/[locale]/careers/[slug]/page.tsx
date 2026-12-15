@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowLeft } from "lucide-react";
@@ -47,7 +48,10 @@ export async function generateMetadata({
         "x-default": `${siteConfig.url}${enPath}`,
       },
     },
-    openGraph: { url: `${siteConfig.url}${jobPath(loc, c.slug)}` },
+    openGraph: {
+      images: OG_IMAGES,
+      url: `${siteConfig.url}${jobPath(loc, c.slug)}`,
+    },
   };
 }
 

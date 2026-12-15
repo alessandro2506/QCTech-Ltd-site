@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { ProjectsGrid } from "@/components/projects-grid";
 import { PortfolioGallery } from "@/components/portfolio-gallery";
 import { PORTFOLIO_IDS, type PortfolioId } from "@/lib/portfolio-sites";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -20,7 +20,10 @@ export async function generateMetadata({
       ? "Portali civici, app mobile e piattaforme digitali sviluppate da QC Tech per comunità italiane e britanniche."
       : "Civic portals, mobile apps and digital platforms developed by QC Tech for Italian and British communities.",
     alternates: buildAlternates("/progetti", loc),
-    openGraph: { url: buildAlternates("/progetti", loc).canonical as string },
+    openGraph: {
+      images: OG_IMAGES,
+      url: buildAlternates("/progetti", loc).canonical as string,
+    },
   };
 }
 
