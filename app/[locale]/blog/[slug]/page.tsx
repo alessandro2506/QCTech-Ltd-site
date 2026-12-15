@@ -250,7 +250,7 @@ export default async function BlogPostPage({ params }: Props) {
           {locale === "it" ? "Audit gratuito del sito: rispondiamo entro 48 ore." : "Free site audit: we reply within 48 hours."}
         </p>
         <Link
-          href="/contatti"
+          href="/audit-gratuito"
           className="mt-6 inline-flex rounded-full bg-[var(--light-primary)] px-8 py-3.5 text-sm font-semibold text-white transition hover:brightness-110"
         >
           {locale === "it" ? "Richiedi un audit gratuito →" : "Get a free audit →"}

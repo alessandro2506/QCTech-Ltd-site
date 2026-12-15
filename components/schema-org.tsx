@@ -81,7 +81,7 @@ export function SchemaOrg({ locale }: { locale: string }) {
                   name: "Cos'è l'audit gratuito del sito?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "L'audit gratuito è un'analisi del tuo sito attuale, richiesta solo dal modulo contatti. Ti rispondiamo per iscritto entro 48 ore su cosa impedisce le conversioni, senza impegno.",
+                    text: "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
                   },
                 },
               ]
@@ -107,7 +107,7 @@ export function SchemaOrg({ locale }: { locale: string }) {
                   name: "What is a free site audit?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "The free website audit is a review of your current site, requested only through the contact form. We reply in writing within 48 hours on what is stopping conversions, with no obligation.",
+                    text: "The free website audit is a review of your current site, requested through the form on our free audit page. Within 48 hours we send you a short video walkthrough and a written summary of what is stopping conversions, with no obligation.",
                   },
                 },
               ],

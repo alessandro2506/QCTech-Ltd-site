@@ -36,5 +36,6 @@ export const navRoutes = [
     key: "copilot" as const,
     badgeKey: "copilotBadge" as const,
   },
+  { href: "/audit-gratuito" as const, key: "freeAudit" as const },
   { href: "/contatti" as const, key: "contacts" as const },
 ];

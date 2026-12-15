@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/it/faq", priority: 0.7, freq: "monthly" as const },
     { path: "/it/blog", priority: 0.9, freq: "weekly" as const },
     { path: "/it/contatti", priority: 0.8, freq: "monthly" as const },
+    { path: "/it/audit-gratuito", priority: 0.8, freq: "monthly" as const },
     { path: "/it/copilot-ltd", priority: 0.7, freq: "monthly" as const },
     { path: "/it/quantis-pa", priority: 0.7, freq: "monthly" as const },
     { path: "/it/progetti", priority: 0.8, freq: "monthly" as const },
@@ -38,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/en/faq", priority: 0.7, freq: "monthly" as const },
     { path: "/en/blog", priority: 0.9, freq: "weekly" as const },
     { path: "/en/contacts", priority: 0.8, freq: "monthly" as const },
+    { path: "/en/free-website-audit", priority: 0.8, freq: "monthly" as const },
     { path: "/en/copilot-ltd", priority: 0.7, freq: "monthly" as const },
     { path: "/en/quantis-pa", priority: 0.7, freq: "monthly" as const },
     { path: "/en/projects", priority: 0.8, freq: "monthly" as const },
@@ -76,6 +78,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
           ? "/vision"
           : normalizedPath === "/contacts"
             ? "/contatti"
+            : normalizedPath === "/free-website-audit"
+              ? "/audit-gratuito"
             : normalizedPath === "/projects"
               ? "/progetti"
               : normalizedPath === "/terms"
@@ -88,6 +92,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
           ? "/about"
           : normalizedPath === "/contatti"
             ? "/contacts"
+            : normalizedPath === "/audit-gratuito"
+              ? "/free-website-audit"
             : normalizedPath === "/progetti"
               ? "/projects"
               : normalizedPath === "/termini"

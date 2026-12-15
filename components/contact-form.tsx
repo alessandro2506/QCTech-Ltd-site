@@ -138,7 +138,9 @@ export function ContactForm({
                       ? "topicQuantis"
                       : value === "copilot"
                         ? "topicCopilot"
-                        : "topicOther",
+                        : value === "audit"
+                          ? "topicAudit"
+                          : "topicOther",
         ),
       })),
     ],
@@ -157,6 +159,7 @@ export function ContactForm({
     if (topic === "ownmenu") return t("topicOwnmenu");
     if (topic === "quantis") return t("topicQuantis");
     if (topic === "copilot") return t("topicCopilot");
+    if (topic === "audit") return t("topicAudit");
     if (topic === "other") return t("topicOther");
     return "";
   }, [topic, t]);

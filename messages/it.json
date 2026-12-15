@@ -18,6 +18,7 @@
     "projects": "Progetti",
     "copilot": "Copilot Ltd",
     "copilotBadge": "Novità",
+    "freeAudit": "Audit gratuito",
     "contacts": "Contatti",
     "privacy": "Privacy Policy",
     "terms": "Termini",
@@ -86,7 +87,11 @@
     "ctaSecondary": "Audit gratuito del sito",
     "availability": "Disponibili per nuovi progetti",
     "intro": "Siti web, web app ed e-commerce per studi, artigiani e ristoranti.",
-    "trust": ["Società britannica registrata a Bishop's Stortford", "Al servizio di Hertfordshire, Cambridge e Londra", "Risposta entro 48 ore"],
+    "trust": [
+      "Società britannica registrata a Bishop's Stortford",
+      "Al servizio di Hertfordshire, Cambridge e Londra",
+      "Risposta entro 48 ore"
+    ],
     "chipsLabel": "Casi d'uso",
     "chips": [
       {
@@ -123,7 +128,11 @@
           "description": "Landing, vetrina, vetrina pro o corporate, dal primo contatto al sito completo.",
           "fromPrice": "da €490",
           "previewAlt": "Esempio di sito web",
-          "tags": ["Landing", "Vetrina", "Corporate"]
+          "tags": [
+            "Landing",
+            "Vetrina",
+            "Corporate"
+          ]
         },
         {
           "id": "restyle",
@@ -131,7 +140,11 @@
           "description": "Ridisegno del sito esistente: contenuti, struttura e aspetto aggiornati.",
           "fromPrice": "da €420",
           "previewAlt": "Esempio di restyle prima e dopo",
-          "tags": ["Nuovo design", "Struttura rivista", "Contenuti aggiornati"]
+          "tags": [
+            "Nuovo design",
+            "Struttura rivista",
+            "Contenuti aggiornati"
+          ]
         },
         {
           "id": "ecommerce",
@@ -139,7 +152,11 @@
           "description": "Negozi su misura, catalogo e checkout. Base o Advanced in base al catalogo.",
           "fromPrice": "da €3.800",
           "previewAlt": "Esempio di negozio online",
-          "tags": ["Catalogo", "Checkout", "Base o Advanced"]
+          "tags": [
+            "Catalogo",
+            "Checkout",
+            "Base o Advanced"
+          ]
         },
         {
           "id": "app",
@@ -147,7 +164,11 @@
           "description": "MVP o app standard per iOS e Android, con un solo team di sviluppo.",
           "fromPrice": "da €7.700",
           "previewAlt": "Esempio di schermate app",
-          "tags": ["iOS", "Android", "MVP o Standard"]
+          "tags": [
+            "iOS",
+            "Android",
+            "MVP o Standard"
+          ]
         },
         {
           "id": "webapp",
@@ -155,7 +176,11 @@
           "description": "Strumenti e portali su misura. Il valore in euro si definisce in preventivo.",
           "fromPrice": "su preventivo",
           "previewAlt": "Esempio di dashboard",
-          "tags": ["Portali", "Strumenti su misura", "MVP"]
+          "tags": [
+            "Portali",
+            "Strumenti su misura",
+            "MVP"
+          ]
         },
         {
           "id": "seo",
@@ -163,7 +188,11 @@
           "description": "SEO Base mensile. AEO e GEO solo come add-on abbinati alla SEO, senza garanzia di comparsa nelle risposte AI.",
           "fromPrice": "da €600/mese",
           "previewAlt": "Esempio di visibilità di ricerca",
-          "tags": ["SEO Base", "AEO (add-on)", "GEO (add-on)"]
+          "tags": [
+            "SEO Base",
+            "AEO (add-on)",
+            "GEO (add-on)"
+          ]
         },
         {
           "id": "maintenance",
@@ -171,7 +200,11 @@
           "description": "Piano mensile: aggiornamenti di sicurezza, monitoraggio, modifiche ai contenuti e correzione bug.",
           "fromPrice": "da €110/mese",
           "previewAlt": "Esempio di pannello di manutenzione",
-          "tags": ["Aggiornamenti di sicurezza", "Monitoraggio", "Correzione bug"]
+          "tags": [
+            "Aggiornamenti di sicurezza",
+            "Monitoraggio",
+            "Correzione bug"
+          ]
         }
       ]
     },
@@ -239,10 +272,24 @@
           "fromPrice": "da €490",
           "note": "Landing, vetrina, vetrina pro o corporate.",
           "items": [
-            { "name": "Landing", "price": "da €1.100" },
-            { "name": "Vetrina", "oldPrice": "€1.400", "price": "da €490", "promo": true },
-            { "name": "Vetrina Pro", "price": "da €3.300" },
-            { "name": "Corporate", "price": "da €9.500" }
+            {
+              "name": "Landing",
+              "price": "da €1.100"
+            },
+            {
+              "name": "Vetrina",
+              "oldPrice": "€1.400",
+              "price": "da €490",
+              "promo": true
+            },
+            {
+              "name": "Vetrina Pro",
+              "price": "da €3.300"
+            },
+            {
+              "name": "Corporate",
+              "price": "da €9.500"
+            }
           ]
         },
         {
@@ -270,8 +317,14 @@
           "fromPrice": "da €7.700",
           "note": "MVP o app standard, iOS e Android.",
           "items": [
-            { "name": "MVP", "price": "da €7.700" },
-            { "name": "Standard", "price": "da €14.000" }
+            {
+              "name": "MVP",
+              "price": "da €7.700"
+            },
+            {
+              "name": "Standard",
+              "price": "da €14.000"
+            }
           ]
         },
         {
@@ -280,8 +333,14 @@
           "fromPrice": "da €3.800",
           "note": "Base o Advanced in base al catalogo.",
           "items": [
-            { "name": "Base", "price": "da €3.800" },
-            { "name": "Advanced", "price": "da €7.700" }
+            {
+              "name": "Base",
+              "price": "da €3.800"
+            },
+            {
+              "name": "Advanced",
+              "price": "da €7.700"
+            }
           ]
         },
         {
@@ -290,8 +349,14 @@
           "fromPrice": "da €90 / mese",
           "note": "Pacchetti mensili, distinti dalla manutenzione siti.",
           "items": [
-            { "name": "Starter", "price": "€90 / mese" },
-            { "name": "Digital Presence", "price": "€120 / mese" }
+            {
+              "name": "Starter",
+              "price": "€90 / mese"
+            },
+            {
+              "name": "Digital Presence",
+              "price": "€120 / mese"
+            }
           ]
         }
       ]
@@ -479,6 +544,7 @@
     "topicOwnmenu": "OwnMenu (menù digitale)",
     "topicQuantis": "Quantis PA (Personal Assistant)",
     "topicCopilot": "Copilot Ltd (aprire una Ltd nel Regno Unito)",
+    "topicAudit": "Audit gratuito del sito",
     "topicOther": "Altro",
     "quoteBanner": "Preventivo richiesto per:",
     "planWord": "piano",
@@ -820,14 +886,14 @@
   "FAQ": {
     "title": "Domande frequenti",
     "ctaTitle": "Pronto a iniziare? Richiedi un preventivo gratuito. Risposta entro 48 ore.",
-    "ctaBody": "L'audit gratuito è un'analisi del tuo sito attuale, richiesta solo dal modulo contatti. Ti rispondiamo per iscritto entro 48 ore su cosa impedisce le conversioni, senza impegno.",
+    "ctaBody": "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
     "ctaButton": "Richiedi Preventivo",
     "q1": "Quanto costa un sito web?",
     "a1": "I nostri siti partono da 1.100 € per una landing page, da 1.400 € per un sito vetrina, da 9.500 € per un sito corporate. Ogni progetto riceve un preventivo personalizzato.",
     "q2": "Lavorate con aziende italiane?",
     "a2": "Sì. Operiamo sia in UK che in Italia. Gestiamo contenuti in IT e EN, conformità UK GDPR e GDPR UE, e fatturazione in GBP ed EUR.",
     "q3": "Cos'è l'audit gratuito del sito?",
-    "a3": "L'audit gratuito è un'analisi del tuo sito attuale, richiesta solo dal modulo contatti. Ti rispondiamo per iscritto entro 48 ore su cosa impedisce le conversioni, senza impegno.",
+    "a3": "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
     "q4": "Quanto tempo richiede un progetto web?",
     "a4": "Landing page: 1–2 settimane. Siti completi: 4–8 settimane. E-commerce: 6–12 settimane. App mobile: 3–6 mesi in base alla complessità.",
     "q5": "Quali tecnologie utilizzate?",
@@ -1073,9 +1139,18 @@
       "statusLabel": "A che punto sei?",
       "statusPlaceholder": "Seleziona",
       "statusOptions": [
-        { "value": "evaluating", "label": "Sto ancora valutando" },
-        { "value": "name_decided", "label": "Ho già scelto il nome" },
-        { "value": "had_issues", "label": "Ho già provato ma ho avuto problemi" }
+        {
+          "value": "evaluating",
+          "label": "Sto ancora valutando"
+        },
+        {
+          "value": "name_decided",
+          "label": "Ho già scelto il nome"
+        },
+        {
+          "value": "had_issues",
+          "label": "Ho già provato ma ho avuto problemi"
+        }
       ],
       "consentBefore": "Ho letto l'",
       "consentLink": "informativa privacy",
@@ -1223,6 +1298,107 @@
       "autoReplySubject": "Abbiamo ricevuto la sua candidatura | QC Tech",
       "autoReplyBody": "Gentile {name}, grazie per la candidatura alla posizione {job}. La valuteremo e, se il profilo è in linea, la contatteremo per un colloquio. Quantum Code Technologies Ltd",
       "rateLimited": "Troppi invii in poco tempo. Riprovi tra qualche minuto."
+    }
+  },
+  "freeAudit": {
+    "meta": {
+      "title": "Audit gratuito del sito | QC Tech",
+      "description": "Inviaci il tuo sito e lo analizziamo gratis: design, velocità, visibilità su Google e richieste di contatto. Video e riepilogo scritto entro 48 ore."
+    },
+    "badge": "Gratis · Senza impegno · Risposta entro 48 ore",
+    "title": "Il tuo sito ti porta clienti?",
+    "intro": "Inviaci il tuo sito e lo analizziamo gratis. Entro 48 ore ricevi un breve video e un riepilogo scritto con 3–5 priorità concrete su design, velocità, visibilità su Google e richieste di contatto.",
+    "points": [
+      "Analizzato da una persona, non da un punteggio automatico",
+      "Priorità chiare da applicare con noi o in autonomia",
+      "Azienda UK con sede a Bishop's Stortford, operativa anche in Italia"
+    ],
+    "form": {
+      "title": "Richiedi l'audit gratuito",
+      "hint": "Ci vuole meno di un minuto.",
+      "name": "Nome",
+      "namePlaceholder": "Mario Rossi",
+      "email": "Email",
+      "emailPlaceholder": "mario@tuaazienda.it",
+      "website": "Indirizzo del sito",
+      "websitePlaceholder": "www.tuaazienda.it",
+      "concern": "Cosa ti preoccupa di più?",
+      "concerns": [
+        "Poche richieste di contatto",
+        "Difficile da trovare su Google",
+        "Sembra datato",
+        "Lento o poco usabile da smartphone",
+        "Non ho ancora un sito"
+      ],
+      "notes": "Altro che dovremmo sapere? (facoltativo)",
+      "submit": "Richiedi l'audit gratuito",
+      "sending": "Invio in corso…",
+      "success": "Grazie! Abbiamo ricevuto la tua richiesta. Ti rispondiamo entro 48 ore.",
+      "errorWebsite": "Inserisci l'indirizzo del sito, oppure scegli \"Non ho ancora un sito\".",
+      "errorGeneric": "Qualcosa è andato storto. Riprova o scrivi a hello@qc-tech.co.uk.",
+      "privacy": "Rispondiamo entro 48 ore e non condividiamo mai i tuoi dati.",
+      "messageWebsite": "Sito",
+      "messageConcern": "Preoccupazione principale",
+      "messageNotes": "Note"
+    },
+    "checks": {
+      "title": "Cosa controlliamo",
+      "items": [
+        {
+          "title": "Prima impressione",
+          "body": "Chi visita capisce in cinque secondi cosa fai e perché scegliere te?"
+        },
+        {
+          "title": "Velocità e smartphone",
+          "body": "Quanto è veloce e come funziona sul telefono dei tuoi clienti."
+        },
+        {
+          "title": "Visibilità su Google",
+          "body": "Se chi cerca nella tua zona riesce davvero a trovarti."
+        },
+        {
+          "title": "Richieste di contatto",
+          "body": "Quanto è facile chiamare, prenotare, ordinare o chiedere un preventivo."
+        }
+      ]
+    },
+    "steps": {
+      "title": "Come funziona",
+      "items": [
+        {
+          "title": "Inviaci il sito",
+          "body": "Compila il modulo qui sopra. Ci vuole meno di un minuto."
+        },
+        {
+          "title": "Lo analizziamo",
+          "body": "Una persona del nostro team esamina il sito, pagina per pagina."
+        },
+        {
+          "title": "Ricevi le priorità",
+          "body": "Un breve video e un riepilogo scritto con 3–5 priorità chiare, entro 48 ore. Senza impegno."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Domande",
+      "items": [
+        {
+          "q": "È davvero gratis?",
+          "a": "Sì. Ricevi l'audit sia che lavori con noi sia che non lo fai."
+        },
+        {
+          "q": "Non ho ancora un sito. Posso chiederlo lo stesso?",
+          "a": "Certo. Raccontaci la tua attività e ti diciamo da dove partire."
+        },
+        {
+          "q": "Proverete a vendermi qualcosa?",
+          "a": "Ti diciamo cosa sistemeremmo e quanto costerebbe all'incirca. Se procedere lo decidi solo tu."
+        }
+      ]
+    },
+    "final": {
+      "title": "Scopri cosa potrebbe fare di più il tuo sito.",
+      "button": "Richiedi l'audit gratuito"
     }
   }
 }

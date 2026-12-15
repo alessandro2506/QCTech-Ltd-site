@@ -181,6 +181,8 @@ function serviceWithoutPrice(topic: ContactTopic, locale: "it" | "en"): string {
       return "Quantis PA";
     case "copilot":
       return locale === "it" ? "Copilot Ltd" : "Copilot Ltd";
+    case "audit":
+      return locale === "it" ? "un audit gratuito del sito" : "a free website audit";
     case "other":
       return locale === "it" ? "un servizio QC Tech" : "a QC Tech service";
     default: {
@@ -210,6 +212,8 @@ function serviceWithPrice(topic: ContactTopic, locale: "it" | "en"): string {
       return "Quantis PA";
     case "copilot":
       return locale === "it" ? "Copilot Ltd" : "Copilot Ltd";
+    case "audit":
+      return locale === "it" ? "un audit gratuito del sito" : "a free website audit";
     case "other":
       return locale === "it" ? "un servizio QC Tech" : "a QC Tech service";
     default: {

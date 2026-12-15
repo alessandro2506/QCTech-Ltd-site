@@ -18,6 +18,7 @@
     "projects": "Projects",
     "copilot": "Copilot Ltd",
     "copilotBadge": "New",
+    "freeAudit": "Free audit",
     "contacts": "Contact",
     "privacy": "Privacy Policy",
     "terms": "Terms",
@@ -86,7 +87,11 @@
     "ctaSecondary": "Free website audit",
     "availability": "Taking on new projects",
     "intro": "Websites, web apps and e-commerce for studios, trades and restaurants.",
-    "trust": ["UK company registered in Bishop's Stortford", "Serving Hertfordshire, Cambridge and London", "Reply within 48 hours"],
+    "trust": [
+      "UK company registered in Bishop's Stortford",
+      "Serving Hertfordshire, Cambridge and London",
+      "Reply within 48 hours"
+    ],
     "chipsLabel": "Use cases",
     "chips": [
       {
@@ -123,7 +128,11 @@
           "description": "Landing, brochure, brochure pro or corporate, from a first page to a full site.",
           "fromPrice": "from £480",
           "previewAlt": "Website example",
-          "tags": ["Landing", "Business site", "Corporate"]
+          "tags": [
+            "Landing",
+            "Business site",
+            "Corporate"
+          ]
         },
         {
           "id": "restyle",
@@ -131,7 +140,11 @@
           "description": "A redesign of the site you already have: content, structure and look.",
           "fromPrice": "from £350",
           "previewAlt": "Before and after restyle example",
-          "tags": ["New design", "Reworked structure", "Updated content"]
+          "tags": [
+            "New design",
+            "Reworked structure",
+            "Updated content"
+          ]
         },
         {
           "id": "ecommerce",
@@ -139,7 +152,11 @@
           "description": "Custom stores, catalogue and checkout. Base or Advanced depending on the catalogue.",
           "fromPrice": "from £3,200",
           "previewAlt": "Online store example",
-          "tags": ["Catalogue", "Checkout", "Base or Advanced"]
+          "tags": [
+            "Catalogue",
+            "Checkout",
+            "Base or Advanced"
+          ]
         },
         {
           "id": "app",
@@ -147,7 +164,11 @@
           "description": "MVP or standard apps for iOS and Android, delivered by one team.",
           "fromPrice": "from £6,500",
           "previewAlt": "App screens example",
-          "tags": ["iOS", "Android", "MVP or Standard"]
+          "tags": [
+            "iOS",
+            "Android",
+            "MVP or Standard"
+          ]
         },
         {
           "id": "webapp",
@@ -155,7 +176,11 @@
           "description": "Bespoke tools and portals. Scope and price are set in the quote.",
           "fromPrice": "from £8,000",
           "previewAlt": "Dashboard example",
-          "tags": ["Portals", "Custom tools", "MVP"]
+          "tags": [
+            "Portals",
+            "Custom tools",
+            "MVP"
+          ]
         },
         {
           "id": "seo",
@@ -163,7 +188,11 @@
           "description": "Monthly SEO Base. AEO and GEO only as add-ons alongside SEO, with no guarantee of appearing in AI answers.",
           "fromPrice": "from £500/month",
           "previewAlt": "Search visibility example",
-          "tags": ["SEO Base", "AEO (add-on)", "GEO (add-on)"]
+          "tags": [
+            "SEO Base",
+            "AEO (add-on)",
+            "GEO (add-on)"
+          ]
         },
         {
           "id": "maintenance",
@@ -171,7 +200,11 @@
           "description": "Monthly plan: security updates, monitoring, content changes and bug fixes.",
           "fromPrice": "from £90/month",
           "previewAlt": "Maintenance panel example",
-          "tags": ["Security updates", "Monitoring", "Bug fixes"]
+          "tags": [
+            "Security updates",
+            "Monitoring",
+            "Bug fixes"
+          ]
         }
       ]
     },
@@ -239,10 +272,24 @@
           "fromPrice": "from £480",
           "note": "Landing, brochure, brochure pro or corporate.",
           "items": [
-            { "name": "Landing", "price": "from £900" },
-            { "name": "Brochure", "oldPrice": "£1,200", "price": "from £480", "promo": true },
-            { "name": "Brochure Pro", "price": "from £2,800" },
-            { "name": "Corporate", "price": "from £8,000" }
+            {
+              "name": "Landing",
+              "price": "from £900"
+            },
+            {
+              "name": "Brochure",
+              "oldPrice": "£1,200",
+              "price": "from £480",
+              "promo": true
+            },
+            {
+              "name": "Brochure Pro",
+              "price": "from £2,800"
+            },
+            {
+              "name": "Corporate",
+              "price": "from £8,000"
+            }
           ]
         },
         {
@@ -270,8 +317,14 @@
           "fromPrice": "from £6,500",
           "note": "MVP or standard apps for iOS and Android.",
           "items": [
-            { "name": "MVP", "price": "from £6,500" },
-            { "name": "Standard", "price": "from £12,000" }
+            {
+              "name": "MVP",
+              "price": "from £6,500"
+            },
+            {
+              "name": "Standard",
+              "price": "from £12,000"
+            }
           ]
         },
         {
@@ -280,8 +333,14 @@
           "fromPrice": "from £3,200",
           "note": "Base or Advanced depending on the catalogue.",
           "items": [
-            { "name": "Base", "price": "from £3,200" },
-            { "name": "Advanced", "price": "from £6,500" }
+            {
+              "name": "Base",
+              "price": "from £3,200"
+            },
+            {
+              "name": "Advanced",
+              "price": "from £6,500"
+            }
           ]
         },
         {
@@ -290,8 +349,14 @@
           "fromPrice": "from £75 / month",
           "note": "Monthly packages, separate from website maintenance.",
           "items": [
-            { "name": "Starter", "price": "£75 / month" },
-            { "name": "Digital Presence", "price": "£100 / month" }
+            {
+              "name": "Starter",
+              "price": "£75 / month"
+            },
+            {
+              "name": "Digital Presence",
+              "price": "£100 / month"
+            }
           ]
         }
       ]
@@ -479,6 +544,7 @@
     "topicOwnmenu": "OwnMenu (digital menu)",
     "topicQuantis": "Quantis PA (Personal Assistant)",
     "topicCopilot": "Copilot Ltd (set up a UK Ltd)",
+    "topicAudit": "Free website audit",
     "topicOther": "Other",
     "quoteBanner": "Quote requested for:",
     "planWord": "plan",
@@ -820,14 +886,14 @@
   "FAQ": {
     "title": "Frequently asked questions",
     "ctaTitle": "Ready to start? Request a free quote. We reply within 48 hours.",
-    "ctaBody": "The free website audit is a review of your current site, requested only through the contact form. We reply in writing within 48 hours on what is stopping conversions, with no obligation.",
+    "ctaBody": "The free website audit is a review of your current site, requested through the form on our free audit page. Within 48 hours we send you a short video walkthrough and a written summary of what is stopping conversions, with no obligation.",
     "ctaButton": "Get a Quote",
     "q1": "How much does a website cost?",
     "a1": "Our websites start from £900 for a landing page, from £1,200 for a business website, from £8,000 for a corporate platform. Every project gets a personalised quote.",
     "q2": "Do you work with Italian companies?",
     "a2": "Yes. We operate across both UK and Italy. We handle IT and EN content, UK GDPR and EU GDPR compliance, and billing in both GBP and EUR.",
     "q3": "What is a free site audit?",
-    "a3": "The free website audit is a review of your current site, requested only through the contact form. We reply in writing within 48 hours on what is stopping conversions, with no obligation.",
+    "a3": "The free website audit is a review of your current site, requested through the form on our free audit page. Within 48 hours we send you a short video walkthrough and a written summary of what is stopping conversions, with no obligation.",
     "q4": "How long does a website project take?",
     "a4": "Landing pages: 1–2 weeks. Full websites: 4–8 weeks. E-commerce: 6–12 weeks. Mobile apps: 3–6 months depending on complexity.",
     "q5": "What technologies do you use?",
@@ -1073,9 +1139,18 @@
       "statusLabel": "Where are you right now?",
       "statusPlaceholder": "Select",
       "statusOptions": [
-        { "value": "evaluating", "label": "Still exploring my options" },
-        { "value": "name_decided", "label": "I've already chosen a name" },
-        { "value": "had_issues", "label": "I've tried before but got stuck" }
+        {
+          "value": "evaluating",
+          "label": "Still exploring my options"
+        },
+        {
+          "value": "name_decided",
+          "label": "I've already chosen a name"
+        },
+        {
+          "value": "had_issues",
+          "label": "I've tried before but got stuck"
+        }
       ],
       "consentBefore": "I have read the ",
       "consentLink": "privacy notice",
@@ -1223,6 +1298,107 @@
       "autoReplySubject": "We have received your application | QC Tech",
       "autoReplyBody": "Dear {name}, thank you for applying for the {job} position. We will review your application and, if your profile is a good fit, we will contact you to arrange a conversation. Quantum Code Technologies Ltd",
       "rateLimited": "Too many submissions in a short time. Please try again in a few minutes."
+    }
+  },
+  "freeAudit": {
+    "meta": {
+      "title": "Free website audit | QC Tech",
+      "description": "Send us your website and we'll review it for free: design, speed, Google visibility and enquiries. Video walkthrough and written summary within 48 hours."
+    },
+    "badge": "Free · No obligation · Reply within 48 hours",
+    "title": "Is your website bringing you customers?",
+    "intro": "Send us your site and we'll review it for free. Within 48 hours you get a short video walkthrough and a written summary with 3–5 practical priorities on design, speed, Google visibility and enquiries.",
+    "points": [
+      "Reviewed by a person, not an automated score",
+      "Clear priorities you can act on, with us or on your own",
+      "UK company in Bishop's Stortford, serving Hertfordshire, Cambridge and London"
+    ],
+    "form": {
+      "title": "Get your free audit",
+      "hint": "Takes less than a minute.",
+      "name": "Your name",
+      "namePlaceholder": "Jane Smith",
+      "email": "Email",
+      "emailPlaceholder": "jane@yourbusiness.co.uk",
+      "website": "Website address",
+      "websitePlaceholder": "www.yourbusiness.co.uk",
+      "concern": "What worries you most?",
+      "concerns": [
+        "Not enough enquiries",
+        "Hard to find on Google",
+        "It looks outdated",
+        "Slow or broken on mobile",
+        "I don't have a website yet"
+      ],
+      "notes": "Anything else we should know? (optional)",
+      "submit": "Get my free audit",
+      "sending": "Sending…",
+      "success": "Thank you! We've received your request. You'll hear from us within 48 hours.",
+      "errorWebsite": "Please enter your website address, or choose \"I don't have a website yet\".",
+      "errorGeneric": "Something went wrong. Please try again or email hello@qc-tech.co.uk.",
+      "privacy": "We reply within 48 hours and never share your details.",
+      "messageWebsite": "Website",
+      "messageConcern": "Main concern",
+      "messageNotes": "Notes"
+    },
+    "checks": {
+      "title": "What we check",
+      "items": [
+        {
+          "title": "First impression",
+          "body": "Does a visitor understand what you do, and why you, in five seconds?"
+        },
+        {
+          "title": "Speed and mobile",
+          "body": "How fast it loads and how it works on the phone your customers use."
+        },
+        {
+          "title": "Google visibility",
+          "body": "Whether people searching in your area can actually find you."
+        },
+        {
+          "title": "Enquiries",
+          "body": "How easy it is to call, book, order or ask for a quote."
+        }
+      ]
+    },
+    "steps": {
+      "title": "How it works",
+      "items": [
+        {
+          "title": "Send your site",
+          "body": "Fill in the form above. It takes less than a minute."
+        },
+        {
+          "title": "We review it",
+          "body": "A member of our team goes through your site, page by page."
+        },
+        {
+          "title": "You get your priorities",
+          "body": "A short video and a written summary with 3–5 clear priorities, within 48 hours. No obligation."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Questions",
+      "items": [
+        {
+          "q": "Is it really free?",
+          "a": "Yes. You get the audit whether or not you work with us afterwards."
+        },
+        {
+          "q": "I don't have a website yet. Can I still ask?",
+          "a": "Of course. Tell us about your business and we'll suggest where to start."
+        },
+        {
+          "q": "Will you try to sell me something?",
+          "a": "We'll tell you what we'd fix and roughly what it costs. Whether to go ahead is entirely up to you."
+        }
+      ]
+    },
+    "final": {
+      "title": "Find out what your website could be doing better.",
+      "button": "Get my free audit"
     }
   }
 }

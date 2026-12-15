@@ -27,6 +27,8 @@ export function contactTopicLabel(
       return f.topicQuantis;
     case "copilot":
       return f.topicCopilot;
+    case "audit":
+      return f.topicAudit;
     case "other":
       return f.topicOther;
   }

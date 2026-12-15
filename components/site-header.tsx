@@ -127,7 +127,7 @@ export function SiteHeader() {
             </div>
             <Link
               href="/contatti"
-              className="inline-flex h-10 items-center rounded-full bg-[var(--light-primary)] px-5 text-sm font-semibold text-white transition hover:brightness-110"
+              className="inline-flex h-10 items-center rounded-full xl:whitespace-nowrap bg-[var(--light-primary)] px-5 text-sm font-semibold text-white transition hover:brightness-110"
             >
               {t("quote")}
             </Link>
