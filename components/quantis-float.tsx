@@ -224,7 +224,7 @@ export function QuantisFloat({
 
   const markSrc =
     placement === "hero"
-      ? "/quantis/quantis-mark-512.webp"
+      ? "/brand/qc-tech-symbol-512.webp"
       : "/quantis/quantis-mark.webp";
 
   return (

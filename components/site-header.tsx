@@ -90,7 +90,7 @@ export function SiteHeader() {
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  className="text-[var(--light-text)]"
+                  className={`text-[var(--light-text)]${"wide" in item && item.wide ? " site-nav-wide" : ""}`}
                 >
                   <NavItemLabel item={item} t={t} />
                 </Link>

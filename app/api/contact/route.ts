@@ -1,34 +1,30 @@
 import { NextResponse } from "next/server";
-import nodemailer from "nodemailer";
 import { siteConfig } from "@/app.config";
 import {
+  apiContactFieldLabels,
   apiContactStrings,
   apiErrors,
   contactTopicLabel,
 } from "@/lib/contact-labels";
-import { isContactTopic, sanitizeText } from "@/lib/contact";
+import {
+  BUDGET_VALUES,
+  DECISION_VALUES,
+  TIMELINE_VALUES,
+  isContactTopic,
+  sanitizeText,
+} from "@/lib/contact";
+import { envPrefix, transporter, transporterNoReply } from "@/lib/mail";
+import {
+  clientIp,
+  crmCardHtml,
+  escapeHtml,
+  generateLeadId,
+  makeRateLimiter,
+} from "@/lib/lead";
+
+const rateLimited = makeRateLimiter(10 * 60 * 1000, 8);
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-const transporter = nodemailer.createTransport({
-  host: "smtps.aruba.it",
-  port: 465,
-  secure: true,
-  auth: {
-    user: process.env.SMTP_USER,
-    pass: process.env.SMTP_PASS,
-  },
-});
-
-const transporterNoReply = nodemailer.createTransport({
-  host: "smtps.aruba.it",
-  port: 465,
-  secure: true,
-  auth: {
-    user: process.env.SMTP_NOREPLY_USER,
-    pass: process.env.SMTP_NOREPLY_PASS,
-  },
-});
 
 function getRequestLocale(request: Request): "it" | "en" {
   const referer = request.headers.get("referer") ?? "";
@@ -43,6 +39,10 @@ function getRequestLocale(request: Request): "it" | "en" {
 export async function POST(request: Request) {
   const fallbackLocale = getRequestLocale(request);
   const fallbackErrors = apiErrors(fallbackLocale);
+
+  if (rateLimited(clientIp(request))) {
+    return NextResponse.json({ error: fallbackErrors.sendFailed }, { status: 429 });
+  }
 
   const to = process.env.CONTACT_TO_EMAIL?.trim();
   const from = process.env.SMTP_USER?.trim();
@@ -86,8 +86,27 @@ export async function POST(request: Request) {
   const plan = sanitizeText(o.plan, 120) ?? "";
   const section = sanitizeText(o.section, 200) ?? "";
 
+  const company = sanitizeText(o.company, 200) ?? "";
+  const phone = sanitizeText(o.phone, 40) ?? "";
+  const pick = <T extends readonly string[]>(v: unknown, list: T): T[number] | "" =>
+    typeof v === "string" && (list as readonly string[]).includes(v) ? v : "";
+  const budget = pick(o.budget, BUDGET_VALUES);
+  const timeline = pick(o.timeline, TIMELINE_VALUES);
+  const decision = pick(o.decision, DECISION_VALUES);
+  const consentPrivacy = o.consentPrivacy === true;
+  const consentMarketing = o.consentMarketing === true;
+
+  // Honeypot: i bot compilano il campo nascosto; rispondiamo "ok" senza inviare nulla.
+  if (typeof o.website === "string" && o.website.trim() !== "") {
+    return NextResponse.json({ ok: true });
+  }
+
   if (!name || !email || !message || !topicRaw || !isContactTopic(topicRaw)) {
     return NextResponse.json({ error: errors.fields }, { status: 400 });
+  }
+
+  if (!consentPrivacy) {
+    return NextResponse.json({ error: errors.consent }, { status: 400 });
   }
 
   if (!EMAIL_RE.test(email)) {
@@ -98,13 +117,24 @@ export async function POST(request: Request) {
   const subjectParts = [L.emailSubjectPrefix, topicLabel];
   if (plan) subjectParts.push(`(${plan})`);
 
+  const leadId = generateLeadId("C");
+  const lbl = (key: string, v: string) => {
+    const f = apiContactFieldLabels(uiLocale);
+    return (f as Record<string, Record<string, string>>)[key]?.[v] ?? v;
+  };
   const internalHtml = `
+    ${crmCardHtml({ leadId, source: `Sito · form contatti · ${uiLocale.toUpperCase()}`, locale: uiLocale, marketing: consentMarketing })}
     <h2>${escapeHtml(L.emailHeading)}</h2>
     <p><strong>${escapeHtml(L.emailTopic)}:</strong> ${escapeHtml(topicLabel)}</p>
     ${plan ? `<p><strong>${escapeHtml(L.emailPlan)}:</strong> ${escapeHtml(plan)}</p>` : ""}
     ${section ? `<p><strong>${escapeHtml(L.emailSection)}:</strong> ${escapeHtml(section)}</p>` : ""}
     <p><strong>${escapeHtml(L.emailName)}:</strong> ${escapeHtml(name)}</p>
     <p><strong>${escapeHtml(L.emailEmail)}:</strong> ${escapeHtml(email)}</p>
+    ${company ? `<p><strong>Azienda:</strong> ${escapeHtml(company)}</p>` : ""}
+    ${phone ? `<p><strong>Telefono:</strong> ${escapeHtml(phone)}</p>` : ""}
+    ${budget ? `<p><strong>Budget:</strong> ${escapeHtml(lbl("budget", budget))}</p>` : ""}
+    ${timeline ? `<p><strong>Tempistica:</strong> ${escapeHtml(lbl("timeline", timeline))}</p>` : ""}
+    ${decision ? `<p><strong>Chi decide:</strong> ${escapeHtml(lbl("decision", decision))}</p>` : ""}
     <hr />
     <p><strong>${escapeHtml(L.emailMessage)}</strong></p>
     <pre style="white-space:pre-wrap;font-family:sans-serif">${escapeHtml(message)}</pre>
@@ -116,7 +146,7 @@ export async function POST(request: Request) {
 <div style="font-family:sans-serif;max-width:600px;margin:0 auto">
   <img src="https://www.qc-tech.co.uk/logo-full.svg" alt="QC Tech" style="height:48px;margin-bottom:24px" />
   <h2 style="color:#1A3A5C">Thank you, ${escapeHtml(name)}!</h2>
-  <p>We have received your message and will get back to you within <strong>48 hours</strong>.</p>
+  <p>We have received your message and will get back to you within <strong>48 working hours</strong>.</p>
   <p><strong>Your enquiry:</strong> ${escapeHtml(topicLabel)}${plan ? `, ${escapeHtml(plan)}` : ""}</p>
   <p><strong>Message:</strong></p>
   <p style="background:#f5f5f5;padding:12px;border-radius:6px;white-space:pre-wrap">${escapeHtml(message)}</p>
@@ -129,7 +159,7 @@ export async function POST(request: Request) {
 <div style="font-family:sans-serif;max-width:600px;margin:0 auto">
   <img src="https://www.qc-tech.co.uk/logo-full.svg" alt="QC Tech" style="height:48px;margin-bottom:24px" />
   <h2 style="color:#1A3A5C">Grazie, ${escapeHtml(name)}!</h2>
-  <p>Abbiamo ricevuto il tuo messaggio e ti risponderemo entro <strong>48 ore</strong>.</p>
+  <p>Abbiamo ricevuto il tuo messaggio e ti risponderemo entro <strong>48 ore lavorative</strong>.</p>
   <p><strong>La tua richiesta:</strong> ${escapeHtml(topicLabel)}${plan ? `, ${escapeHtml(plan)}` : ""}</p>
   <p><strong>Messaggio:</strong></p>
   <p style="background:#f5f5f5;padding:12px;border-radius:6px;white-space:pre-wrap">${escapeHtml(message)}</p>
@@ -144,7 +174,7 @@ export async function POST(request: Request) {
       from: `"QC Tech Contact Form" <${from}>`,
       to,
       replyTo: email,
-      subject: subjectParts.join(" "),
+      subject: `${envPrefix()}${subjectParts.join(" ")}`,
       html: internalHtml,
     });
   } catch (err) {
@@ -169,12 +199,4 @@ export async function POST(request: Request) {
   }
 
   return NextResponse.json({ ok: true });
-}
-
-function escapeHtml(s: string) {
-  return s
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
 }

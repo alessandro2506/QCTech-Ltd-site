@@ -36,6 +36,15 @@ export const navRoutes = [
     key: "copilot" as const,
     badgeKey: "copilotBadge" as const,
   },
+  // wide: nel menu a pillola compaiono solo da 1280px in su (sotto restano nel menu mobile, nel footer e nella sitemap).
+  { href: "/prezzi" as const, key: "pricing" as const, wide: true as boolean },
+  { href: "/client-introducer" as const, key: "introducer" as const, wide: true as boolean },
   { href: "/audit-gratuito" as const, key: "freeAudit" as const },
   { href: "/contatti" as const, key: "contacts" as const },
+];
+
+/** Pagine raggiungibili da footer (e sitemap) ma non dal menu principale, per non affollare l'header. */
+export const footerExtraRoutes = [
+  { href: "/processo" as const, key: "process" as const },
+  { href: "/settori" as const, key: "sectors" as const },
 ];

@@ -17,7 +17,7 @@
     "blog": "Blog",
     "projects": "Progetti",
     "copilot": "Copilot Ltd",
-    "copilotBadge": "Novità",
+    "copilotBadge": "Lista d'attesa",
     "freeAudit": "Audit gratuito",
     "contacts": "Contatti",
     "privacy": "Privacy Policy",
@@ -29,7 +29,11 @@
     "navLabel": "Navigazione",
     "openMenu": "Apri menu",
     "langIt": "IT",
-    "langEn": "EN"
+    "langEn": "EN",
+    "pricing": "Prezzi",
+    "introducer": "Client Introducer",
+    "process": "Processo",
+    "sectors": "Settori"
   },
   "footer": {
     "careers": "Lavora con noi",
@@ -84,7 +88,7 @@
     "headlineLead": "Siti che portano richieste.",
     "headlineEmphasis": "Sistemi che fanno risparmiare tempo.",
     "ctaPrimary": "Richiedi un audit gratuito del sito",
-    "ctaSecondary": "Prenota una discovery call",
+    "ctaSecondary": "Richiedi una discovery call",
     "availability": "Disponibili per nuovi progetti",
     "intro": "Bishop's Stortford, Hertfordshire, al servizio di Cambridge e Londra.",
     "trust": [
@@ -126,8 +130,8 @@
         {
           "id": "web",
           "title": "Siti web",
-          "description": "Landing, vetrina, vetrina pro o corporate, dal primo contatto al sito completo.",
-          "fromPrice": "da €490",
+          "description": "Landing da €1.100, vetrina da €1.400, corporate da €9.500. Welcome €490 per i primi 50 clienti, si applicano condizioni.",
+          "fromPrice": "da €1.100",
           "previewAlt": "Esempio di sito web",
           "tags": [
             "Landing",
@@ -138,8 +142,8 @@
         {
           "id": "restyle",
           "title": "Restyle sito web",
-          "description": "Ridisegno del sito esistente: contenuti, struttura e aspetto aggiornati.",
-          "fromPrice": "da €420",
+          "description": "Ridisegno del sito esistente: contenuti, struttura e aspetto aggiornati. €420 con l'offerta Welcome, si applicano condizioni.",
+          "fromPrice": "da €840",
           "previewAlt": "Esempio di restyle prima e dopo",
           "tags": [
             "Nuovo design",
@@ -150,7 +154,7 @@
         {
           "id": "ecommerce",
           "title": "E-commerce",
-          "description": "Negozi su misura, catalogo e checkout. Base o Advanced in base al catalogo.",
+          "description": "Negozi su misura, catalogo e checkout. Base da €3.800; e-commerce complesso e portali da €11.900.",
           "fromPrice": "da €3.800",
           "previewAlt": "Esempio di negozio online",
           "tags": [
@@ -175,7 +179,7 @@
           "id": "webapp",
           "title": "Web app e portali",
           "description": "Strumenti e portali su misura. Ambito e prezzo si definiscono in preventivo.",
-          "fromPrice": "da £10.000",
+          "fromPrice": "da €11.900",
           "previewAlt": "Esempio di dashboard",
           "tags": [
             "Portali",
@@ -211,7 +215,7 @@
     },
     "projects": {
       "title": "Progetti",
-      "intro": "Siti e app realizzati per i nostri clienti, e i prodotti SaaS che sviluppiamo noi.",
+      "intro": "Siti di esempio che mostrano il tipo di lavoro che facciamo, e i prodotti SaaS che sviluppiamo noi.",
       "ownProductBadge": "Prodotto QC Tech",
       "productsTitle": "Prodotti QC Tech",
       "productsIntro": "Piattaforme SaaS sviluppate da QC Tech.",
@@ -222,7 +226,7 @@
       "productLabel": "Tipologia di prodotto",
       "clientLabel": "Tipologia di cliente",
       "descriptionLabel": "Descrizione",
-      "realizedTitle": "Siti realizzati",
+      "realizedTitle": "Siti di esempio",
       "labels": {
         "quipalermo": "QuiPalermo",
         "hotel-boutique": "Hotel boutique",
@@ -237,7 +241,8 @@
         "educazione-cinofila": "Educazione cinofila",
         "ambulatorio-veterinario": "Ambulatorio veterinario",
         "centro-cinofilo-demo": "Centro cinofilo"
-      }
+      },
+      "demoNote": "Alcuni sono siti concept o demo realizzati per mostrare il nostro approccio, non progetti live per clienti."
     },
     "method": {
       "title": "Come lavoriamo",
@@ -259,7 +264,8 @@
           "title": "Lancio e supporto",
           "body": "Messa online, consegna e supporto dopo il lancio."
         }
-      ]
+      ],
+      "allLink": "Vedi il processo completo"
     },
     "plans": {
       "title": "Piani",
@@ -378,23 +384,23 @@
       "sme": {
         "tag": "Siti per PMI",
         "headline": "Un sito che porta richieste",
-        "price": "Welcome £480 · Vetrina Pro da £2.800",
+        "price": "Welcome €490 · Vetrina Pro da €3.300",
         "points": [
-          "Welcome £480: per i nostri primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi; £80/mese per i primi 6 mesi invece di £160). Ambito selezionato, non illimitato.",
-          "Vetrina Pro da £2.800: 6–10 pagine, CMS, blog e mappa.",
-          "Restyle, Google Business Profile (£55/mese) e manutenzione del sito a £90, £160, £280 o £500 al mese."
+          "Welcome €490: per i nostri primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi; €95/mese per i primi 6 mesi invece di €190). Ambito selezionato, non illimitato.",
+          "Vetrina Pro da €3.300: 6–10 pagine, CMS, blog e mappa.",
+          "Restyle, Google Business Profile (€65/mese) e manutenzione del sito a €110, €190, €335 o €600 al mese."
         ],
         "cta": "Vedi i piani per siti"
       },
       "portals": {
         "tag": "Portali e Automazione",
         "headline": "Sistemi che fanno risparmiare tempo",
-        "price": "Web app e portali da £10.000",
+        "price": "Web app e portali da €11.900",
         "points": [
           "Prima una discovery a pagamento, poi un ambito chiuso: il preventivo non cambia se l'ambito non cambia.",
           "Pagamenti a fasi, indicati nel contratto.",
-          "E-commerce da £3.200, a preventivo in base all'ambito.",
-          "Manutenzione di web app e app a £220, £380 o £650 al mese. I piani per siti non si applicano a prodotti con accesso, ruoli o dati sensibili."
+          "E-commerce da €3.800, a preventivo in base all'ambito.",
+          "Manutenzione di web app e app a €260, €450 o €775 al mese. I piani per siti non si applicano a prodotti con accesso, ruoli o dati sensibili."
         ],
         "cta": "Parliamo del tuo progetto"
       }
@@ -424,13 +430,14 @@
           "body": "Cliniche, studi e professionisti: un sito chiaro e le richieste dei clienti gestite in un unico posto."
         }
       ],
-      "cta": "Richiedi un audit gratuito del sito"
+      "cta": "Richiedi un audit gratuito del sito",
+      "allLink": "Vedi tutti i settori"
     }
   },
   "pricingWeb": {
     "eyebrow": "Sito web professionale",
     "title": "Il sito giusto per ogni fase di crescita.",
-    "description": "Dalla landing page ad alto impatto al sito corporate completo, prezzo fisso, zero sorprese.",
+    "description": "Dalla landing page al sito corporate completo. I prezzi di partenza sono pubblici e il prezzo finale è definito in un preventivo scritto. Rispondiamo entro 48 ore lavorative e non condividiamo mai i tuoi dati.",
     "cta": "Richiedi un preventivo: Sito web",
     "plans": [
       {
@@ -591,13 +598,13 @@
     ]
   },
   "contactForm": {
-    "topicPlaceholder": "Seleziona un argomento",
-    "topicWeb": "Sito web professionale",
+    "topicPlaceholder": "Seleziona un servizio",
+    "topicWeb": "Siti web (nuovo sito)",
     "topicMobile": "App mobile (RN / Flutter)",
-    "topicEcommerce": "E-commerce / inventory",
-    "topicPresence": "Gestione Presenza Digitale",
+    "topicEcommerce": "E-commerce",
+    "topicPresence": "Google Business Profile e presenza digitale",
     "topicOwnmenu": "OwnMenu (menù digitale)",
-    "topicQuantis": "Quantis PA (Personal Assistant)",
+    "topicQuantis": "Q.U.A.N.T.I.S. P.A. (assistente AI)",
     "topicCopilot": "Copilot Ltd (aprire una Ltd nel Regno Unito)",
     "topicAudit": "Audit gratuito del sito",
     "topicOther": "Altro",
@@ -621,7 +628,43 @@
     "selectPlanPlaceholder": "Seleziona",
     "messageDetailsLabel": "Dettagli aggiuntivi (opzionale)",
     "messagePlanIncluded": "Riepilogo piano (incluso nel messaggio)",
-    "topicWord": "argomento"
+    "topicWord": "argomento",
+    "topicRestyle": "Restyle del sito",
+    "topicPortals": "Portali e Automazione (web app, portali)",
+    "topicMaintenance": "Manutenzione",
+    "topicIntroducer": "Client Introducer",
+    "company": "Azienda (facoltativo)",
+    "phone": "Telefono (facoltativo)",
+    "budget": "Fascia di budget (facoltativo)",
+    "budgetPlaceholder": "Seleziona",
+    "budgetOptions": {
+      "lt1k": "Sotto €1.200",
+      "1to3k": "€1.200 – €3.600",
+      "3to10k": "€3.600 – €11.900",
+      "gt10k": "Oltre €11.900",
+      "unsure": "Non lo so ancora"
+    },
+    "timeline": "Quando vuoi iniziare? (facoltativo)",
+    "timelinePlaceholder": "Seleziona",
+    "timelineOptions": {
+      "asap": "Il prima possibile",
+      "1to3m": "Tra 1 e 3 mesi",
+      "3to6m": "Tra 3 e 6 mesi",
+      "explore": "Sto solo valutando"
+    },
+    "decision": "Chi decide? (facoltativo)",
+    "decisionPlaceholder": "Seleziona",
+    "decisionOptions": {
+      "me": "Decido io",
+      "shared": "Decido insieme ad altri",
+      "other": "Decide un'altra persona"
+    },
+    "consentPrivacyBefore": "Ho letto la ",
+    "consentPrivacyLink": "Privacy Policy",
+    "consentPrivacyAfter": " e accetto di essere contattato in merito a questa richiesta. *",
+    "consentMarketing": "Desidero ricevere anche novità e offerte occasionali di QC Tech via email (facoltativo, separato dal consenso precedente; puoi revocarlo in qualsiasi momento).",
+    "errorConsent": "Conferma di aver letto la Privacy Policy.",
+    "replyPromise": "Rispondiamo entro 48 ore lavorative."
   },
   "contactsPage": {
     "eyebrow": "Contatti",
@@ -631,12 +674,12 @@
     "formTitle": "Modulo richiesta",
     "formHint": "Le richieste sono inviate in modo sicuro al nostro team via email.",
     "socialProof": {
-      "guarantee": "Risposta entro 48 ore",
+      "guarantee": "Risposta entro 48 ore lavorative",
       "freeQuote": "Preventivo gratuito e senza impegno"
     }
   },
   "ctaBanner": {
-    "text": "Pronto a iniziare? Richiedi un preventivo gratuito. Risposta entro 48 ore.",
+    "text": "Pronto a iniziare? Richiedi un preventivo gratuito. Risposta entro 48 ore lavorative.",
     "cta": "Richiedi Preventivo"
   },
   "Contact": {
@@ -650,7 +693,7 @@
       "satTime": "Chiuso",
       "sun": "Domenica",
       "sunTime": "Chiuso",
-      "note": "Rispondiamo a email e messaggi WhatsApp entro 48 ore, anche fuori dall'orario di ufficio."
+      "note": "Rispondiamo a email e messaggi WhatsApp entro 48 ore lavorative, anche fuori dall'orario di ufficio."
     }
   },
   "servicesPage": {
@@ -659,7 +702,7 @@
     "intro": "Ogni offerta è strutturata per ridurre rischio, accelerare time-to-value e collegare investimenti marketing a risultati misurabili.",
     "sectorsEyebrow": "Collaborazioni attive",
     "sectorsTitle": "Settori in cui operiamo",
-    "sectorsIntro": "Lavoriamo attivamente con strutture operative reali: siti, portali, integrazioni e strumenti digitali portati in produzione per questi verticali.",
+    "sectorsIntro": "Siti, portali, integrazioni e strumenti digitali per attività di questi settori.",
     "sectors": [
       {
         "id": "hotel",
@@ -713,7 +756,7 @@
         "bullets": [
           "Siti corporate con casi studio, team e aree di competenza",
           "Landing per servizi, webinar e acquisizione contatti qualificati",
-          "Blog, risorse e SEO per posizionamento su nicchie B2B"
+          "Blog, risorse e SEO per nicchie B2B"
         ]
       },
       {
@@ -731,7 +774,7 @@
         "id": "veterinario",
         "label": "Sanità & Veterinaria",
         "title": "Cliniche, studi medici e veterinari",
-        "description": "Esperienza con strutture sanitarie e cliniche veterinarie: siti istituzionali, prenotazioni, educazione al paziente e conformità privacy.",
+        "description": "Siti per strutture sanitarie e cliniche veterinarie: siti istituzionali, prenotazioni, educazione al paziente e attenzione alla privacy.",
         "bullets": [
           "Siti chiari per servizi, orari, urgenze e reparti",
           "Moduli richiesta appuntamento e reminder (dove applicabile)",
@@ -739,8 +782,8 @@
         ]
       }
     ],
-    "pastSectorsTitle": "Settori in cui abbiamo già operato",
-    "pastSectorsIntro": "Progetti portati in produzione, prova concreta della nostra capacità di consegnare in questi verticali, non solo pianificare.",
+    "pastSectorsTitle": "Esempi di progetti per settore",
+    "pastSectorsIntro": "Esempi anonimi del tipo di progetto che seguiamo in ciascun settore. Non è un elenco di clienti: chiedici i dettagli su ognuno.",
     "pastSectors": [
       {
         "id": "ristorazione",
@@ -890,7 +933,8 @@
     "body": "Body non valido",
     "fields": "Campi obbligatori mancanti o non validi.",
     "emailInvalid": "Email non valida.",
-    "sendFailed": "Invio non riuscito. Riprova più tardi."
+    "sendFailed": "Invio non riuscito. Riprova più tardi.",
+    "consent": "Conferma di aver letto la Privacy Policy."
   },
   "Metadata": {
     "title": "Siti web a Bishop's Stortford, Cambridge e Londra | QC Tech",
@@ -917,7 +961,7 @@
   "Services": {
     "web": {
       "title": "Siti web che generano contatti",
-      "description": "Dalla landing page al sito corporate completo. Costruiti per posizionarsi su Google e convertire i visitatori in richieste. Performance, mobile e SEO al primo posto."
+      "description": "Dalla landing page al sito corporate completo. Costruiti per farsi trovare nelle ricerche locali e trasformare i visitatori in richieste. Veloci, mobile-first e pronti per la SEO."
     },
     "ecommerce": {
       "title": "E-commerce ottimizzato per vendere",
@@ -940,39 +984,39 @@
   },
   "FAQ": {
     "title": "Domande frequenti",
-    "ctaTitle": "Pronto a iniziare? Richiedi un preventivo gratuito. Risposta entro 48 ore.",
-    "ctaBody": "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
+    "ctaTitle": "Pronto a iniziare? Richiedi un preventivo gratuito. Risposta entro 48 ore lavorative.",
+    "ctaBody": "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore lavorative ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
     "ctaButton": "Richiedi Preventivo",
     "q1": "Quanto costa un sito web?",
-    "a1": "Le landing page partono da £900. L'offerta Welcome è £480 per i primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi) e con un ambito selezionato. Fuori dall'offerta, i siti vetrina partono da £1.200, la Vetrina Pro da £2.800 e i siti corporate da £8.000. Web app e portali partono da £10.000. Ogni progetto riceve un preventivo personalizzato.",
+    "a1": "Le landing page partono da €1.100. L'offerta Welcome è €490 per i primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi) e con un ambito selezionato. Fuori dall'offerta, i siti vetrina partono da €1.400, la Vetrina Pro da €3.300 e i siti corporate da €9.500. Web app e portali partono da €11.900. Ogni progetto riceve un preventivo personalizzato.",
     "q2": "Lavorate con aziende italiane?",
-    "a2": "Sì. Operiamo sia in UK che in Italia. Gestiamo contenuti in IT e EN, conformità UK GDPR e GDPR UE, e fatturazione in GBP ed EUR.",
+    "a2": "Sì. Operiamo sia in UK che in Italia. Gestiamo contenuti in IT e EN, lavoriamo tenendo conto di UK GDPR e GDPR UE, e fatturiamo in GBP ed EUR.",
     "q3": "Cos'è l'audit gratuito del sito?",
-    "a3": "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
+    "a3": "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore lavorative ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
     "q4": "Quanto tempo richiede un progetto web?",
     "a4": "Landing page: 1–2 settimane. Siti completi: 4–8 settimane. E-commerce: 6–12 settimane. App mobile: 3–6 mesi in base alla complessità.",
     "q5": "Quali tecnologie utilizzate?",
     "a5": "Next.js, React Native, Tailwind CSS, TypeScript, Supabase e integrazioni AI (OpenAI, Google Vision). Scegliamo lo strumento giusto per ogni progetto, non quello di tendenza.",
     "q6": "Come faccio a iniziare a sviluppare un sito web per la mia attività?",
-    "a6": "Il primo passo è descriverci il progetto dal modulo contatti: rispondiamo entro 48 ore con una proposta chiara, senza impegno.",
+    "a6": "Il primo passo è descriverci il progetto dal modulo contatti: rispondiamo entro 48 ore lavorative con una proposta chiara, senza impegno.",
     "q7": "Voglio aprire un'azienda, ho bisogno di un sito web fin dal primo giorno?",
     "a7": "Non necessariamente, ma avere una presenza digitale professionale fin dall'inizio aumenta significativamente la credibilità con potenziali clienti, investitori e partner. Anche una landing page ben costruita con la tua offerta, i contatti e una chiara call to action può generare richieste immediatamente. Possiamo portarti online in 1–2 settimane.",
     "q8": "Qual è la differenza tra un sito web e un'applicazione web?",
     "a8": "Un sito web presenta informazioni, è ciò che gli utenti leggono e navigano. Un'applicazione web permette agli utenti di interagire, accedere, gestire dati, effettuare acquisti o compiere azioni. La maggior parte delle aziende moderne ha bisogno di un ibrido: un sito che abbia un bell'aspetto e che esegua anche azioni come prenotazioni, acquisti o gestione degli account. Noi realizziamo entrambi.",
     "q9": "Come scelgo l'agenzia giusta per sviluppare il mio sito o la mia app?",
-    "a9": "Cerca tre cose: un portfolio chiaro con risultati reali, prezzi trasparenti senza costi nascosti, e un team che chiede dei tuoi obiettivi di business prima di parlare di tecnologia. Diffida delle agenzie che iniziano dagli strumenti e dai framework invece che dai risultati. Noi partiamo sempre dal problema di business, non dallo stack tecnologico.",
+    "a9": "Cerca tre cose: un portfolio chiaro che spiega cosa è stato fatto e perché, prezzi trasparenti senza costi nascosti, e un team che chiede dei tuoi obiettivi di business prima di parlare di tecnologia. Diffida delle agenzie che iniziano dagli strumenti e dai framework invece che dai risultati. Noi partiamo sempre dal problema di business, non dallo stack tecnologico.",
     "q10": "Potete ridisegnare il mio sito esistente senza perdere il posizionamento su Google?",
     "a10": "Sì, e questo è fondamentale. Un redesign fatto senza cura per la SEO può distruggere anni di posizionamento. Conduciamo un audit SEO completo prima di qualsiasi redesign, preserviamo tutti gli URL esistenti o impostiamo i redirect corretti, e trasferiamo tutti i dati strutturati e i metadati. La tua visibilità su Google è protetta durante l'intero processo.",
     "q11": "Offrite manutenzione del sito web dopo il lancio?",
-    "a11": "Sì. Offriamo piani di manutenzione mensile a partire da €110/mese che includono aggiornamenti di sicurezza, monitoraggio delle performance, modifiche ai contenuti, correzione di bug e controllo dell'uptime. I clienti a lungo termine hanno anche tempi di risposta prioritari. Un sito senza manutenzione è un rischio, ci assicuriamo che il tuo rimanga veloce, sicuro e aggiornato.",
+    "a11": "Sì. Offriamo piani di manutenzione mensile a partire da €110/mese. I piani comprendono aggiornamenti di sicurezza, monitoraggio delle performance, modifiche ai contenuti e correzione di bug, e l'ambito cresce con il piano: €110, €190, €335 o €600 al mese per i siti. Web app e app hanno piani dedicati (€260, €450 o €775 al mese). Un sito senza manutenzione è una passività: ci assicuriamo che il tuo resti veloce, sicuro e aggiornato.",
     "q12": "Potete integrare l'AI nel mio sito o nella mia app?",
     "a12": "Assolutamente sì. L'integrazione AI è una delle nostre competenze principali. Implementiamo AI per: chatbot intelligenti e automazione del servizio clienti, analisi e moderazione dei contenuti, motori di personalizzazione, ricerca predittiva, riconoscimento delle immagini e reportistica automatizzata. Utilizziamo OpenAI, Google AI e modelli personalizzati in base al caso d'uso, sempre dove aggiunge valore reale al business.",
     "q13": "Cos'è un MVP e ne ho bisogno per la mia idea di app?",
     "a13": "Un MVP (Minimum Viable Product) è la versione più piccola della tua app che offre valore reale agli utenti e ti permette di testare la domanda di mercato prima di investire nel prodotto completo. Per la maggior parte delle nuove idee di app, iniziare con un MVP è l'approccio giusto, riduce il rischio, accelera il time to market e genera feedback reali dagli utenti. Siamo specializzati nella realizzazione di MVP ben ingegnerizzati e progettati per scalare.",
     "q14": "Come gestite la privacy dei dati e la conformità GDPR?",
-    "a14": "Tutti i nostri progetti sono costruiti con la privacy by design. Implementiamo la gestione del consenso ai cookie, le informative sulla privacy, i principi di minimizzazione dei dati e la gestione sicura dei dati fin dal primo giorno. Per i clienti UK seguiamo il UK GDPR; per i clienti UE seguiamo il GDPR europeo; per i clienti globali applichiamo il più restrittivo dei due come baseline. Forniamo anche consulenza su quali processori di dati e servizi di terze parti siano conformi.",
+    "a14": "Progettiamo con la privacy in mente fin dal primo giorno: consenso ai cookie, informative, minimizzazione dei dati e gestione attenta dei dati personali. Per i clienti UK lavoriamo secondo il UK GDPR; per i clienti UE secondo il GDPR europeo; per chi opera in entrambi applichiamo il più restrittivo dei due come base. Ti aiutiamo a scegliere responsabili del trattamento e servizi di terze parti con garanzie adeguate. Non siamo uno studio legale: la conformità dipende anche da come la tua attività usa i dati, quindi consigliamo di verificarla con il tuo consulente.",
     "q15": "Cosa distingue QC Tech dalle altre agenzie web?",
-    "a15": "Tre cose: operiamo tra UK e Italia con un team senior distribuito, il che significa nessun singolo punto di fallimento e ampia conoscenza del mercato. Costruiamo con tecnologie moderne e orientate alla produzione, non template WordPress o costruttori drag-and-drop. E misuriamo il successo attraverso i risultati di business, lead generati, tassi di conversione, fatturato, non solo consegnando un file. Non sparaimo dopo il lancio.",
+    "a15": "Tre cose: operiamo tra UK e Italia con un piccolo team tra Inghilterra e Italia, quindi conosciamo entrambi i mercati. Costruiamo con tecnologie moderne e orientate alla produzione, non template WordPress o costruttori drag-and-drop. E misuriamo il successo attraverso i risultati di business, lead generati, tassi di conversione, fatturato, non solo consegnando un file. Non spariamo dopo il lancio.",
     "q16": "Il prezzo può cambiare durante il lavoro?",
     "a16": "No. Il preventivo concordato per iscritto è quello che paghi. Se chiedi qualcosa in più, lo quotiamo a parte e decidi tu prima che iniziamo.",
     "q17": "Dove siete? Posso venire in ufficio?",
@@ -982,13 +1026,21 @@
     "q19": "Realizzate menù digitali per ristoranti?",
     "a19": "Sì. Un menù digitale con QR nei tuoi colori, in inglese e in italiano se serve, costa €35 al mese con fino a 2 aggiornamenti al mese e una durata minima di 6 mesi. L'allestimento costa €180, oppure €90 se realizziamo anche il tuo sito. Puoi averlo anche se hai già un sito.",
     "q20": "Potete aggiungere un'area clienti, le prenotazioni online o collegare il negozio al magazzino?",
-    "a20": "Sì. Portali clienti, prenotazioni e integrazioni con magazzino, ERP o marketplace si quotano dopo una call, perché il prezzo dipende da cosa devono fare."
+    "a20": "Sì. Portali clienti, prenotazioni e integrazioni con magazzino, ERP o marketplace si quotano dopo una call, perché il prezzo dipende da cosa devono fare.",
+    "q21": "Quanto costa un portale o una web app?",
+    "a21": "Portali e web app partono da €11.900. Si parte da una discovery a pagamento, poi si concorda per iscritto un ambito chiuso, così il preventivo non cambia se l'ambito non cambia.",
+    "q22": "Quanto costa la manutenzione di un sito?",
+    "a22": "La manutenzione di un sito costa €110, €190, €335 o €600 al mese, a seconda del piano. Web app e app hanno piani dedicati (€260, €450 o €775 al mese). Il piano si sceglie nel preventivo.",
+    "q23": "Quanto costa Q.U.A.N.T.I.S. P.A.?",
+    "a23": "Q.U.A.N.T.I.S. P.A., il nostro assistente AI per il tuo sito, parte da €95 al mese. Il prezzo finale dipende dall'allestimento e lo confermiamo nel preventivo.",
+    "q24": "Cos'è il programma Client Introducer?",
+    "a24": "Se conosci un'azienda che ha bisogno di un sito, un portale o un'automazione, puoi presentarla a QC Tech e ricevere una provvigione su ogni progetto firmato: 10% fino a £999, 15% da £1.000 a £2.799, 20% da £2.800 a £7.999, 25% da £8.000 a £9.999 e 30% da £10.000 (importi in sterline, equivalente in euro indicativo). Confermiamo ogni lead per iscritto entro 48 ore lavorative."
   },
   "FinalCTA": {
     "headline": "Pronto a trasformare il tuo sito in un generatore di clienti?",
-    "subheadline": "Richiedi un audit gratuito dal modulo contatti. Ti diremo per iscritto, entro 48 ore, cosa blocca le conversioni del tuo sito, senza impegno.",
+    "subheadline": "Richiedi un audit gratuito dal modulo contatti. Ti diremo per iscritto, entro 48 ore lavorative, cosa blocca le conversioni del tuo sito, senza impegno.",
     "button": "Richiedi il tuo audit gratuito",
-    "note": "Rispondiamo entro 48 ore."
+    "note": "Rispondiamo entro 48 ore lavorative."
   },
   "Vision": {
     "hero": {
@@ -998,11 +1050,11 @@
     },
     "story": {
       "title": "Perché esiste QC Tech",
-      "body": "Siamo partiti da una semplice osservazione: troppe aziende hanno una presenza digitale che non funziona. Siti che non si posizionano, app che non convertono, e-commerce che perde clienti al checkout. QC Tech nasce per risolvere questo, con un approccio pragmatico, prezzi chiari e risultati misurabili."
+      "body": "Siamo partiti da una semplice osservazione: troppe aziende hanno una presenza digitale che non funziona. Siti che non si posizionano, app che non convertono, e-commerce che perde clienti al checkout. QC Tech nasce per risolvere questo, con un approccio pragmatico, prezzi chiari e obiettivi misurabili."
     },
     "team": {
       "title": "Chi siamo",
-      "body": "Siamo un team di soli senior, distribuito tra Inghilterra e Italia. Le operazioni commerciali hanno sede legale a Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX e sono seguite da Vincenzo Sedita. Lavoriamo da remoto con clienti in UK, Europa e oltre, i fusi orari non sono un ostacolo."
+      "body": "Siamo un piccolo team, distribuito tra Inghilterra e Italia. Le operazioni commerciali hanno sede legale a Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX e sono seguite da Vincenzo Sedita. Lavoriamo da remoto con clienti in UK, Europa e oltre, i fusi orari non sono un ostacolo."
     },
     "values": {
       "title": "Come lavoriamo",
@@ -1013,7 +1065,7 @@
       "v3_title": "Visione a lungo termine",
       "v3_body": "Costruiamo progetti che durano. Codice pulito, sistemi documentati, nessun vendor lock-in.",
       "v4_title": "Trasparenza totale",
-      "v4_body": "Prezzi fissi, tempistiche chiare, valutazioni oneste. Se qualcosa non è idonea per te, te lo diciamo."
+      "v4_body": "Prezzi di partenza chiari, preventivo scritto, tempistiche chiare e valutazioni oneste. Se qualcosa non è adatto a te, te lo diciamo."
     },
     "cta": {
       "title": "Pronti a lavorare insieme?",
@@ -1110,20 +1162,23 @@
     "subtitle": "Strumenti per imprese nel Regno Unito e in Italia, realizzati dal team che costruisce il tuo sito.",
     "copilot": {
       "title": "Copilot Ltd",
-      "badge": "Nuovo",
-      "body": "La tua società in Inghilterra, aperta passo dopo passo e in italiano. Controlliamo i tuoi dati prima che tu depositi."
+      "badge": "Lista d'attesa",
+      "body": "La tua società in Inghilterra, aperta passo dopo passo e in italiano. Controlliamo i tuoi dati prima che tu depositi.",
+      "status": "Non ancora attivo: iscriviti alla lista d'attesa e ti avvisiamo al lancio."
     },
     "quantis": {
       "title": "Q.U.A.N.T.I.S P.A.",
       "body": "Un assistente AI che risponde ai tuoi clienti a ogni ora e nella loro lingua, consiglia il servizio giusto e prepara la richiesta già compilata.",
       "price": "da €95/mese",
-      "cta": "Scopri Q.U.A.N.T.I.S P.A."
+      "cta": "Scopri Q.U.A.N.T.I.S P.A.",
+      "status": "Disponibile. Provalo su questo sito."
     },
     "ownmenu": {
       "title": "OwnMenu",
       "body": "Il menù digitale per ristoranti, caffè e bar: gli ospiti scansionano il QR e lo leggono nella loro lingua, con i 14 allergeni in chiaro. Gli aggiornamenti li facciamo noi.",
       "price": "da €35/mese",
-      "cta": "Scopri OwnMenu"
+      "cta": "Scopri OwnMenu",
+      "status": "Disponibile. Demo online."
     }
   },
   "copilotPromo": {
@@ -1366,12 +1421,12 @@
   },
   "freeAudit": {
     "meta": {
-      "title": "Audit gratuito del sito | QC Tech",
-      "description": "Inviaci il tuo sito e lo analizziamo gratis: design, velocità, visibilità su Google e richieste di contatto. Video e riepilogo scritto entro 48 ore."
+      "title": "Audit gratuito del sito",
+      "description": "Inviaci il tuo sito e lo analizziamo gratis: design, velocità, visibilità su Google e richieste di contatto. Video e riepilogo scritto entro 48 ore lavorative."
     },
-    "badge": "Gratis · Senza impegno · Risposta entro 48 ore",
+    "badge": "Gratis · Senza impegno · Risposta entro 48 ore lavorative",
     "title": "Il tuo sito ti porta clienti?",
-    "intro": "Inviaci il tuo sito e lo analizziamo gratis. Entro 48 ore ricevi un breve video e un riepilogo scritto con 3–5 priorità concrete su design, velocità, visibilità su Google e richieste di contatto.",
+    "intro": "Inviaci il tuo sito e lo analizziamo gratis. Entro 48 ore lavorative ricevi un breve video e un riepilogo scritto con 3–5 priorità concrete su design, velocità, visibilità su Google e richieste di contatto.",
     "points": [
       "Analizzato da una persona, non da un punteggio automatico",
       "Priorità chiare da applicare con noi o in autonomia",
@@ -1397,10 +1452,10 @@
       "notes": "Altro che dovremmo sapere? (facoltativo)",
       "submit": "Richiedi l'audit gratuito",
       "sending": "Invio in corso…",
-      "success": "Grazie! Abbiamo ricevuto la tua richiesta. Ti rispondiamo entro 48 ore.",
+      "success": "Grazie! Abbiamo ricevuto la tua richiesta. Ti rispondiamo entro 48 ore lavorative.",
       "errorWebsite": "Inserisci l'indirizzo del sito, oppure scegli \"Non ho ancora un sito\".",
       "errorGeneric": "Qualcosa è andato storto. Riprova o scrivi a hello@qc-tech.co.uk.",
-      "privacy": "Rispondiamo entro 48 ore e non condividiamo mai i tuoi dati.",
+      "privacy": "Rispondiamo entro 48 ore lavorative e non condividiamo mai i tuoi dati.",
       "messageWebsite": "Sito",
       "messageConcern": "Preoccupazione principale",
       "messageNotes": "Note"
@@ -1439,7 +1494,7 @@
         },
         {
           "title": "Ricevi le priorità",
-          "body": "Un breve video e un riepilogo scritto con 3–5 priorità chiare, entro 48 ore. Senza impegno."
+          "body": "Un breve video e un riepilogo scritto con 3–5 priorità chiare, entro 48 ore lavorative. Senza impegno."
         }
       ]
     },
@@ -1464,5 +1519,315 @@
       "title": "Scopri cosa potrebbe fare di più il tuo sito.",
       "button": "Richiedi l'audit gratuito"
     }
+  },
+  "introducerPage": {
+    "meta": {
+      "title": "Programma Client Introducer",
+      "description": "Presenta un'azienda a QC Tech e ricevi una provvigione su ogni progetto firmato. Scaglioni chiari, conferma del lead entro 48 ore lavorative e protezione del lead per 90 giorni."
+    },
+    "eyebrow": "Client Introducer",
+    "title": "Presenta un cliente. Guadagni quando il progetto viene firmato.",
+    "intro": "Se conosci un'azienda che ha bisogno di un sito, di un portale o di un'automazione, puoi presentarla a QC Tech. Non vendi e non gestisci il progetto: preventivo, contratto e realizzazione sono a carico nostro. Ricevi una provvigione su ogni segnalazione che diventa un progetto firmato.",
+    "ctaApply": "Candidati come introducer",
+    "ctaRegister": "Registra un lead",
+    "stepsTitle": "Come funziona",
+    "steps": [
+      {
+        "title": "Registra il lead",
+        "body": "Inviaci i dati dell'azienda con il modulo qui sotto, prima che l'azienda contatti QC Tech in autonomia."
+      },
+      {
+        "title": "Confermiamo per iscritto",
+        "body": "Entro 48 ore lavorative ti diciamo se il lead è libero o già noto."
+      },
+      {
+        "title": "Ce ne occupiamo noi",
+        "body": "QC Tech gestisce discovery, preventivo, contratto e realizzazione. Prezzi, sconti, firma e incasso restano sempre a QC Tech."
+      },
+      {
+        "title": "Vieni pagato",
+        "body": "La provvigione viene pagata 30 giorni dopo l'incasso del cliente."
+      }
+    ],
+    "ratesTitle": "Provvigione",
+    "ratesIntro": "L'aliquota dipende dal valore di sviluppo una tantum di ogni contratto cliente firmato, IVA esclusa. L'aliquota dello scaglione raggiunto si applica sull'intero importo.",
+    "ratesHead": [
+      "Valore del progetto",
+      "Provvigione"
+    ],
+    "rates": [
+      [
+        "Fino a £999",
+        "10%"
+      ],
+      [
+        "£1.000 – £2.799",
+        "15%"
+      ],
+      [
+        "£2.800 – £7.999",
+        "20%"
+      ],
+      [
+        "£8.000 – £9.999",
+        "25%"
+      ],
+      [
+        "Da £10.000",
+        "30%"
+      ]
+    ],
+    "maintenanceTitle": "Manutenzione e bonus",
+    "maintenance": [
+      "Manutenzione: 10% di ogni canone mensile effettivamente incassato nei primi 12 mesi.",
+      "Bonus: £500 al raggiungimento di £25.000 incassati in 12 mesi e ulteriori £1.500 a £50.000 incassati nello stesso periodo.",
+      "Conta solo l'incassato, non il firmato o il fatturato."
+    ],
+    "currencyNote": "Gli importi sono in sterline (£), valuta del contratto. Equivalente in euro indicativo al cambio di £1 ≈ €1,19.",
+    "rulesTitle": "Regole sui lead",
+    "rules": [
+      "Registra il lead prima che l'azienda contatti QC Tech in autonomia.",
+      "Conferma: entro 48 ore lavorative, per iscritto.",
+      "Un lead confermato è protetto per 90 giorni.",
+      "Se due introducer registrano la stessa azienda, prevale la prima registrazione.",
+      "I clienti già di QC Tech non sono registrabili."
+    ],
+    "notTitle": "Cosa non fa l'introducer",
+    "not": [
+      "Non stabilisce prezzi, non concede sconti e non firma per conto di QC Tech.",
+      "Non incassa pagamenti dal cliente.",
+      "Non promette risultati, tempi o funzioni non presenti nel preventivo."
+    ],
+    "formTitle": "Registra un lead",
+    "formIntro": "Registra solo aziende che sanno di essere presentate da te e di cui puoi comunicarci i dati.",
+    "applyTitle": "Vuoi diventare introducer?",
+    "applyBody": "Leggi le condizioni complete e invia la candidatura. Il ruolo è autonomo, a sola provvigione e interamente da remoto.",
+    "applyCta": "Vedi condizioni e candidati",
+    "seeAlso": "Scopri cosa vendiamo: siti per PMI, portali e automazione.",
+    "seeAlsoCta": "Servizi e prezzi"
+  },
+  "introducerLead": {
+    "yourDetails": "I tuoi dati",
+    "leadDetails": "Azienda che stai presentando",
+    "introducerName": "Il tuo nome",
+    "introducerEmail": "La tua email",
+    "introducerPhone": "Il tuo telefono (facoltativo)",
+    "company": "Nome dell'azienda",
+    "contact": "Referente e ruolo",
+    "email": "Email del referente",
+    "phone": "Telefono del referente",
+    "location": "Città / zona",
+    "sector": "Settore (facoltativo)",
+    "service": "Di cosa ha bisogno?",
+    "servicePlaceholder": "Seleziona",
+    "serviceOptions": {
+      "web": "Sito web",
+      "restyle": "Restyle",
+      "ecommerce": "E-commerce",
+      "portals": "Portale / automazione",
+      "maintenance": "Manutenzione",
+      "other": "Non so"
+    },
+    "publicBody": "L'azienda è un ente pubblico?",
+    "yes": "Sì",
+    "no": "No",
+    "unknown": "Non so",
+    "notes": "Contesto (facoltativo)",
+    "informed": "L'azienda sa che la sto presentando e accetta che io comunichi a QC Tech i suoi dati di contatto. *",
+    "privacyLink": "Privacy Policy",
+    "submit": "Registra il lead",
+    "sending": "Invio in corso…",
+    "success": "Lead ricevuto. Entro 48 ore lavorative ti confermiamo per iscritto se è libero o già noto.",
+    "errorRequired": "Compila i campi obbligatori e spunta le conferme.",
+    "errorGeneric": "Invio non riuscito. Riprova o scrivi a hello@qc-tech.co.uk.",
+    "remember": "Risposta entro 48 ore lavorative. Un lead confermato è protetto per 90 giorni.",
+    "privacyBefore": "Ho letto la ",
+    "privacyAfter": ". *"
+  },
+  "pricingPage": {
+    "meta": {
+      "title": "Prezzi e manutenzione",
+      "description": "Prezzi di partenza pubblici per siti, portali, automazione e manutenzione. Ogni progetto riceve un preventivo scritto dopo una breve conversazione."
+    },
+    "eyebrow": "Prezzi",
+    "title": "Prezzi di partenza semplici, preventivo scritto per ogni progetto",
+    "intro": "I prezzi sono in euro, IVA esclusa dove applicabile. “Da” indica il punto di partenza: il prezzo finale è definito nel preventivo, dopo aver concordato l'ambito.",
+    "smeTitle": "Siti per PMI",
+    "head": [
+      "Servizio",
+      "Prezzo",
+      "Note"
+    ],
+    "sme": [
+      [
+        "Offerta Welcome",
+        "€490",
+        "Per i primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi). Ambito selezionato, non illimitato."
+      ],
+      [
+        "Landing page",
+        "da €1.100",
+        "Una pagina focalizzata su una sola azione."
+      ],
+      [
+        "Sito vetrina",
+        "da €1.400",
+        "Fuori dall'offerta Welcome."
+      ],
+      [
+        "Vetrina Pro",
+        "da €3.300",
+        "6–10 pagine, CMS, blog e mappa."
+      ],
+      [
+        "Sito corporate",
+        "da €9.500",
+        "Struttura più ampia e integrazioni."
+      ],
+      [
+        "Restyle",
+        "da €840",
+        "€420 solo con l'offerta Welcome condizionata."
+      ],
+      [
+        "E-commerce",
+        "da €3.800",
+        "Negozio base. L'e-commerce complesso parte da €11.900 (vedi sotto)."
+      ]
+    ],
+    "portalsTitle": "Portali e Automazione",
+    "portals": [
+      [
+        "Web app o portale",
+        "da €11.900",
+        "Prima una discovery a pagamento, poi un ambito chiuso. Accesso, ruoli, integrazioni."
+      ],
+      [
+        "E-commerce complesso",
+        "da €11.900",
+        "Integrazioni su misura (magazzino, gestionale, marketplace), più canali o ruoli."
+      ],
+      [
+        "Q.U.A.N.T.I.S. P.A.",
+        "da €95/mese",
+        "Assistente AI che risponde dai contenuti che approvi."
+      ]
+    ],
+    "ecomTitle": "E-commerce: base o complesso?",
+    "ecomBody": "L'e-commerce base (da €3.800) è un negozio con catalogo, checkout e pagamenti standard. L'e-commerce complesso e i portali (da €11.900) richiedono lavoro su misura: integrazioni con magazzino o gestionale, più canali di vendita, ruoli utente o regole di business. Ti diciamo di quale hai bisogno dopo la prima conversazione.",
+    "maintTitle": "Manutenzione",
+    "maintHead": [
+      "Piano",
+      "Prezzo"
+    ],
+    "maintSite": [
+      "Manutenzione sito",
+      "€110, €190, €335 o €600 al mese"
+    ],
+    "maintApp": [
+      "Manutenzione web app e app",
+      "€260, €450 o €775 al mese"
+    ],
+    "maintGbp": [
+      "Google Business Profile",
+      "€65 al mese"
+    ],
+    "maintSeo": [
+      "SEO",
+      "da €600 al mese"
+    ],
+    "maintNote": "I piani per i siti non valgono per prodotti con accesso, ruoli o dati sensibili. Il piano si sceglie nel preventivo.",
+    "otherTitle": "Altri servizi",
+    "other": [
+      [
+        "App mobile",
+        "da €7.700",
+        "Servizio secondario, quotato sull'ambito."
+      ],
+      [
+        "SEO",
+        "da €600/mese",
+        "Servizio secondario, mensile."
+      ]
+    ],
+    "welcomeTitle": "Condizioni dell'offerta Welcome",
+    "welcome": "Sito a €490 (invece di €1.400) e restyle a €420 (invece di €840), solo per i primi 50 clienti che firmano il contratto di progetto e il piano mensile di manutenzione Basic (durata minima 24 mesi). La manutenzione Basic costa €95/mese per i primi 6 mesi invece di €190.",
+    "payTitle": "Pagamenti",
+    "pay": "I pagamenti sono a rate e indicati nel contratto.",
+    "ctaTitle": "Non sai quale fa per te?",
+    "ctaBody": "Parti da un audit gratuito del tuo sito attuale, oppure raccontaci il progetto.",
+    "ctaAudit": "Richiedi un audit gratuito del sito",
+    "ctaContact": "Richiedi una discovery call"
+  },
+  "processPage": {
+    "meta": {
+      "title": "Il nostro processo",
+      "description": "Dall'audit gratuito al lancio e al supporto: come lavoriamo, cosa ci serve da te e cosa ricevi a ogni passo."
+    },
+    "eyebrow": "Processo",
+    "title": "Dal primo contatto al supporto dopo il lancio",
+    "intro": "Un processo breve e prevedibile. Sai sempre qual è il prossimo passo, quanto costa e quando devi decidere.",
+    "steps": [
+      {
+        "title": "Audit gratuito",
+        "body": "Analizziamo il tuo sito attuale e ti diciamo cosa frena le richieste: un breve video e un riepilogo scritto con 3–5 priorità, entro 48 ore lavorative. Senza impegno."
+      },
+      {
+        "title": "Discovery",
+        "body": "Concordiamo per iscritto obiettivi, utenti e ambito, così il preventivo resta lo stesso. Per portali e web app la discovery è un primo passo a pagamento."
+      },
+      {
+        "title": "Preventivo e contratto",
+        "body": "Un preventivo scritto con ambito chiuso e pagamenti a rate, indicati nel contratto."
+      },
+      {
+        "title": "Sprint di sviluppo",
+        "body": "Sviluppiamo per brevi sprint e segui ogni passo su un link di anteprima."
+      },
+      {
+        "title": "Lancio e supporto",
+        "body": "Messa online, consegna e supporto dopo il lancio, con un piano di manutenzione se lo desideri."
+      }
+    ],
+    "needTitle": "Cosa ci serve da te",
+    "need": [
+      "Una persona che possa decidere, o raggiungere rapidamente chi decide.",
+      "Testi, foto e logo, oppure un brief su cosa vuoi che prepariamo noi.",
+      "Un riscontro su ogni anteprima nei tempi concordati."
+    ],
+    "ctaTitle": "Parti dall'audit",
+    "ctaBody": "È gratuito e ti dice a che punto sei prima di decidere qualsiasi cosa.",
+    "ctaAudit": "Richiedi un audit gratuito del sito",
+    "ctaContact": "Richiedi una discovery call"
+  },
+  "sectorsPage": {
+    "meta": {
+      "title": "Settori",
+      "description": "I tipi di attività per cui lavoriamo: ospitalità, trasporti, traslochi, servizi locali, cliniche e studi professionali."
+    },
+    "eyebrow": "Settori",
+    "title": "Per chi lavoriamo",
+    "intro": "Attività locali e studi professionali, a partire da Bishop's Stortford e dintorni. I settori qui sotto sono quelli che conosciamo meglio; sono esempi del tipo di lavoro, non un elenco di clienti.",
+    "workTitle": "Cosa costruiamo di solito",
+    "work": [
+      "Un sito chiaro che spiega cosa fai e per chi.",
+      "Moduli e percorsi di contatto che portano richieste, preventivi o prenotazioni.",
+      "Una presenza locale: Google Business Profile e basi della ricerca locale."
+    ],
+    "portalsNote": "Per chi ha bisogno di accesso con login, ruoli o automazione, vedi Portali e Automazione.",
+    "portalsCta": "Servizi e prezzi",
+    "ctaTitle": "Il tuo settore non c'è?",
+    "ctaBody": "Raccontaci cosa fai. Se non siamo la scelta giusta, te lo diciamo.",
+    "ctaAudit": "Richiedi un audit gratuito del sito",
+    "ctaContact": "Richiedi una discovery call"
+  },
+  "notFoundPage": {
+    "title": "Non troviamo questa pagina",
+    "body": "L'indirizzo potrebbe essere cambiato o la pagina non esiste più. Ecco dove puoi andare.",
+    "home": "Home",
+    "services": "Servizi e prezzi",
+    "audit": "Richiedi un audit gratuito",
+    "contact": "Contattaci",
+    "links": "Pagine utili"
   }
 }

@@ -10,19 +10,19 @@ type Path = {
   cta: string;
 };
 
-export async function HomePaths() {
+export async function HomePaths({ bare = false }: { bare?: boolean } = {}) {
   const t = await getTranslations("home.paths");
   const sme = t.raw("sme") as Path;
   const portals = t.raw("portals") as Path;
 
-  const cards: { key: string; path: Path; href: "/servizi" | "/contatti" }[] = [
-    { key: "sme", path: sme, href: "/servizi" },
+  const cards: { key: string; path: Path; href: "/prezzi" | "/contatti" }[] = [
+    { key: "sme", path: sme, href: "/prezzi" },
     { key: "portals", path: portals, href: "/contatti" },
   ];
 
   return (
-    <section id="percorsi" className="section-y bg-[var(--light-surface)]">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+    <section id={bare ? undefined : "percorsi"} className={bare ? "mt-10" : "section-y bg-[var(--light-surface)]"}>
+      <div className={bare ? undefined : "mx-auto max-w-6xl px-4 sm:px-6"}>
         <h2 className="text-3xl font-bold tracking-tight text-[var(--light-emphasis)] sm:text-4xl">
           {t("title")}
         </h2>

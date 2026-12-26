@@ -16,6 +16,22 @@ function parsePostDate(date: string): Date {
   return Number.isNaN(parsed.getTime()) ? CORE_LASTMOD : parsed;
 }
 
+/** Percorsi localizzati (devono coincidere con i18n/routing.ts). */
+const IT_TO_EN: Record<string, string> = {
+  "/servizi": "/services",
+  "/vision": "/about",
+  "/contatti": "/contacts",
+  "/audit-gratuito": "/free-website-audit",
+  "/progetti": "/projects",
+  "/termini": "/terms",
+  "/prezzi": "/pricing",
+  "/processo": "/process",
+  "/settori": "/sectors",
+};
+const EN_TO_IT: Record<string, string> = Object.fromEntries(
+  Object.entries(IT_TO_EN).map(([it, en]) => [en, it]),
+);
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const itPages = [
     { path: "/it", priority: 1.0, freq: "weekly" as const },
@@ -25,6 +41,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/it/blog", priority: 0.9, freq: "weekly" as const },
     { path: "/it/contatti", priority: 0.8, freq: "monthly" as const },
     { path: "/it/audit-gratuito", priority: 0.8, freq: "monthly" as const },
+    { path: "/it/prezzi", priority: 0.8, freq: "monthly" as const },
+    { path: "/it/processo", priority: 0.6, freq: "monthly" as const },
+    { path: "/it/settori", priority: 0.6, freq: "monthly" as const },
+    { path: "/it/client-introducer", priority: 0.7, freq: "monthly" as const },
     { path: "/it/copilot-ltd", priority: 0.7, freq: "monthly" as const },
     { path: "/it/quantis-pa", priority: 0.7, freq: "monthly" as const },
     { path: "/it/progetti", priority: 0.8, freq: "monthly" as const },
@@ -40,6 +60,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/en/blog", priority: 0.9, freq: "weekly" as const },
     { path: "/en/contacts", priority: 0.8, freq: "monthly" as const },
     { path: "/en/free-website-audit", priority: 0.8, freq: "monthly" as const },
+    { path: "/en/pricing", priority: 0.8, freq: "monthly" as const },
+    { path: "/en/process", priority: 0.6, freq: "monthly" as const },
+    { path: "/en/sectors", priority: 0.6, freq: "monthly" as const },
+    { path: "/en/client-introducer", priority: 0.7, freq: "monthly" as const },
     { path: "/en/copilot-ltd", priority: 0.7, freq: "monthly" as const },
     { path: "/en/quantis-pa", priority: 0.7, freq: "monthly" as const },
     { path: "/en/projects", priority: 0.8, freq: "monthly" as const },
@@ -71,34 +95,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const page of [...itPages, ...enPages]) {
     const barePath = page.path.replace(/^\/(it|en)/, "");
     const normalizedPath = barePath === "" ? "/" : barePath;
-    const itPath =
-      normalizedPath === "/services"
-        ? "/servizi"
-        : normalizedPath === "/about"
-          ? "/vision"
-          : normalizedPath === "/contacts"
-            ? "/contatti"
-            : normalizedPath === "/free-website-audit"
-              ? "/audit-gratuito"
-            : normalizedPath === "/projects"
-              ? "/progetti"
-              : normalizedPath === "/terms"
-                ? "/termini"
-                : normalizedPath;
-    const enPath =
-      normalizedPath === "/servizi"
-        ? "/services"
-        : normalizedPath === "/vision"
-          ? "/about"
-          : normalizedPath === "/contatti"
-            ? "/contacts"
-            : normalizedPath === "/audit-gratuito"
-              ? "/free-website-audit"
-            : normalizedPath === "/progetti"
-              ? "/projects"
-              : normalizedPath === "/termini"
-                ? "/terms"
-                : normalizedPath;
+    const itPath = EN_TO_IT[normalizedPath] ?? normalizedPath;
+    const enPath = IT_TO_EN[normalizedPath] ?? normalizedPath;
 
     const isBlogIndex = normalizedPath === "/blog";
 

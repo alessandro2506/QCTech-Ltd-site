@@ -1,7 +1,8 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { siteConfig, navRoutes } from "@/app.config";
+import { siteConfig, navRoutes, footerExtraRoutes } from "@/app.config";
+import { QCTechLogo } from "@/components/qctech-logo";
 import { Link } from "@/i18n/routing";
 
 export function SiteFooter() {
@@ -14,7 +15,8 @@ export function SiteFooter() {
     <footer className="site-footer relative border-t border-[var(--light-border)] bg-[var(--light-surface)]">
       <div className="site-footer-top">
         <div>
-          <p className="text-lg font-bold text-[var(--light-emphasis)]">
+          <QCTechLogo variant="footer" onLight linkToHome />
+          <p className="mt-3 text-lg font-bold text-[var(--light-emphasis)]">
             {siteConfig.shortName}
           </p>
           <p className="mt-2 max-w-sm text-sm text-[var(--light-text-muted)]">
@@ -24,6 +26,16 @@ export function SiteFooter() {
         <nav className="site-footer-nav" aria-label={tf("navLabel")}>
           <ul>
             {navRoutes.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="text-sm font-medium text-[var(--light-text-muted)] transition-colors hover:text-[var(--light-primary)]"
+                >
+                  {t(item.key)}
+                </Link>
+              </li>
+            ))}
+            {footerExtraRoutes.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}

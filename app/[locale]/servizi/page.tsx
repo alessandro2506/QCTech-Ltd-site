@@ -4,6 +4,7 @@ import { getTranslations } from "next-intl/server";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 import { BedDouble, Building2, Code2, Search, ShoppingCart, Smartphone, Trophy, UtensilsCrossed, Wine } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
+import { HomePaths } from "@/components/home-paths";
 import { CopilotLtdPromo } from "@/components/copilot-ltd-promo";
 import { RelatedReading } from "@/components/related-reading";
 import {
@@ -79,6 +80,8 @@ export default async function ServiziPage({ params }: PageProps) {
           {t("title")}
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-[var(--light-text-muted)]">{t("intro")}</p>
+
+        <HomePaths bare />
 
         {/* Promo Welcome: primi 50 clienti (contratto + manutenzione Basic) */}
         <section

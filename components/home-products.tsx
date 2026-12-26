@@ -31,6 +31,7 @@ export async function HomeProducts() {
                 <div className="svp-text">
                   <h3>{t("copilot.title")}</h3>
                   <p>{t("copilot.body")}</p>
+                  <p className="mt-2 text-sm font-semibold text-[var(--light-primary)]">{t("copilot.status")}</p>
                 </div>
                 <Link
                   href={{ pathname: "/copilot-ltd", hash: "lista" }}
@@ -50,6 +51,7 @@ export async function HomeProducts() {
                   <h3>{t("quantis.title")}</h3>
                   <p>{t("quantis.body")}</p>
                   <p className="svp-price">{t("quantis.price")}</p>
+                  <p className="mt-1 text-sm font-semibold text-[var(--light-primary)]">{t("quantis.status")}</p>
                 </div>
                 <Link href="/quantis-pa" className="svp-cta">
                   {t("quantis.cta")}
@@ -66,6 +68,7 @@ export async function HomeProducts() {
                   <h3>{t("ownmenu.title")}</h3>
                   <p>{t("ownmenu.body")}</p>
                   <p className="svp-price">{t("ownmenu.price")}</p>
+                  <p className="mt-1 text-sm font-semibold text-[var(--light-primary)]">{t("ownmenu.status")}</p>
                 </div>
                 <a
                   href={ownMenuHref}

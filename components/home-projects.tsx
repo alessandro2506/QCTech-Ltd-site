@@ -25,6 +25,7 @@ export async function HomeProjects() {
         <div className="mt-10">
           <PortfolioGallery scope="home" labels={labels} />
         </div>
+        <p className="mt-4 text-sm text-[var(--light-text-muted)]">{t("demoNote")}</p>
         <p className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
           <Link
             href="/progetti"

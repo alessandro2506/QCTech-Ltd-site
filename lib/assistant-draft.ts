@@ -183,6 +183,14 @@ function serviceWithoutPrice(topic: ContactTopic, locale: "it" | "en"): string {
       return locale === "it" ? "Copilot Ltd" : "Copilot Ltd";
     case "audit":
       return locale === "it" ? "un audit gratuito del sito" : "a free website audit";
+    case "restyle":
+      return locale === "it" ? "il restyle del sito" : "a website restyle";
+    case "portals":
+      return locale === "it" ? "un portale o una web app" : "a portal or web app";
+    case "maintenance":
+      return locale === "it" ? "la manutenzione del sito" : "website maintenance";
+    case "introducer":
+      return locale === "it" ? "la collaborazione come Client Introducer" : "working as a Client Introducer";
     case "other":
       return locale === "it" ? "un servizio QC Tech" : "a QC Tech service";
     default: {
@@ -214,6 +222,14 @@ function serviceWithPrice(topic: ContactTopic, locale: "it" | "en"): string {
       return locale === "it" ? "Copilot Ltd" : "Copilot Ltd";
     case "audit":
       return locale === "it" ? "un audit gratuito del sito" : "a free website audit";
+    case "restyle":
+      return locale === "it" ? "il restyle del sito" : "a website restyle";
+    case "portals":
+      return locale === "it" ? "un portale o una web app" : "a portal or web app";
+    case "maintenance":
+      return locale === "it" ? "la manutenzione del sito" : "website maintenance";
+    case "introducer":
+      return locale === "it" ? "la collaborazione come Client Introducer" : "working as a Client Introducer";
     case "other":
       return locale === "it" ? "un servizio QC Tech" : "a QC Tech service";
     default: {

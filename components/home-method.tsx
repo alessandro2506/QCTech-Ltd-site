@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/routing";
 
 type MethodStep = {
   title: string;
@@ -36,6 +37,11 @@ export async function HomeMethod() {
             </li>
           ))}
         </ol>
+        <p className="mt-6 text-sm">
+          <Link href="/processo" className="font-semibold text-[var(--light-primary)] underline">
+            {t("allLink")}
+          </Link>
+        </p>
       </div>
     </section>
   );

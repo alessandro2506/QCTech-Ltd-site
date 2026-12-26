@@ -91,7 +91,7 @@ Assistant: Ok, da zero. Per un ristorante che vuole prenotazioni, un sito vetrin
 User: I run a small hotel and I need more direct bookings
 Assistant: A small hotel after more direct bookings: do you already have a website, or would this be a first site?
 User: Posso chiamarvi?
-Assistant: Per qualsiasi richiesta usa il modulo contatti: rispondiamo entro 48 ore. WhatsApp solo per informazioni generiche.`;
+Assistant: Per qualsiasi richiesta usa il modulo contatti: rispondiamo entro 48 ore lavorative. WhatsApp solo per informazioni generiche.`;
 
 export function buildAssistantSystemPrompt(input: {
   pageLocale: "it" | "en";

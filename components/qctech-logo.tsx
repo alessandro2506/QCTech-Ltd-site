@@ -3,62 +3,53 @@
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
 
-const LOGO_LIGHT = "/logo-full.svg";
-const LOGO_HEADER = "/logo-header.svg";
-const HEADER_VIEWBOX_WIDTH = 1849;
-const HEADER_VIEWBOX_HEIGHT = 413;
+/** Logo originale con scritta circolare (asset forniti dal Founder, 26/12/2026). Non ridisegnare. */
+const LOGO_DARK_TEXT = "/brand/qc-tech-logo.png";
+const LOGO_WHITE_TEXT = "/brand/qc-tech-logo-white-text.png";
+const LOGO_W = 256;
+const LOGO_H = 251;
 
 type QCTechLogoProps = {
-  variant?: "hero" | "header";
-  /** Dark-coloured mark for light chrome (home / progetti header). */
+  variant?: "hero" | "header" | "footer";
+  /** Sfondo chiaro: scritta nera. Sfondo scuro: scritta bianca. */
   onLight?: boolean;
   linkToHome?: boolean;
   className?: string;
 };
 
 export function QCTechLogo({
-  variant = "hero",
-  onLight = false,
+  variant = "header",
+  onLight = true,
   linkToHome = false,
   className = "",
 }: QCTechLogoProps) {
-  const isHero = variant === "hero";
-  const logoSrc = isHero ? LOGO_LIGHT : LOGO_HEADER;
+  const size =
+    variant === "footer"
+      ? "h-24 w-24"
+      : variant === "hero"
+        ? "h-28 w-28 sm:h-32 sm:w-32"
+        : "h-[52px] w-[52px] lg:h-[58px] lg:w-[58px]";
 
   const inner = (
-    <span className={`inline-flex max-w-full items-center ${className}`}>
-      {isHero ? (
-        <span className="relative block h-20 w-[11.5rem] shrink-0 sm:h-24 sm:w-[14rem]">
-          <Image
-            src={logoSrc}
-            alt="QC Tech"
-            fill
-            className="object-contain"
-            sizes="(max-width:640px) 293px, (max-width:768px) 410px, 498px"
-            priority
-          />
-        </span>
-      ) : (
-        <Image
-          src={logoSrc}
-          alt="QC Tech"
-          width={HEADER_VIEWBOX_WIDTH}
-          height={HEADER_VIEWBOX_HEIGHT}
-          className="h-10 w-auto max-w-full object-contain lg:h-[46px]"
-          sizes="(min-width: 1024px) 206px, 179px"
-          priority
-        />
-      )}
+    <span className={`inline-flex shrink-0 items-center ${className}`}>
+      <Image
+        src={onLight ? LOGO_DARK_TEXT : LOGO_WHITE_TEXT}
+        alt="Quantum Code Technologies Ltd"
+        width={LOGO_W}
+        height={LOGO_H}
+        className={`${size} object-contain`}
+        sizes="(min-width: 1024px) 116px, 104px"
+        priority={variant !== "footer"}
+      />
     </span>
   );
 
   if (linkToHome) {
     return (
-      <Link href="/" className="inline-flex" aria-label="QC Tech, Home">
+      <Link href="/" className="inline-flex shrink-0" aria-label="QC Tech, Home">
         {inner}
       </Link>
     );
   }
-
   return inner;
 }

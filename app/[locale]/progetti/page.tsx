@@ -54,6 +54,7 @@ export default async function ProgettiPage({ params }: PageProps) {
           <div className="mt-6">
             <PortfolioGallery scope="all" labels={labels} />
           </div>
+          <p className="mt-4 text-sm text-[var(--light-text-muted)]">{t("demoNote")}</p>
         </section>
         <section id="prodotti" className="mt-16 scroll-mt-28">
           <h2 className="text-2xl font-bold tracking-tight text-[var(--light-emphasis)]">

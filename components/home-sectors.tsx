@@ -31,9 +31,14 @@ export async function HomeSectors() {
             </li>
           ))}
         </ul>
+        <p className="mt-6 text-sm">
+          <Link href="/settori" className="font-semibold text-[var(--light-primary)] underline">
+            {t("allLink")}
+          </Link>
+        </p>
         <Link
           href="/audit-gratuito"
-          className="mt-8 inline-flex items-center justify-center rounded-xl bg-[var(--light-primary)] px-6 py-3 text-sm font-semibold text-white transition hover:brightness-110"
+          className="mt-6 inline-flex items-center justify-center rounded-xl bg-[var(--light-primary)] px-6 py-3 text-sm font-semibold text-white transition hover:brightness-110"
         >
           {t("cta")}
         </Link>
