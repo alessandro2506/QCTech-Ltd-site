@@ -80,17 +80,18 @@
     "statusClosed": "Chat chiusa"
   },
   "hero": {
-    "headline": "Siti e restyle per aziende nel Regno Unito. Con un preventivo che non cambia.",
-    "headlineLead": "Siti e restyle per aziende nel Regno Unito.",
-    "headlineEmphasis": "Con un preventivo che non cambia.",
-    "ctaPrimary": "Richiedi un preventivo",
-    "ctaSecondary": "Audit gratuito del sito",
+    "headline": "Siti che portano richieste. Sistemi che fanno risparmiare tempo.",
+    "headlineLead": "Siti che portano richieste.",
+    "headlineEmphasis": "Sistemi che fanno risparmiare tempo.",
+    "ctaPrimary": "Richiedi un audit gratuito del sito",
+    "ctaSecondary": "Prenota una discovery call",
     "availability": "Disponibili per nuovi progetti",
-    "intro": "Siti web, web app ed e-commerce per studi, artigiani e ristoranti.",
+    "intro": "Bishop's Stortford, Hertfordshire, al servizio di Cambridge e Londra.",
     "trust": [
       "Società britannica registrata a Bishop's Stortford",
-      "Al servizio di Hertfordshire, Cambridge e Londra",
-      "Risposta entro 48 ore"
+      "Ambito chiaro: il preventivo non cambia se l'ambito non cambia",
+      "Pagamenti a fasi e manutenzione chiara",
+      "Risposta entro 48 ore lavorative"
     ],
     "chipsLabel": "Casi d'uso",
     "chips": [
@@ -173,8 +174,8 @@
         {
           "id": "webapp",
           "title": "Web app e portali",
-          "description": "Strumenti e portali su misura. Il valore in euro si definisce in preventivo.",
-          "fromPrice": "su preventivo",
+          "description": "Strumenti e portali su misura. Ambito e prezzo si definiscono in preventivo.",
+          "fromPrice": "da £10.000",
           "previewAlt": "Esempio di dashboard",
           "tags": [
             "Portali",
@@ -243,20 +244,20 @@
       "intro": "Quattro passi, dal primo ascolto al supporto dopo il lancio.",
       "steps": [
         {
-          "title": "Ascolto",
-          "body": "Capire obiettivi, vincoli e chi deve usare il sito o l'app."
+          "title": "Audit gratuito",
+          "body": "Analizziamo il tuo sito attuale e ti diciamo cosa frena le richieste. Senza impegno."
         },
         {
-          "title": "Proposta",
-          "body": "Una proposta chiara: ambito, tempi e prezzo di partenza."
+          "title": "Discovery",
+          "body": "Concordiamo per iscritto obiettivi, utenti e ambito, così il preventivo resta lo stesso."
         },
         {
-          "title": "Sviluppo",
-          "body": "Costruiamo, mostriamo avanzamenti e adattiamo dove serve."
+          "title": "Sprint di sviluppo",
+          "body": "Sviluppiamo per brevi sprint e mostriamo i progressi lungo il percorso."
         },
         {
           "title": "Lancio e supporto",
-          "body": "Pubblicazione, passaggio in carico e supporto dopo il go-live."
+          "body": "Messa online, consegna e supporto dopo il lancio."
         }
       ]
     },
@@ -370,6 +371,60 @@
       "body": "Scrivici per un preventivo o aprici una chat su WhatsApp.",
       "quote": "Richiedi un preventivo",
       "whatsapp": "WhatsApp"
+    },
+    "paths": {
+      "title": "Due modi chiari di lavorare con noi",
+      "intro": "Scegli il percorso adatto a ciò che ti serve. I prezzi sono in sterline, IVA aggiunta ove applicabile.",
+      "sme": {
+        "tag": "Siti per PMI",
+        "headline": "Un sito che porta richieste",
+        "price": "Welcome £480 · Vetrina Pro da £2.800",
+        "points": [
+          "Welcome £480: per i nostri primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi; £80/mese per i primi 6 mesi invece di £160). Ambito selezionato, non illimitato.",
+          "Vetrina Pro da £2.800: 6–10 pagine, CMS, blog e mappa.",
+          "Restyle, Google Business Profile (£55/mese) e manutenzione del sito a £90, £160, £280 o £500 al mese."
+        ],
+        "cta": "Vedi i piani per siti"
+      },
+      "portals": {
+        "tag": "Portali e Automazione",
+        "headline": "Sistemi che fanno risparmiare tempo",
+        "price": "Web app e portali da £10.000",
+        "points": [
+          "Prima una discovery a pagamento, poi un ambito chiuso: il preventivo non cambia se l'ambito non cambia.",
+          "Pagamenti a fasi, indicati nel contratto.",
+          "E-commerce da £3.200, a preventivo in base all'ambito.",
+          "Manutenzione di web app e app a £220, £380 o £650 al mese. I piani per siti non si applicano a prodotti con accesso, ruoli o dati sensibili."
+        ],
+        "cta": "Parliamo del tuo progetto"
+      }
+    },
+    "sectors": {
+      "title": "Con chi lavoriamo",
+      "intro": "Attività locali e studi professionali, a partire da Bishop's Stortford e dintorni.",
+      "items": [
+        {
+          "title": "Ospitalità",
+          "body": "Ristoranti, hotel e B&B: un sito chiaro, menù digitale e richieste online."
+        },
+        {
+          "title": "NCC e trasporti",
+          "body": "Noleggio con conducente e trasporti: un sito che spiega il servizio e raccoglie le richieste di prenotazione."
+        },
+        {
+          "title": "Traslochi",
+          "body": "Aziende di traslochi: un sito che spiega il servizio e raccoglie le richieste di preventivo."
+        },
+        {
+          "title": "Servizi locali",
+          "body": "Artigiani e servizi locali: farsi trovare nella propria zona e rendere semplice il contatto."
+        },
+        {
+          "title": "Cliniche, studi e professionisti",
+          "body": "Cliniche, studi e professionisti: un sito chiaro e le richieste dei clienti gestite in un unico posto."
+        }
+      ],
+      "cta": "Richiedi un audit gratuito del sito"
     }
   },
   "pricingWeb": {
@@ -889,7 +944,7 @@
     "ctaBody": "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
     "ctaButton": "Richiedi Preventivo",
     "q1": "Quanto costa un sito web?",
-    "a1": "I nostri siti partono da 1.100 € per una landing page, da 1.400 € per un sito vetrina, da 9.500 € per un sito corporate. Ogni progetto riceve un preventivo personalizzato.",
+    "a1": "Le landing page partono da £900. L'offerta Welcome è £480 per i primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi) e con un ambito selezionato. Fuori dall'offerta, i siti vetrina partono da £1.200, la Vetrina Pro da £2.800 e i siti corporate da £8.000. Web app e portali partono da £10.000. Ogni progetto riceve un preventivo personalizzato.",
     "q2": "Lavorate con aziende italiane?",
     "a2": "Sì. Operiamo sia in UK che in Italia. Gestiamo contenuti in IT e EN, conformità UK GDPR e GDPR UE, e fatturazione in GBP ed EUR.",
     "q3": "Cos'è l'audit gratuito del sito?",
@@ -1278,7 +1333,15 @@
       "errorNetwork": "Errore di rete. Riprovi più tardi.",
       "privacyTitle": "Informativa per i candidati",
       "privacyBody": "Titolare: Quantum Code Technologies Ltd, Company No. 17317573, Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX, Regno Unito, hello@qc-tech.co.uk, registrazione ICO ZC288640. Usiamo i dati del modulo solo per valutare la candidatura e contattarla (misure precontrattuali richieste da lei, art. 6.1.b GDPR / UK GDPR). Li riceviamo per email e non li salviamo sul sito. Li conserviamo per 12 mesi dall'invio, poi li cancelliamo; se nasce una collaborazione, valgono i termini del contratto. Può chiedere accesso, rettifica o cancellazione scrivendo a hello@qc-tech.co.uk e presentare reclamo all'ICO (Regno Unito) o al Garante per la protezione dei dati personali (Italia). Dettagli nella Privacy Policy del sito.",
-      "privacyPolicyLink": "Privacy Policy"
+      "privacyPolicyLink": "Privacy Policy",
+      "status": "Inquadramento *",
+      "statusPlaceholder": "Seleziona",
+      "statusOptions": {
+        "selfVat": "Lavoratore autonomo, con partita IVA",
+        "selfNoVat": "Lavoratore autonomo, senza partita IVA",
+        "company": "Società",
+        "notYet": "Non ancora registrato"
+      }
     },
     "api": {
       "emailSubject": "Candidatura: {job}, {name}",
@@ -1297,7 +1360,8 @@
       "emailLocale": "Lingua del sito",
       "autoReplySubject": "Abbiamo ricevuto la sua candidatura | QC Tech",
       "autoReplyBody": "Gentile {name}, grazie per la candidatura alla posizione {job}. La valuteremo e, se il profilo è in linea, la contatteremo per un colloquio. Quantum Code Technologies Ltd",
-      "rateLimited": "Troppi invii in poco tempo. Riprovi tra qualche minuto."
+      "rateLimited": "Troppi invii in poco tempo. Riprovi tra qualche minuto.",
+      "emailStatus": "Inquadramento"
     }
   },
   "freeAudit": {

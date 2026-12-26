@@ -9,6 +9,8 @@ import { HomeFaq } from "@/components/home-faq";
 import { HomeBlog } from "@/components/home-blog";
 import { HomeFinalCta } from "@/components/home-final-cta";
 import { HomeProducts } from "@/components/home-products";
+import { HomePaths } from "@/components/home-paths";
+import { HomeSectors } from "@/components/home-sectors";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -34,10 +36,12 @@ export default async function HomePage() {
   return (
     <>
       <HeroHome />
+      <HomePaths />
       <HomeServiceRows />
       <div className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <HomeProducts />
       </div>
+      <HomeSectors />
       <HomeProjects />
       <HomeMethod />
       <HomePlans />

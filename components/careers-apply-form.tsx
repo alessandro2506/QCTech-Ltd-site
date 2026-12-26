@@ -11,6 +11,7 @@ const HINT = "mt-1 text-xs text-[var(--light-text-muted)]";
 
 const LANG_OPTIONS = ["it", "en", "both"] as const;
 const EXP_OPTIONS = ["none", "lt3", "gte3"] as const;
+const STATUS_OPTIONS = ["selfVat", "selfNoVat", "company", "notYet"] as const;
 
 type Fields = {
   name: string;
@@ -20,6 +21,7 @@ type Fields = {
   city: string;
   languages: string;
   experience: string;
+  status: string;
   network: string;
   link: string;
   website: string;
@@ -33,6 +35,7 @@ const EMPTY: Fields = {
   city: "",
   languages: "",
   experience: "",
+  status: "",
   network: "",
   link: "",
   website: "",
@@ -69,6 +72,7 @@ export function CareersApplyForm({
       !f.country ||
       !f.languages ||
       !f.experience ||
+      !f.status ||
       !f.network.trim()
     ) {
       setError(t("form.errorRequired"));
@@ -100,6 +104,7 @@ export function CareersApplyForm({
           city: f.city.trim(),
           languages: f.languages,
           experience: f.experience,
+          status: f.status,
           network: f.network.trim(),
           link: f.link.trim(),
           website: f.website,
@@ -281,6 +286,27 @@ export function CareersApplyForm({
               {EXP_OPTIONS.map((v) => (
                 <option key={v} value={v}>
                   {t(`form.experienceOptions.${v}`)}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div>
+            <label htmlFor="careers-status" className={LABEL}>
+              {t("form.status")}
+            </label>
+            <select
+              id="careers-status"
+              required
+              value={f.status}
+              onChange={(e) => set("status", e.target.value)}
+              disabled={busy}
+              className={INPUT}
+            >
+              <option value="">{t("form.statusPlaceholder")}</option>
+              {STATUS_OPTIONS.map((v) => (
+                <option key={v} value={v}>
+                  {t(`form.statusOptions.${v}`)}
                 </option>
               ))}
             </select>

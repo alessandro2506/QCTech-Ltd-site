@@ -80,17 +80,18 @@
     "statusClosed": "Chat closed"
   },
   "hero": {
-    "headline": "Websites and redesigns for UK businesses. With a quote that won't change.",
-    "headlineLead": "Websites and redesigns for UK businesses.",
-    "headlineEmphasis": "With a quote that won't change.",
-    "ctaPrimary": "Request a quote",
-    "ctaSecondary": "Free website audit",
+    "headline": "Websites that bring enquiries. Systems that save time.",
+    "headlineLead": "Websites that bring enquiries.",
+    "headlineEmphasis": "Systems that save time.",
+    "ctaPrimary": "Get a free website audit",
+    "ctaSecondary": "Book a discovery call",
     "availability": "Taking on new projects",
-    "intro": "Websites, web apps and e-commerce for studios, trades and restaurants.",
+    "intro": "Bishop's Stortford, Hertfordshire, serving Cambridge and London.",
     "trust": [
       "UK company registered in Bishop's Stortford",
-      "Serving Hertfordshire, Cambridge and London",
-      "Reply within 48 hours"
+      "Clear scope: the quote won't change if the scope doesn't",
+      "Staged payments and clear maintenance",
+      "Reply within 48 working hours"
     ],
     "chipsLabel": "Use cases",
     "chips": [
@@ -174,7 +175,7 @@
           "id": "webapp",
           "title": "Web apps and portals",
           "description": "Bespoke tools and portals. Scope and price are set in the quote.",
-          "fromPrice": "from £8,000",
+          "fromPrice": "from £10,000",
           "previewAlt": "Dashboard example",
           "tags": [
             "Portals",
@@ -243,16 +244,16 @@
       "intro": "Four steps, from the first conversation to support after launch.",
       "steps": [
         {
-          "title": "Listen",
-          "body": "Understand goals, constraints and who will use the site or app."
+          "title": "Free audit",
+          "body": "We review your current site and tell you what is stopping enquiries. No obligation."
         },
         {
-          "title": "Propose",
-          "body": "A clear proposal: scope, timeline and a starting price."
+          "title": "Discovery",
+          "body": "We agree goals, users and scope in writing, so the quote stays the same."
         },
         {
-          "title": "Build",
-          "body": "We build, show progress and adjust where it matters."
+          "title": "Build sprint",
+          "body": "We build in short sprints and show progress as we go."
         },
         {
           "title": "Launch and support",
@@ -370,6 +371,60 @@
       "body": "Request a quote or message us on WhatsApp.",
       "quote": "Request a quote",
       "whatsapp": "WhatsApp"
+    },
+    "paths": {
+      "title": "Two clear ways to work with us",
+      "intro": "Choose the path that fits what you need. Prices are in pounds sterling, VAT added where applicable.",
+      "sme": {
+        "tag": "Websites for SMEs",
+        "headline": "A site that brings enquiries",
+        "price": "Welcome £480 · Brochure Pro from £2,800",
+        "points": [
+          "Welcome £480: for our first 50 clients, together with the Basic maintenance plan (minimum 24 months; £80/month for the first 6 months instead of £160). Selected scope, not unlimited.",
+          "Brochure Pro from £2,800: 6–10 pages, CMS, blog and map.",
+          "Restyle, Google Business Profile (£55/month) and website maintenance at £90, £160, £280 or £500 a month."
+        ],
+        "cta": "See website plans"
+      },
+      "portals": {
+        "tag": "Portals & Automation",
+        "headline": "Systems that save time",
+        "price": "Web apps and portals from £10,000",
+        "points": [
+          "Paid discovery first, then a closed scope: the quote won't change if the scope doesn't.",
+          "Staged payments, set out in the contract.",
+          "E-commerce from £3,200, quoted on scope.",
+          "Web app and app maintenance at £220, £380 or £650 a month. Website plans don't apply to products with log-in, roles or sensitive data."
+        ],
+        "cta": "Discuss your project"
+      }
+    },
+    "sectors": {
+      "title": "Who we work with",
+      "intro": "Local businesses and professional firms, starting with Bishop's Stortford and the surrounding area.",
+      "items": [
+        {
+          "title": "Hospitality",
+          "body": "Restaurants, hotels and B&Bs: a clear site, digital menu and online enquiries."
+        },
+        {
+          "title": "Chauffeur and transport",
+          "body": "Chauffeur hire and transport firms: a site that explains the service and takes booking requests."
+        },
+        {
+          "title": "Removals",
+          "body": "Removal companies: a site that explains the service and takes quote requests."
+        },
+        {
+          "title": "Local services",
+          "body": "Trades and local service businesses: be found locally and make it easy to get in touch."
+        },
+        {
+          "title": "Clinics, practices and professional firms",
+          "body": "Clinics, practices and professional firms: a clear site and client enquiries handled in one place."
+        }
+      ],
+      "cta": "Get a free website audit"
     }
   },
   "pricingWeb": {
@@ -889,7 +944,7 @@
     "ctaBody": "The free website audit is a review of your current site, requested through the form on our free audit page. Within 48 hours we send you a short video walkthrough and a written summary of what is stopping conversions, with no obligation.",
     "ctaButton": "Get a Quote",
     "q1": "How much does a website cost?",
-    "a1": "Our websites start from £900 for a landing page, from £1,200 for a business website, from £8,000 for a corporate platform. Every project gets a personalised quote.",
+    "a1": "Landing pages start from £900. Our Welcome offer is £480 for the first 50 clients, together with the Basic maintenance plan (minimum 24 months) and a selected scope. Outside the offer, brochure sites start from £1,200, Brochure Pro from £2,800 and corporate sites from £8,000. Web apps and portals start from £10,000. Every project gets a personalised quote.",
     "q2": "Do you work with Italian companies?",
     "a2": "Yes. We operate across both UK and Italy. We handle IT and EN content, UK GDPR and EU GDPR compliance, and billing in both GBP and EUR.",
     "q3": "What is a free site audit?",
@@ -1278,7 +1333,15 @@
       "errorNetwork": "Network error. Please try again later.",
       "privacyTitle": "Candidate privacy notice",
       "privacyBody": "Controller: Quantum Code Technologies Ltd, Company No. 17317573, Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX, United Kingdom, hello@qc-tech.co.uk, ICO registration ZC288640. We use the data in this form only to assess your application and contact you (steps taken at your request before entering into a contract, art. 6(1)(b) UK GDPR / GDPR). We receive it by email and do not store it on the website. We keep it for 12 months from submission, then delete it; if we start working together, the terms of the agreement apply. You can ask for access, correction or deletion by writing to hello@qc-tech.co.uk and complain to the ICO (United Kingdom) or the Garante per la protezione dei dati personali (Italy). Details in the website Privacy Policy.",
-      "privacyPolicyLink": "Privacy Policy"
+      "privacyPolicyLink": "Privacy Policy",
+      "status": "Business status *",
+      "statusPlaceholder": "Select",
+      "statusOptions": {
+        "selfVat": "Self-employed, with VAT number",
+        "selfNoVat": "Self-employed, without VAT number",
+        "company": "Company",
+        "notYet": "Not registered yet"
+      }
     },
     "api": {
       "emailSubject": "Application: {job}, {name}",
@@ -1297,7 +1360,8 @@
       "emailLocale": "Site language",
       "autoReplySubject": "We have received your application | QC Tech",
       "autoReplyBody": "Dear {name}, thank you for applying for the {job} position. We will review your application and, if your profile is a good fit, we will contact you to arrange a conversation. Quantum Code Technologies Ltd",
-      "rateLimited": "Too many submissions in a short time. Please try again in a few minutes."
+      "rateLimited": "Too many submissions in a short time. Please try again in a few minutes.",
+      "emailStatus": "Business status"
     }
   },
   "freeAudit": {

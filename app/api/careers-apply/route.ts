@@ -16,6 +16,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const LINK_RE = /^https:\/\/\S+$/i;
 const LANG_VALUES = ["it", "en", "both"] as const;
 const EXP_VALUES = ["none", "lt3", "gte3"] as const;
+const STATUS_VALUES = ["selfVat", "selfNoVat", "company", "notYet"] as const;
 
 const RATE_WINDOW_MS = 10 * 60 * 1000;
 const RATE_MAX = 5;
@@ -126,6 +127,7 @@ export async function POST(request: Request) {
   const country = sanitizeText(o.country, 4);
   const languages = sanitizeText(o.languages, 8);
   const experience = sanitizeText(o.experience, 8);
+  const status = sanitizeText(o.status, 12);
   const network = sanitizeText(o.network, 1000);
   const phone = optional(o.phone, 40);
   const city = optional(o.city, 100);
@@ -139,6 +141,7 @@ export async function POST(request: Request) {
     !oneOf(CAREER_COUNTRIES, country) ||
     !oneOf(LANG_VALUES, languages) ||
     !oneOf(EXP_VALUES, experience) ||
+    !oneOf(STATUS_VALUES, status) ||
     phone === false ||
     city === false ||
     link === false
@@ -168,6 +171,7 @@ export async function POST(request: Request) {
     [I.api.emailCity, city || "—"],
     [I.api.emailLanguages, I.form.languagesOptions[languages]],
     [I.api.emailExperience, I.form.experienceOptions[experience]],
+    [I.api.emailStatus, I.form.statusOptions[status]],
     [I.api.emailNetwork, network],
     [I.api.emailLink, link || "—"],
     [I.api.emailWhen, new Date().toISOString()],

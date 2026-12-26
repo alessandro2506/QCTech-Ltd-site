@@ -65,7 +65,7 @@ export function SchemaOrg({ locale }: { locale: string }) {
                   name: "Quanto costa un sito web?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "I nostri siti partono da 1.100 € per una landing page, da 1.400 € per un sito vetrina, da 9.500 € per un sito corporate. Ogni progetto riceve un preventivo personalizzato.",
+                    text: "Le landing page partono da £900. L'offerta Welcome è £480 per i primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi) e con un ambito selezionato. Fuori dall'offerta, i siti vetrina partono da £1.200, la Vetrina Pro da £2.800 e i siti corporate da £8.000. Web app e portali partono da £10.000. Ogni progetto riceve un preventivo personalizzato.",
                   },
                 },
                 {
@@ -91,7 +91,7 @@ export function SchemaOrg({ locale }: { locale: string }) {
                   name: "How much does a website cost?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Our websites start from £900 for a landing page, from £1,200 for a business website, from £8,000 for a corporate platform. Every project gets a personalised quote.",
+                    text: "Landing pages start from £900. Our Welcome offer is £480 for the first 50 clients, together with the Basic maintenance plan (minimum 24 months) and a selected scope. Outside the offer, brochure sites start from £1,200, Brochure Pro from £2,800 and corporate sites from £8,000. Web apps and portals start from £10,000. Every project gets a personalised quote.",
                   },
                 },
                 {

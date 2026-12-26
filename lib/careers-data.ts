@@ -3,6 +3,7 @@
  * Testi approvati: ClaudesBrain/CAREERS_SITO.md (20/11/2026). Non riscrivere.
  * Aggiornato il 27/11/2026: obiettivo di riferimento e premio annuale (art. 6A del contratto).
  * Aggiornato il 28/11/2026: preferenza per figure con partita IVA / self-employed, apertura a figure senza.
+ * Aggiornato il 26/12/2026: regole Client Introducer approvate da Vincenzo e Alessandro (Website Preview MD, 06_INTRODUCER + 00_REGOLE_SEMPLICI): tabella provvigioni, manutenzione, bonus, conferma lead 48h lavorative, protezione 90 giorni, inattività 90 giorni. Rimossi: conferma 5 giorni, obiettivo £1.000/mese, premio 5% al migliore, corso/manuale/strumento prezzi.
  * Una nuova posizione si aggiunge solo qui, senza toccare i componenti.
  */
 
@@ -82,11 +83,10 @@ export const CAREER_JOBS: CareerJob[] = [
             kind: "list",
             title: "Cosa farà",
             items: [
-              "Individuare potenziali clienti e registrarli presso QC Tech prima di presentarli: la registrazione viene confermata per iscritto entro 5 giorni lavorativi.",
+              "Individuare potenziali clienti e registrarli presso QC Tech prima del contatto autonomo del cliente: confermiamo per iscritto, entro 48 ore lavorative, se il lead è libero o già noto.",
               "Condurre il primo colloquio conoscitivo con il cliente (attività, obiettivi, tempi, budget, chi decide) e inviarci il riepilogo.",
-              "Presentare al cliente il preventivo preparato da QC Tech e seguirlo fino alla firma.",
+              "Presentare al cliente il preventivo preparato da QC Tech e seguirlo fino alla firma. Prezzi, sconti, firma del contratto e incasso restano sempre a QC Tech: l'introducer non ha autorità su questi aspetti.",
               "Organizzare il proprio lavoro in autonomia: nessuna zona assegnata, nessuna esclusiva, nessun obbligo di segnalazione, nessun orario.",
-              "Obiettivo di riferimento: £1.000 al mese di valore di sviluppo dei contratti firmati, come indicazione e non come obbligo.",
             ],
           },
           {
@@ -105,13 +105,23 @@ export const CAREER_JOBS: CareerJob[] = [
             kind: "list",
             title: "Cosa offriamo",
             items: [
-              "Provvigione dal 10% al 30% del valore di sviluppo di ogni contratto firmato, a scaglioni in base al valore del contratto.",
-              "Pagamento entro 30 giorni dall'incasso del primo acconto del cliente: in euro per chi risiede in Italia, in sterline per chi risiede nel Regno Unito.",
+              "Provvigione sull'intero valore di sviluppo una tantum (IVA esclusa) di ogni contratto firmato, a scaglioni: 10% fino a £999; 15% da £1.000 a £2.799; 20% da £2.800 a £7.999; 25% da £8.000 a £9.999; 30% da £10.000.",
+              "Sulla manutenzione: 10% delle mensilità incassate nei primi 12 mesi.",
+              "Bonus: £500 al raggiungimento di £25.000 incassati in 12 mesi e ulteriori £1.500 a £50.000 incassati nello stesso periodo. Conta solo l'incassato, non il firmato o il fatturato.",
+              "Pagamento 30 giorni dopo l'incasso della prima quota del cliente; per la manutenzione, 30 giorni dopo l'incasso della mensilità; per il bonus, 30 giorni dal raggiungimento della soglia. Importi in sterline, secondo contratto.",
               "Nessun tetto ai compensi.",
-              "Premio annuale del 5% sul valore di sviluppo dei contratti firmati, al collaboratore che ne ha chiusi di più nell'anno (ad esempio, £100.000 danno £5.000).",
               "Collaborazione non esclusiva, compatibile con altre attività.",
-              "Formazione iniziale e materiali di supporto: corso, manuale e strumento di stima dei prezzi.",
               "Lavoro interamente da remoto.",
+            ],
+          },
+          {
+            kind: "list",
+            title: "Regole sui lead",
+            items: [
+              "Registra il lead prima del contatto autonomo del cliente con QC Tech. Entro 48 ore lavorative confermiamo se è libero o già noto.",
+              "Un lead confermato è protetto per 90 giorni. Se due introducer segnalano lo stesso cliente, prevale il primo arrivato.",
+              "Non sono registrabili i clienti già di QC Tech né i contatti già documentati negli ultimi 12 mesi.",
+              "Se per 90 giorni non invii alcuna segnalazione qualificata, la collaborazione si chiude via email. I lead già confermati restano validi fino alla loro scadenza; provvigioni e bonus già maturati restano dovuti.",
             ],
           },
           {
@@ -165,11 +175,10 @@ export const CAREER_JOBS: CareerJob[] = [
             kind: "list",
             title: "What you will do",
             items: [
-              "Identify potential clients and register them with QC Tech before introducing them: we confirm the registration in writing within 5 working days.",
+              "Identify potential clients and register them with QC Tech before the client contacts us independently: we confirm in writing, within 48 working hours, whether the lead is free or already known to us.",
               "Hold the first discovery conversation with the client (business, goals, timing, budget, who decides) and send us a summary.",
-              "Present the quote prepared by QC Tech to the client and follow them through to signature.",
+              "Present the quote prepared by QC Tech to the client and follow them through to signature. Prices, discounts, contract signing and payment collection always stay with QC Tech: the introducer has no authority over them.",
               "Organise your own work: no assigned territory, no exclusivity, no obligation to refer, no set hours.",
-              "Reference target: £1,000 a month in development value of signed contracts, as a guide rather than an obligation.",
             ],
           },
           {
@@ -188,13 +197,23 @@ export const CAREER_JOBS: CareerJob[] = [
             kind: "list",
             title: "What we offer",
             items: [
-              "Commission from 10% to 30% of the development value of each signed contract, tiered by contract value.",
-              "Payment within 30 days of the client's first deposit: in pounds sterling if you live in the UK, in euros if you live in Italy.",
+              "Commission on the full one-off development value (excluding VAT) of each signed contract, tiered: 10% up to £999; 15% from £1,000 to £2,799; 20% from £2,800 to £7,999; 25% from £8,000 to £9,999; 30% from £10,000.",
+              "On maintenance: 10% of the monthly fees collected in the first 12 months.",
+              "Bonus: £500 when £25,000 has been collected within 12 months, and a further £1,500 at £50,000 collected in the same period. Only money collected counts, not signed or invoiced.",
+              "Payment 30 days after the client's first instalment is collected; for maintenance, 30 days after the monthly fee is collected; for the bonus, 30 days from reaching the threshold. Amounts in pounds sterling, as set out in the contract.",
               "No cap on earnings.",
-              "Annual bonus of 5% of the development value of signed contracts for the introducer who closes the most in the year (for example, £100,000 gives a £5,000 bonus).",
               "A non-exclusive arrangement you can take on alongside your current work.",
-              "Initial training and support materials: course, handbook and pricing estimate tool.",
               "Fully remote work.",
+            ],
+          },
+          {
+            kind: "list",
+            title: "Lead rules",
+            items: [
+              "Register the lead before the client contacts QC Tech independently. Within 48 working hours we confirm whether it is free or already known to us.",
+              "A confirmed lead is protected for 90 days. If two introducers refer the same client, the first to arrive prevails.",
+              "Existing QC Tech clients, and contacts already documented in the last 12 months, cannot be registered.",
+              "If you send no qualified referral for 90 days, the arrangement ends by email. Leads already confirmed remain valid until they expire; commission and bonus already earned remain due.",
             ],
           },
           {

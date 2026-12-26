@@ -153,11 +153,11 @@ export function HeroHome() {
           {active ? <p className="hero-home-chip-support">{active.support}</p> : null}
 
           <div className="hero-home-cta">
-            <Link href="/contatti" className="hero-home-cta-primary">
+            <Link href="/audit-gratuito" className="hero-home-cta-primary">
               {t("ctaPrimary")}
               <ArrowRight className="h-5 w-5" aria-hidden />
             </Link>
-            <Link href="/audit-gratuito" className="hero-home-cta-secondary">
+            <Link href="/contatti" className="hero-home-cta-secondary">
               {t("ctaSecondary")}
             </Link>
           </div>
