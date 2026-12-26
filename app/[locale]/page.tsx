@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { HeroHome } from "@/components/hero-home";
-import { HomeServiceRows } from "@/components/home-service-rows";
+import { HomeStrip } from "@/components/home-strip";
+import { HomePricing } from "@/components/home-pricing";
 import { HomeProjects } from "@/components/home-projects";
 import { HomeMethod } from "@/components/home-method";
-import { HomePlans } from "@/components/home-plans";
 import { HomeFaq } from "@/components/home-faq";
 import { HomeBlog } from "@/components/home-blog";
 import { HomeFinalCta } from "@/components/home-final-cta";
@@ -36,15 +36,15 @@ export default async function HomePage() {
   return (
     <>
       <HeroHome />
+      <HomeStrip />
       <HomePaths />
-      <HomeServiceRows />
-      <div className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+      <HomeSectors />
+      <HomeMethod />
+      <HomePricing />
+      <div className="ds-wrap pb-12">
         <HomeProducts />
       </div>
-      <HomeSectors />
       <HomeProjects />
-      <HomeMethod />
-      <HomePlans />
       <HomeFaq />
       <HomeBlog />
       <HomeFinalCta />

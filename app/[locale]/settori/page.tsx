@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 import { Link } from "@/i18n/routing";
-import { BulletList, Block, CardGrid, CtaBand, PageHero } from "@/components/content-ui";
+import { BulletList, Block, CtaBand, PageHero } from "@/components/content-ui";
+import { HomeSectors } from "@/components/home-sectors";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -22,13 +23,17 @@ export default async function SectorsPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "sectorsPage" });
-  const tHome = await getTranslations({ locale, namespace: "home.sectors" });
+  const tc = await getTranslations({ locale, namespace: "pageChips" });
   return (
     <div className="page-top">
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} intro={t("intro")} />
-      <section className="mx-auto max-w-5xl px-4 py-4 sm:px-6">
-        <CardGrid items={tHome.raw("items") as { title: string; body: string }[]} />
-      </section>
+      <PageHero
+        eyebrow={t("eyebrow")}
+        title={t("title")}
+        intro={t("intro")}
+        chips={tc.raw("sectors") as string[]}
+        visual={{ kind: "photo", src: "/photos/local-services.webp" }}
+      />
+      <HomeSectors compact />
       <Block title={t("workTitle")}>
         <BulletList items={t.raw("work") as string[]} />
         <p className="mt-5 text-sm text-[var(--light-text-muted)]">

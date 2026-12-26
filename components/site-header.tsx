@@ -4,17 +4,16 @@ import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X } from "lucide-react";
-import { navRoutes } from "@/app.config";
+import { ArrowRight, Menu, X } from "lucide-react";
+import { primaryNavRoutes, secondaryNavRoutes } from "@/app.config";
 import { QCTechLogo } from "@/components/qctech-logo";
-import { QuantisFloat } from "@/components/quantis-float";
 import { Link, usePathname } from "@/i18n/routing";
 
 function NavItemLabel({
   item,
   t,
 }: {
-  item: (typeof navRoutes)[number];
+  item: { key: (typeof primaryNavRoutes)[number]["key"] | (typeof secondaryNavRoutes)[number]["key"]; badgeKey?: "copilotBadge" };
   t: ReturnType<typeof useTranslations<"nav">>;
 }) {
   const label = t(item.key);
@@ -81,56 +80,35 @@ export function SiteHeader() {
         <div className="site-header-pill site-header-pill--light">
           <QCTechLogo variant="header" onLight linkToHome />
           <nav className="site-header-nav" aria-label={t("navLabel")}>
-            {navRoutes.map((item) => {
-              const active =
-                pathname === item.href ||
-                (item.href === "/progetti" && pathname === "/progetti/[slug]");
+            {primaryNavRoutes.map((item) => {
+              const active = pathname === item.href;
               return (
                 <Link
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  className={`text-[var(--light-text)]${"wide" in item && item.wide ? " site-nav-wide" : ""}`}
+                  className="text-[var(--light-text)]"
                 >
                   <NavItemLabel item={item} t={t} />
                 </Link>
               );
             })}
           </nav>
-          <div className="ml-auto flex items-center gap-3">
-            <QuantisFloat placement="pill" />
-            <div className="flex items-center gap-1 rounded-full border border-[var(--light-border)] bg-white/70 px-1 py-0.5 text-xs font-semibold">
-              <Link
-                href={switchHref}
-                locale="it"
-                className={`rounded-full px-2 py-1 transition-colors ${
-                  locale === "it"
-                    ? "bg-[var(--light-primary)] text-white"
-                    : "text-[var(--light-text-muted)] hover:text-[var(--light-text)]"
-                }`}
-                aria-current={locale === "it" ? "true" : undefined}
-              >
-                {t("langIt")}
-              </Link>
-              <Link
-                href={switchHref}
-                locale="en"
-                className={`rounded-full px-2 py-1 transition-colors ${
-                  locale === "en"
-                    ? "bg-[var(--light-primary)] text-white"
-                    : "text-[var(--light-text-muted)] hover:text-[var(--light-text)]"
-                }`}
-                aria-current={locale === "en" ? "true" : undefined}
-              >
-                {t("langEn")}
-              </Link>
-            </div>
-            <Link
-              href="/contatti"
-              className="inline-flex h-10 items-center rounded-full xl:whitespace-nowrap bg-[var(--light-primary)] px-5 text-sm font-semibold text-white transition hover:brightness-110"
-            >
-              {t("quote")}
+          <div className="site-header-actions">
+            <Link href="/audit-gratuito" className="site-header-cta">
+              {t("auditCta")}
+              <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
+            <button
+              type="button"
+              onClick={() => setDrawerOpen(true)}
+              className="site-header-burger"
+              aria-expanded={drawerOpen}
+              aria-controls="site-drawer"
+              aria-label={t("openMenu")}
+            >
+              <Menu className="h-5 w-5" />
+            </button>
           </div>
         </div>
 
@@ -216,35 +194,49 @@ export function SiteHeader() {
                 </Link>
               </div>
 
-              <ul className="flex flex-1 flex-col gap-1 p-4">
-                {navRoutes.map((item) => {
-                  const active =
-                pathname === item.href ||
-                (item.href === "/progetti" && pathname === "/progetti/[slug]");
-                  return (
-                    <li key={item.href}>
-                      <Link
-                        href={item.href}
-                        onClick={() => setDrawerOpen(false)}
-                        className={`block rounded-xl px-4 py-3 text-base font-medium transition-colors ${
-                          active
-                            ? "bg-[var(--light-surface)] text-[var(--light-emphasis)]"
-                            : "text-[var(--light-text)] hover:bg-[var(--light-surface)]"
-                        }`}
-                      >
-                        <NavItemLabel item={item} t={t} />
-                      </Link>
-                    </li>
-                  );
-                })}
-              </ul>
+              <div className="flex-1 overflow-y-auto p-4">
+                {[
+                  { id: "primary", routes: primaryNavRoutes, label: null as string | null },
+                  { id: "secondary", routes: secondaryNavRoutes, label: t("more") },
+                ].map((group) => (
+                  <div key={group.id} className={group.label ? "mt-3 border-t border-[var(--light-border)] pt-3" : ""}>
+                    {group.label ? (
+                      <p className="px-4 pb-1 text-xs font-semibold uppercase tracking-widest text-[var(--light-text-muted)]">
+                        {group.label}
+                      </p>
+                    ) : null}
+                    <ul className="flex flex-col gap-1">
+                      {group.routes.map((item) => {
+                        const active =
+                          pathname === item.href ||
+                          (item.href === "/progetti" && pathname === "/progetti/[slug]");
+                        return (
+                          <li key={item.href}>
+                            <Link
+                              href={item.href}
+                              onClick={() => setDrawerOpen(false)}
+                              className={`block rounded-xl px-4 py-3 text-base font-medium transition-colors ${
+                                active
+                                  ? "bg-[var(--light-surface)] text-[var(--light-emphasis)]"
+                                  : "text-[var(--light-text)] hover:bg-[var(--light-surface)]"
+                              }`}
+                            >
+                              <NavItemLabel item={item} t={t} />
+                            </Link>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                ))}
+              </div>
               <div className="border-t border-[var(--light-border)] p-4">
                 <Link
-                  href="/contatti"
+                  href="/audit-gratuito"
                   onClick={() => setDrawerOpen(false)}
-                  className="flex w-full items-center justify-center rounded-xl bg-[var(--light-primary)] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:brightness-110"
+                  className="flex w-full items-center justify-center rounded-xl bg-[var(--light-navy)] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:brightness-125"
                 >
-                  {t("quote")}
+                  {t("auditCta")}
                 </Link>
               </div>
             </motion.nav>

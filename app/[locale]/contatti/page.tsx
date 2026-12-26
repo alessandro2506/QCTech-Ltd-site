@@ -4,6 +4,7 @@ import { getTranslations } from "next-intl/server";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 import { Mail, MapPin } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
+import { PageHero } from "@/components/content-ui";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { siteConfig } from "@/app.config";
 import { getWhatsAppHref } from "@/lib/get-whatsapp-href";
@@ -40,20 +41,20 @@ export default async function ContattiPage({
   const initialPlanId = await resolveContactInitialPlanId(locale, topic, plan);
   const t = await getTranslations("contactsPage");
   const tc = await getTranslations("Contact");
+  const tcp = await getTranslations("pageChips");
   const whatsappHref = getWhatsAppHref(locale);
 
   return (
     <div className="page-top pb-24">
-      <div className="mx-auto grid max-w-6xl gap-12 px-4 lg:grid-cols-5 sm:px-6">
+      <PageHero
+        eyebrow={t("eyebrow")}
+        title={t("title")}
+        intro={t("intro")}
+        chips={tcp.raw("contact") as string[]}
+      />
+      <div className="ds-wrap mt-10 grid gap-8 lg:grid-cols-5">
         <div className="lg:col-span-2">
-          <p className="text-xs font-semibold uppercase tracking-widest text-[var(--light-primary)]">
-            {t("eyebrow")}
-          </p>
-          <h1 className="mt-2 text-3xl font-bold tracking-tight text-[var(--light-emphasis)] sm:text-4xl">
-            {t("title")}
-          </h1>
-          <p className="mt-4 text-[var(--light-text-muted)]">{t("intro")}</p>
-          <ul className="mt-8 space-y-4 text-sm text-[var(--light-text)]">
+          <ul className="ds-card space-y-4 p-6 text-sm text-[var(--light-text)]">
             <li className="flex items-center gap-3">
               <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[var(--light-surface)] text-[var(--light-primary)]">
                 <Mail className="h-5 w-5" aria-hidden />
@@ -93,7 +94,7 @@ export default async function ContattiPage({
             </li>
           </ul>
 
-          <div className="mt-8 rounded-xl border border-[var(--light-border)] bg-white p-6">
+          <div className="ds-card mt-6 p-6">
             <h3 className="mb-4 font-semibold text-[var(--light-text)]">
               {tc("hours.title")}
             </h3>
@@ -137,7 +138,7 @@ export default async function ContattiPage({
             <p className="mt-4 text-xs text-[var(--light-text-muted)]">{tc("hours.note")}</p>
           </div>
         </div>
-        <div className="rounded-2xl border border-[var(--light-border)] bg-white p-6 sm:p-8 lg:col-span-3">
+        <div className="ds-card p-6 sm:p-8 lg:col-span-3">
           <h2 className="text-lg font-semibold text-[var(--light-emphasis)]">
             {t("formTitle")}
           </h2>

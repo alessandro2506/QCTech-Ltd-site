@@ -5,6 +5,7 @@ import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 import { BedDouble, Building2, Code2, Search, ShoppingCart, Smartphone, Trophy, UtensilsCrossed, Wine } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
 import { HomePaths } from "@/components/home-paths";
+import { PageHero } from "@/components/content-ui";
 import { CopilotLtdPromo } from "@/components/copilot-ltd-promo";
 import { RelatedReading } from "@/components/related-reading";
 import {
@@ -53,6 +54,7 @@ export async function generateMetadata({
 export default async function ServiziPage({ params }: PageProps) {
   const { locale } = await params;
   const t = await getTranslations("servicesPage");
+  const tc = await getTranslations("pageChips");
   const tBlog = await getTranslations("blog");
   const items = t.raw("items") as {
     title: string;
@@ -72,15 +74,13 @@ export default async function ServiziPage({ params }: PageProps) {
 
   return (
     <div className="page-top pb-20">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <p className="text-xs font-semibold uppercase tracking-widest text-[var(--light-primary)]">
-          {t("eyebrow")}
-        </p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight text-[var(--light-emphasis)] sm:text-4xl">
-          {t("title")}
-        </h1>
-        <p className="mt-4 max-w-2xl text-lg text-[var(--light-text-muted)]">{t("intro")}</p>
-
+      <PageHero
+        eyebrow={t("eyebrow")}
+        title={t("title")}
+        intro={t("intro")}
+        chips={tc.raw("services") as string[]}
+      />
+      <div className="ds-wrap">
         <HomePaths bare />
 
         {/* Promo Welcome: primi 50 clienti (contratto + manutenzione Basic) */}

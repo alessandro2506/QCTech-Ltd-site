@@ -23,15 +23,16 @@ export default async function IntroducerPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "introducerPage" });
+  const tc = await getTranslations({ locale, namespace: "pageChips" });
   const jobSlug = locale === "it" ? "procacciatore-di-clienti" : "client-introducer";
   return (
     <div className="page-top">
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} intro={t("intro")}>
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} intro={t("intro")} chips={tc.raw("introducer") as string[]}>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-          <a href="#lead-form" className="inline-flex items-center justify-center rounded-xl bg-[var(--light-primary)] px-6 py-3 text-sm font-semibold text-white transition hover:brightness-110">
+          <a href="#lead-form" className="ds-btn ds-btn--primary">
             {t("ctaRegister")}
           </a>
-          <Link href={{ pathname: "/careers/[slug]", params: { slug: jobSlug } }} className="inline-flex items-center justify-center rounded-xl border border-[var(--light-border)] bg-white px-6 py-3 text-sm font-semibold text-[var(--light-text)] transition hover:bg-[var(--light-surface)]">
+          <Link href={{ pathname: "/careers/[slug]", params: { slug: jobSlug } }} className="ds-btn ds-btn--outline">
             {t("ctaApply")}
           </Link>
         </div>

@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 import { Link } from "@/i18n/routing";
 import { BulletList, Block, CtaBand, DataTable, PageHero } from "@/components/content-ui";
+import { HomePricing } from "@/components/home-pricing";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -22,6 +23,7 @@ export default async function PricingPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "pricingPage" });
+  const tc = await getTranslations({ locale, namespace: "pageChips" });
   const head = t.raw("head") as string[];
   const maintRows = [
     t.raw("maintSite") as string[],
@@ -32,7 +34,11 @@ export default async function PricingPage({ params }: PageProps) {
 
   return (
     <div className="page-top">
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} intro={t("intro")} />
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} intro={t("intro")} chips={tc.raw("pricing") as string[]} />
+
+      <section className="ds-wrap pb-4 pt-10">
+        <HomePricing bare />
+      </section>
 
       <Block title={t("smeTitle")}>
         <DataTable head={head} rows={t.raw("sme") as string[][]} />

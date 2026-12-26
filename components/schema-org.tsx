@@ -65,7 +65,7 @@ export function SchemaOrg({ locale }: { locale: string }) {
                   name: "Quanto costa un sito web?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Le landing page partono da £900. L'offerta Welcome è £480 per i primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi) e con un ambito selezionato. Fuori dall'offerta, i siti vetrina partono da £1.200, la Vetrina Pro da £2.800 e i siti corporate da £8.000. Web app e portali partono da £10.000. Ogni progetto riceve un preventivo personalizzato.",
+                    text: "Le landing page partono da €1.100. L'offerta Welcome è €490 per i primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi) e con un ambito selezionato. Fuori dall'offerta, i siti vetrina partono da €1.400, la Vetrina Pro da €3.300 e i siti corporate da €9.500. Web app e portali partono da €11.900. Ogni progetto riceve un preventivo personalizzato.",
                   },
                 },
                 {

@@ -4,15 +4,15 @@
     "defaultDescription": "The digital studio based in the UK, built to work globally.",
     "servicesTitle": "Services",
     "servicesDescription": "Websites, mobile apps and SEO focused on ROI for UK and Italian clients.",
-    "visionTitle": "Vision",
-    "visionDescription": "Technical scalability, evolving architectures and product roadmap for QC Tech.",
+    "visionTitle": "About",
+    "visionDescription": "Who we are: Quantum Code Technologies Ltd, a UK company in Bishop's Stortford building websites and practical systems for local businesses.",
     "contactsTitle": "Contact",
     "contactsDescription": "Request a quote or a free website audit from Quantum Code Technologies Ltd."
   },
   "nav": {
     "home": "Home",
     "services": "Services",
-    "vision": "Vision",
+    "vision": "About",
     "faq": "FAQ",
     "blog": "Blog",
     "projects": "Projects",
@@ -33,7 +33,9 @@
     "pricing": "Pricing",
     "introducer": "Client Introducer",
     "process": "Process",
-    "sectors": "Sectors"
+    "sectors": "Sectors",
+    "auditCta": "Free Website Audit",
+    "more": "More"
   },
   "footer": {
     "careers": "Careers",
@@ -85,134 +87,46 @@
   },
   "hero": {
     "headline": "Websites that bring enquiries. Systems that save time.",
-    "headlineLead": "Websites that bring enquiries.",
-    "headlineEmphasis": "Systems that save time.",
-    "ctaPrimary": "Get a free website audit",
-    "ctaSecondary": "Request a discovery call",
-    "availability": "Taking on new projects",
-    "intro": "Bishop's Stortford, Hertfordshire, serving Cambridge and London.",
+    "badge": "Web Design • Systems • Automation",
+    "headlineA": "Websites that bring",
+    "headlineAEm": "enquiries.",
+    "headlineB": "Systems that",
+    "headlineBEm": "save time.",
+    "intro": "We design clear, fast websites and build practical systems for local businesses in Bishop's Stortford and Hertfordshire, so you get more enquiries, less admin and more time for what you do best.",
+    "ctaPrimary": "Get Your Free Website Audit",
+    "ctaSecondary": "View Our Work",
+    "reply": "Reply within 48 working hours.",
     "trust": [
-      "UK company registered in Bishop's Stortford",
-      "Clear scope: the quote won't change if the scope doesn't",
-      "Staged payments and clear maintenance",
-      "Reply within 48 working hours"
-    ],
-    "chipsLabel": "Use cases",
-    "chips": [
       {
-        "id": "web",
-        "label": "Website",
-        "support": "Landing, brochure or corporate: a clear site that explains who you are and asks for the right action."
+        "title": "UK company",
+        "sub": "registered in Bishop's Stortford"
       },
       {
-        "id": "restyle",
-        "label": "Restyle",
-        "support": "We refresh the site you already have: structure, copy and look, without starting from scratch."
+        "title": "Bishop's Stortford,",
+        "sub": "Hertfordshire"
       },
       {
-        "id": "ecommerce",
-        "label": "E-commerce",
-        "support": "Catalogue, payments and checkout built to sell, not just to display products."
-      },
-      {
-        "id": "app",
-        "label": "Mobile app",
-        "support": "An iOS and Android app from MVP to a live product, with one team."
+        "title": "Clear pricing,",
+        "sub": "set out in writing"
       }
-    ]
+    ],
+    "cards": [
+      {
+        "title": "More Enquiries",
+        "sub": "From your website"
+      },
+      {
+        "title": "Less Manual Work",
+        "sub": "Automated systems & workflows"
+      },
+      {
+        "title": "Faster Responses",
+        "sub": "Bookings, forms & CRM"
+      }
+    ],
+    "tagline": "Websites that bring enquiries. Systems that save time."
   },
   "home": {
-    "services": {
-      "title": "Services",
-      "intro": "Seven lines of work, with starting prices. Every quote is tailored.",
-      "cursor": "Discover →",
-      "rows": [
-        {
-          "id": "web",
-          "title": "Websites",
-          "description": "Landing from £900, brochure from £1,200, corporate from £8,000. Welcome £480 for our first 50 clients, conditions apply.",
-          "fromPrice": "from £900",
-          "previewAlt": "Website example",
-          "tags": [
-            "Landing",
-            "Business site",
-            "Corporate"
-          ]
-        },
-        {
-          "id": "restyle",
-          "title": "Website restyle",
-          "description": "A redesign of the site you already have: content, structure and look. £350 with the Welcome offer, conditions apply.",
-          "fromPrice": "from £700",
-          "previewAlt": "Before and after restyle example",
-          "tags": [
-            "New design",
-            "Reworked structure",
-            "Updated content"
-          ]
-        },
-        {
-          "id": "ecommerce",
-          "title": "E-commerce",
-          "description": "Custom stores, catalogue and checkout. Base from £3,200; complex e-commerce and portals from £10,000.",
-          "fromPrice": "from £3,200",
-          "previewAlt": "Online store example",
-          "tags": [
-            "Catalogue",
-            "Checkout",
-            "Base or Advanced"
-          ]
-        },
-        {
-          "id": "app",
-          "title": "Mobile apps",
-          "description": "MVP or standard apps for iOS and Android, delivered by one team.",
-          "fromPrice": "from £6,500",
-          "previewAlt": "App screens example",
-          "tags": [
-            "iOS",
-            "Android",
-            "MVP or Standard"
-          ]
-        },
-        {
-          "id": "webapp",
-          "title": "Web apps and portals",
-          "description": "Bespoke tools and portals. Scope and price are set in the quote.",
-          "fromPrice": "from £10,000",
-          "previewAlt": "Dashboard example",
-          "tags": [
-            "Portals",
-            "Custom tools",
-            "MVP"
-          ]
-        },
-        {
-          "id": "seo",
-          "title": "Visibility on Google and AI",
-          "description": "Monthly SEO Base. AEO and GEO only as add-ons alongside SEO, with no guarantee of appearing in AI answers.",
-          "fromPrice": "from £500/month",
-          "previewAlt": "Search visibility example",
-          "tags": [
-            "SEO Base",
-            "AEO (add-on)",
-            "GEO (add-on)"
-          ]
-        },
-        {
-          "id": "maintenance",
-          "title": "Website maintenance",
-          "description": "Monthly plan: security updates, monitoring, content changes and bug fixes.",
-          "fromPrice": "from £90/month",
-          "previewAlt": "Maintenance panel example",
-          "tags": [
-            "Security updates",
-            "Monitoring",
-            "Bug fixes"
-          ]
-        }
-      ]
-    },
     "projects": {
       "title": "Work",
       "intro": "Example sites that show the type of work we do, and the SaaS products we develop ourselves.",
@@ -244,166 +158,9 @@
       },
       "demoNote": "Some of these are concept or demo sites we built to show our approach, not live client projects."
     },
-    "method": {
-      "title": "How we work",
-      "intro": "Four steps, from the first conversation to support after launch.",
-      "steps": [
-        {
-          "title": "Free audit",
-          "body": "We review your current site and tell you what is stopping enquiries. No obligation."
-        },
-        {
-          "title": "Discovery",
-          "body": "We agree goals, users and scope in writing, so the quote stays the same."
-        },
-        {
-          "title": "Build sprint",
-          "body": "We build in short sprints and show progress as we go."
-        },
-        {
-          "title": "Launch and support",
-          "body": "Go-live, handover and support after launch."
-        }
-      ],
-      "allLink": "See the full process"
-    },
-    "plans": {
-      "title": "Plans",
-      "intro": "Starting prices. Every quote is tailored.",
-      "cta": "Request a quote",
-      "promoLabel": "Welcome offer",
-      "tabs": [
-        {
-          "id": "web",
-          "label": "Website",
-          "fromPrice": "from £480",
-          "note": "Landing, brochure, brochure pro or corporate.",
-          "items": [
-            {
-              "name": "Landing",
-              "price": "from £900"
-            },
-            {
-              "name": "Brochure",
-              "oldPrice": "£1,200",
-              "price": "from £480",
-              "promo": true
-            },
-            {
-              "name": "Brochure Pro",
-              "price": "from £2,800"
-            },
-            {
-              "name": "Corporate",
-              "price": "from £8,000"
-            }
-          ]
-        },
-        {
-          "id": "restyle",
-          "topic": "web",
-          "label": "Website restyle",
-          "fromPrice": "from £350",
-          "note": "Redesign of your existing website or e-commerce: content, structure and look.",
-          "items": [
-            {
-              "name": "Website restyle",
-              "oldPrice": "£700",
-              "price": "from £350",
-              "promo": true
-            },
-            {
-              "name": "E-commerce restyle",
-              "price": "quote on request"
-            }
-          ]
-        },
-        {
-          "id": "mobile",
-          "label": "Mobile app",
-          "fromPrice": "from £6,500",
-          "note": "MVP or standard apps for iOS and Android.",
-          "items": [
-            {
-              "name": "MVP",
-              "price": "from £6,500"
-            },
-            {
-              "name": "Standard",
-              "price": "from £12,000"
-            }
-          ]
-        },
-        {
-          "id": "ecommerce",
-          "label": "E-commerce",
-          "fromPrice": "from £3,200",
-          "note": "Base or Advanced depending on the catalogue.",
-          "items": [
-            {
-              "name": "Base",
-              "price": "from £3,200"
-            },
-            {
-              "name": "Advanced",
-              "price": "from £6,500"
-            }
-          ]
-        },
-        {
-          "id": "presence",
-          "label": "Digital presence",
-          "fromPrice": "from £75 / month",
-          "note": "Monthly packages, separate from website maintenance.",
-          "items": [
-            {
-              "name": "Starter",
-              "price": "£75 / month"
-            },
-            {
-              "name": "Digital Presence",
-              "price": "£100 / month"
-            }
-          ]
-        }
-      ]
-    },
     "faq": {
       "title": "Frequently asked questions",
       "allLink": "All FAQs"
-    },
-    "finalCta": {
-      "title": "Let’s talk about your project",
-      "body": "Request a quote or message us on WhatsApp.",
-      "quote": "Request a quote",
-      "whatsapp": "WhatsApp"
-    },
-    "paths": {
-      "title": "Two clear ways to work with us",
-      "intro": "Choose the path that fits what you need. Prices are in pounds sterling, VAT added where applicable.",
-      "sme": {
-        "tag": "Websites for SMEs",
-        "headline": "A site that brings enquiries",
-        "price": "Welcome £480 · Brochure Pro from £2,800",
-        "points": [
-          "Welcome £480: for our first 50 clients, together with the Basic maintenance plan (minimum 24 months; £80/month for the first 6 months instead of £160). Selected scope, not unlimited.",
-          "Brochure Pro from £2,800: 6–10 pages, CMS, blog and map.",
-          "Restyle, Google Business Profile (£55/month) and website maintenance at £90, £160, £280 or £500 a month."
-        ],
-        "cta": "See website plans"
-      },
-      "portals": {
-        "tag": "Portals & Automation",
-        "headline": "Systems that save time",
-        "price": "Web apps and portals from £10,000",
-        "points": [
-          "Paid discovery first, then a closed scope: the quote won't change if the scope doesn't.",
-          "Staged payments, set out in the contract.",
-          "E-commerce from £3,200, quoted on scope.",
-          "Web app and app maintenance at £220, £380 or £650 a month. Website plans don't apply to products with log-in, roles or sensitive data."
-        ],
-        "cta": "Discuss your project"
-      }
     },
     "sectors": {
       "title": "Who we work with",
@@ -668,8 +425,8 @@
   },
   "contactsPage": {
     "eyebrow": "Contact",
-    "title": "Let’s talk about your next release",
-    "intro": "We respond from the UK and Italy. Share your stack, target market and urgency, we’ll prepare a clear proposal.",
+    "title": "Let’s talk about your project",
+    "intro": "Tell us what you need. We reply within 48 working hours with a clear next step.",
     "addressLabel": "Registered office",
     "formTitle": "Request form",
     "formHint": "Submissions are sent securely to our team by email.",
@@ -698,8 +455,8 @@
   },
   "servicesPage": {
     "eyebrow": "Services",
-    "title": "ROI-first: technology in service of the business",
-    "intro": "Every offer is structured to reduce risk, speed up time-to-value and tie marketing spend to measurable outcomes.",
+    "title": "Websites and systems for local businesses",
+    "intro": "Two clear paths: a professional website, or a custom system that takes the admin off your plate. Starting prices are public; the final price is set in a written quote.",
     "sectorsEyebrow": "Active collaborations",
     "sectorsTitle": "Sectors we work with",
     "sectorsIntro": "Websites, portals, integrations and digital tools for businesses in these sectors.",
@@ -827,12 +584,12 @@
       "items": [
         {
           "label": "Website",
-          "price": "from £480",
+          "price": "£480",
           "note": "instead of £1,200 (−60%)"
         },
         {
           "label": "Website restyle",
-          "price": "from £350",
+          "price": "£350",
           "note": "instead of £700 (−50%)"
         },
         {
@@ -1044,32 +801,37 @@
   },
   "Vision": {
     "hero": {
-      "label": "About us",
-      "title": "A studio built between two countries, for the whole world",
-      "subtitle": "Quantum Code Technologies Ltd is registered in the UK and operates with a distributed team across England and Italy. We build digital products for businesses that want to grow, regardless of where they are."
+      "label": "About",
+      "title": "A small UK studio working between England and Italy",
+      "subtitle": "Quantum Code Technologies Ltd is registered in the UK and works with clients in England and Italy. We build websites and practical systems for businesses that want more enquiries and less admin."
     },
+    "chips": [
+      "UK registered company",
+      "Bishop's Stortford, Hertfordshire",
+      "England & Italy"
+    ],
     "story": {
       "title": "Why QC Tech exists",
-      "body": "We started from a simple observation: too many businesses have a digital presence that doesn't work. Sites that don't rank, apps that don't convert, e-commerce that loses customers at checkout. QC Tech was born to fix this, with a pragmatic approach, clear pricing and goals we can measure."
+      "body": "We started from a simple observation: too many businesses have a website that doesn't bring enquiries and admin that eats their week. QC Tech exists to fix that, with a practical approach and prices set out in writing."
     },
     "team": {
       "title": "Who we are",
-      "body": "We are a small team, distributed across England and Italy. Our commercial operations are based at Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX and are led by Vincenzo Sedita. We work remotely with clients across the UK, Europe and beyond, time zones are not a barrier."
+      "body": "We are a small team working between England and Italy. Our commercial operations are based at Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX and are led by Vincenzo Sedita. We work remotely with clients across the UK and Europe."
     },
     "values": {
       "title": "How we work",
       "v1_title": "No jargon",
       "v1_body": "We explain what we do in plain language. You always know what you're paying for and why.",
-      "v2_title": "Results first",
-      "v2_body": "Every decision is justified by a business outcome, more leads, lower bounce rate, faster load time.",
-      "v3_title": "Long-term thinking",
-      "v3_body": "We build things that last. Clean code, documented systems, no vendor lock-in.",
-      "v4_title": "Radical transparency",
-      "v4_body": "Clear starting prices, a written quote, clear timelines and honest assessments. If something isn't right for you, we'll tell you."
+      "v2_title": "Built around your goals",
+      "v2_body": "Every project starts from what you want to achieve: more enquiries, faster replies, less repetitive admin.",
+      "v3_title": "Built to last",
+      "v3_body": "We aim for clean, maintainable work and clear handover, so you are never left guessing.",
+      "v4_title": "Clear prices, in writing",
+      "v4_body": "Starting prices are public and the final price is set in a written quote after we agree the scope. If something is not right for you, we will tell you."
     },
     "cta": {
       "title": "Ready to work together?",
-      "button": "Get in touch →"
+      "button": "Get in touch"
     }
   },
   "quantisPa": {
@@ -1773,12 +1535,8 @@
         "body": "We review your current site and tell you what is stopping enquiries: a short video and a written summary with 3–5 priorities, within 48 working hours. No obligation."
       },
       {
-        "title": "Discovery",
-        "body": "We agree goals, users and scope in writing, so the quote stays the same. For portals and web apps, discovery is a paid first step."
-      },
-      {
-        "title": "Quote and contract",
-        "body": "A written quote with a closed scope and staged payments, set out in the contract."
+        "title": "Discovery and quote",
+        "body": "We agree goals, users and scope in writing, so the quote stays the same. For portals and web apps, discovery is a paid first step. A written quote with a closed scope and staged payments, set out in the contract."
       },
       {
         "title": "Build sprint",
@@ -1829,5 +1587,223 @@
     "audit": "Get a free website audit",
     "contact": "Contact us",
     "links": "Useful pages"
+  },
+  "homeV3": {
+    "strip": {
+      "title": "Designed for growth • Built for performance",
+      "items": [
+        "Modern, Mobile-First Websites",
+        "Fast & Secure",
+        "Systems That Save Time",
+        "Built to Convert"
+      ]
+    },
+    "solutions": {
+      "eyebrow": "What we do",
+      "title": "Solutions that work as hard as you do",
+      "lead": "From a professional online presence to fully automated business systems: choose what you need now, and scale when you are ready.",
+      "sme": {
+        "title": "Websites for SMEs",
+        "sub": "Professional, fast and designed to turn visitors into enquiries.",
+        "points": [
+          "Mobile-first design",
+          "SEO-ready structure",
+          "Contact & booking forms",
+          "Easy to update"
+        ],
+        "priceLabel": "Welcome offer",
+        "price": "£480",
+        "priceAlt": "Pro from £2,800",
+        "note": "Welcome: our first 50 clients, conditions apply.",
+        "cta": "Explore Websites"
+      },
+      "portals": {
+        "title": "Portals & Automation",
+        "sub": "Custom systems that streamline bookings, admin and customer management.",
+        "points": [
+          "Client portals & dashboards",
+          "Booking & workflow automation",
+          "Integrations & CRM",
+          "Less repetitive admin"
+        ],
+        "priceLabel": "from",
+        "price": "£10,000",
+        "priceAlt": "",
+        "note": "Paid discovery first, then a closed scope.",
+        "cta": "Explore Systems"
+      },
+      "guide": "Which one is which? Landing (from £900) is a single focused page. Welcome (£480) is a limited-scope offer for our first 50 clients, with conditions. Pro (from £2,800) is a larger site with CMS, blog and map.",
+      "guideLink": "See all prices"
+    },
+    "sectors": {
+      "eyebrow": "Sectors we support",
+      "title": "Built for your industry",
+      "lead": "We understand the needs of local and service-based businesses, and design accordingly.",
+      "learn": "Learn more",
+      "note": "Photos are illustrative stock images, not client work.",
+      "items": [
+        {
+          "key": "hospitality",
+          "title": "Hospitality",
+          "body": "Hotels, B&Bs, pubs and cafés that need more direct bookings."
+        },
+        {
+          "key": "restaurants",
+          "title": "Restaurants",
+          "body": "Menus, reservations and takeaway enquiries made simple."
+        },
+        {
+          "key": "chauffeur",
+          "title": "Chauffeur",
+          "body": "Transfers and corporate travel, with booking requests handled in one place."
+        },
+        {
+          "key": "removals",
+          "title": "Removals",
+          "body": "Quote requests and scheduling that keep your team moving."
+        },
+        {
+          "key": "local",
+          "title": "Local Services",
+          "body": "Trades, clinics, salons and more: a professional website that makes it easy to get in touch."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Our process",
+      "title": "Simple. Clear. Step by step.",
+      "lead": "A straightforward journey from first conversation to ongoing support.",
+      "more": "See the full process",
+      "steps": [
+        {
+          "title": "Audit",
+          "body": "We review your current website, systems and goals, and show you where the quick wins are."
+        },
+        {
+          "title": "Discovery",
+          "body": "We listen, plan and map out the best solution for your business and budget."
+        },
+        {
+          "title": "Build",
+          "body": "We design and build your website or system with care, speed and attention to detail."
+        },
+        {
+          "title": "Support",
+          "body": "We launch, hand over and support you, so you keep growing with confidence."
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Clear pricing, set out in writing.",
+      "lead": "Transparent packages with everything you need to get started, and room to grow.",
+      "cta": "Get Your Free Website Audit",
+      "note": "Free, no-obligation audit for Bishop's Stortford and surrounding areas.",
+      "all": "See all prices, maintenance and extras",
+      "starter": {
+        "name": "Starter · Welcome offer",
+        "label": "Welcome offer",
+        "price": "£480",
+        "desc": "Perfect for new businesses getting online.",
+        "points": [
+          "Up to 5 pages, custom design",
+          "Mobile-first, SSL included",
+          "Contact form and map",
+          "On-page SEO and Core Web Vitals",
+          "Hosting guidance"
+        ],
+        "cond": "For our first 50 clients, with the Basic maintenance plan (minimum 24 months). Selected scope, not unlimited.",
+        "cta": "Start with Welcome"
+      },
+      "pro": {
+        "badge": "Most popular",
+        "name": "Pro Website",
+        "label": "from",
+        "price": "£2,800",
+        "desc": "For established businesses ready to grow.",
+        "points": [
+          "6–10 pages, custom design",
+          "CMS and blog: easy to update",
+          "Map and contact form",
+          "On-page SEO",
+          "Baseline integrations"
+        ],
+        "cond": "The final price is set in a written quote.",
+        "cta": "Start with Pro"
+      },
+      "portals": {
+        "name": "Portals & Automation",
+        "label": "from",
+        "price": "£10,000",
+        "desc": "Custom systems built around your workflow.",
+        "points": [
+          "Bespoke portal or web app",
+          "Log-in, roles and integrations",
+          "Workflow automation",
+          "CRM and integrations",
+          "Staged payments"
+        ],
+        "cond": "Paid discovery first, then a closed scope.",
+        "cta": "Discuss Your Project"
+      }
+    },
+    "final": {
+      "town": {
+        "small": "Proudly based in",
+        "name": "Bishop's Stortford, Hertfordshire",
+        "sub": "Serving local businesses, with clients anywhere in the UK.",
+        "alt": "Illustrative photo of a Hertfordshire village green"
+      },
+      "title": "Ready to grow online?",
+      "body": "Get a free, no-obligation website audit and find out how we can help you get more enquiries and save time with smarter systems.",
+      "cta": "Claim Your Free Website Audit",
+      "ticks": [
+        "No obligation",
+        "Actionable insights",
+        "Tailored recommendations"
+      ]
+    }
+  },
+  "pageChips": {
+    "services": [
+      "Websites for SMEs",
+      "Portals & Automation",
+      "A written quote for every project"
+    ],
+    "sectors": [
+      "Hospitality",
+      "Restaurants",
+      "Chauffeur",
+      "Removals",
+      "Local services"
+    ],
+    "process": [
+      "Free audit",
+      "Written scope",
+      "Staged payments"
+    ],
+    "pricing": [
+      "Prices set out in writing",
+      "Pounds sterling, VAT where applicable",
+      "Staged payments"
+    ],
+    "contact": [
+      "Reply within 48 working hours",
+      "UK company in Bishop's Stortford"
+    ],
+    "faq": [
+      "Clear answers",
+      "Prices in writing"
+    ],
+    "introducer": [
+      "Commission from 10% to 30%",
+      "Confirmation within 48 working hours",
+      "90-day protection"
+    ],
+    "faqIntro": "Straight answers on pricing, timings, what is included and how we work.",
+    "projects": [
+      "Portfolio and demos",
+      "Concepts labelled as such"
+    ]
   }
 }

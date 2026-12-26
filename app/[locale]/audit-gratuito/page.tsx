@@ -36,12 +36,11 @@ export default async function FreeAuditPage({ params }: PageProps) {
 
   return (
     <div className="page-top">
-      <section className="mx-auto grid max-w-6xl items-start gap-12 px-4 pb-16 sm:px-6 lg:grid-cols-5">
+      <section className="ph">
+       <div className="ph-grid !items-start !pt-10 lg:!grid-cols-5">
         <div className="flex flex-col gap-5 lg:col-span-3">
-          <span className="self-start rounded-full bg-[var(--light-surface)] px-4 py-2 text-sm font-semibold text-[var(--light-primary)]">
-            {t("badge")}
-          </span>
-          <h1 className="text-4xl font-bold tracking-tight text-[var(--light-text)] sm:text-5xl">
+          <span className="ds-eyebrow">{t("badge")}</span>
+          <h1 className="!mt-0">
             {t("title")}
           </h1>
           <p className="max-w-xl text-lg leading-relaxed text-[var(--light-text-muted)]">
@@ -58,22 +57,23 @@ export default async function FreeAuditPage({ params }: PageProps) {
         </div>
         <div
           id="audit-form"
-          className="scroll-mt-28 rounded-2xl border border-[var(--light-border)] bg-white p-6 shadow-lg shadow-slate-200/60 sm:p-8 lg:col-span-2"
+          className="ds-card scroll-mt-28 p-6 sm:p-8 lg:col-span-2"
         >
-          <h2 className="text-2xl font-bold text-[var(--light-text)]">{t("form.title")}</h2>
+          <h2 className="text-2xl font-bold text-[var(--light-navy)]">{t("form.title")}</h2>
           <p className="mb-5 mt-1 text-sm text-[var(--light-text-muted)]">{t("form.hint")}</p>
           <FreeAuditForm />
         </div>
+       </div>
       </section>
 
-      <section className="border-y border-[var(--light-border)] bg-[var(--light-surface)]">
+      <section className="ds-section--tint">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-          <h2 className="text-3xl font-bold tracking-tight text-[var(--light-text)]">
+          <h2 className="text-3xl font-bold tracking-tight text-[var(--light-navy)]">
             {t("checks.title")}
           </h2>
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {checks.map((c, i) => (
-              <div key={c.title} className="rounded-2xl border border-[var(--light-border)] bg-white p-6">
+              <div key={c.title} className="ds-card p-6">
                 <span className="text-sm font-bold text-[var(--light-primary)]">0{i + 1}</span>
                 <h3 className="mt-2 text-lg font-semibold text-[var(--light-text)]">{c.title}</h3>
                 <p className="mt-2 text-[var(--light-text-muted)]">{c.body}</p>
@@ -87,8 +87,8 @@ export default async function FreeAuditPage({ params }: PageProps) {
         <h2 className="text-3xl font-bold tracking-tight text-[var(--light-text)]">{t("steps.title")}</h2>
         <ol className="mt-8 grid gap-5 md:grid-cols-3">
           {steps.map((s, i) => (
-            <li key={s.title} className="rounded-2xl border border-[var(--light-border)] bg-white p-6">
-              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-[var(--light-text)] text-lg font-bold text-white">
+            <li key={s.title} className="ds-card p-6">
+              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-[var(--light-navy)] text-lg font-bold text-white">
                 {i + 1}
               </span>
               <h3 className="mt-4 text-lg font-semibold text-[var(--light-text)]">{s.title}</h3>
@@ -112,14 +112,14 @@ export default async function FreeAuditPage({ params }: PageProps) {
         </div>
       </section>
 
-      <section className="bg-[var(--light-text)]">
+      <section className="bg-[var(--light-navy)]">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6 px-4 py-14 sm:px-6">
           <h2 className="max-w-xl text-2xl font-bold tracking-tight text-white sm:text-3xl">
             {t("final.title")}
           </h2>
           <a
             href="#audit-form"
-            className="rounded-xl bg-white px-7 py-4 text-base font-semibold text-[var(--light-text)] transition hover:bg-slate-100"
+            className="ds-btn bg-white text-[var(--light-navy)] hover:bg-slate-100"
           >
             {t("final.button")}
           </a>

@@ -1,28 +1,68 @@
+import Image from "next/image";
+import { ArrowRight, Check } from "lucide-react";
 import { Link } from "@/i18n/routing";
 
+type HeroVisual =
+  | { kind: "symbol" }
+  | { kind: "photo"; src: string; alt?: string };
+
+/**
+ * Hero chiaro per le pagine interne (stile mockup approvato): sfondo azzurro tenue,
+ * titolo navy, visual (simbolo originale oppure foto generica) e chip opzionali.
+ * Va usato come primo figlio di `.page-top` (il margine negativo lo porta a filo dell'header).
+ */
 export function PageHero({
   eyebrow,
   title,
   intro,
+  chips,
+  visual = { kind: "symbol" },
   children,
 }: {
   eyebrow: string;
   title: string;
   intro: string;
+  chips?: string[];
+  visual?: HeroVisual;
   children?: React.ReactNode;
 }) {
   return (
-    <section className="mx-auto max-w-5xl px-4 pb-10 sm:px-6">
-      <p className="text-sm font-semibold uppercase tracking-wide text-[var(--light-primary)]">
-        {eyebrow}
-      </p>
-      <h1 className="mt-3 text-4xl font-bold tracking-tight text-[var(--light-text)] sm:text-5xl">
-        {title}
-      </h1>
-      <p className="mt-5 max-w-3xl text-lg leading-relaxed text-[var(--light-text-muted)]">
-        {intro}
-      </p>
-      {children}
+    <section className="ph">
+      <div className="ph-grid">
+        <div>
+          <span className="ds-eyebrow">{eyebrow}</span>
+          <h1>{title}</h1>
+          <p className="ph-intro">{intro}</p>
+          {chips && chips.length > 0 ? (
+            <ul className="ph-chips">
+              {chips.map((chip) => (
+                <li key={chip} className="ph-chip">
+                  <Check className="h-4 w-4" aria-hidden />
+                  {chip}
+                </li>
+              ))}
+            </ul>
+          ) : null}
+          {children}
+        </div>
+        <div className="ph-visual" aria-hidden={visual.kind === "symbol" ? true : undefined}>
+          {visual.kind === "photo" ? (
+            <div className="ph-photo">
+              <Image
+                src={visual.src}
+                alt={visual.alt ?? ""}
+                fill
+                sizes="(min-width:900px) 35vw, 100vw"
+                priority
+              />
+            </div>
+          ) : (
+            <div className="ph-symbol">
+              <Image src="/brand/qc-tech-symbol-512.webp" alt="" width={512} height={512} priority />
+            </div>
+          )}
+        </div>
+      </div>
     </section>
   );
 }
@@ -35,10 +75,8 @@ export function Block({
   children: React.ReactNode;
 }) {
   return (
-    <section className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-      <h2 className="text-2xl font-bold tracking-tight text-[var(--light-emphasis)] sm:text-3xl">
-        {title}
-      </h2>
+    <section className="ds-wrap py-8">
+      <h2 className="ds-title !mt-0 !text-[clamp(1.5rem,2.6vw,2rem)]">{title}</h2>
       <div className="mt-5">{children}</div>
     </section>
   );
@@ -52,9 +90,9 @@ export function DataTable({
   rows: string[][];
 }) {
   return (
-    <div className="overflow-x-auto rounded-2xl border border-[var(--light-border)] bg-white">
-      <table className="w-full min-w-[320px] text-left text-sm">
-        <thead className="bg-[var(--light-surface)] text-[var(--light-text)]">
+    <div className="ds-table">
+      <table>
+        <thead>
           <tr>
             {head.map((h) => (
               <th key={h} scope="col" className="px-4 py-3 font-semibold">
@@ -65,13 +103,13 @@ export function DataTable({
         </thead>
         <tbody>
           {rows.map((row) => (
-            <tr key={row[0]} className="border-t border-[var(--light-border)] align-top">
+            <tr key={row[0]} className="border-t border-[#e6eef9] align-top">
               {row.map((cell, i) => (
                 <td
                   key={i}
                   className={
                     i === 0
-                      ? "px-4 py-3 font-semibold text-[var(--light-text)]"
+                      ? "px-4 py-3 font-semibold text-[var(--light-navy)]"
                       : i === 1
                         ? "whitespace-nowrap px-4 py-3 font-semibold text-[var(--light-primary)]"
                         : "px-4 py-3 text-[var(--light-text-muted)]"
@@ -90,10 +128,10 @@ export function DataTable({
 
 export function BulletList({ items }: { items: string[] }) {
   return (
-    <ul className="space-y-2 text-base leading-relaxed text-[var(--light-text)]">
+    <ul className="ds-check !mt-0 !gap-3 text-base">
       {items.map((i) => (
-        <li key={i} className="flex gap-3">
-          <span aria-hidden className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--light-primary)]" />
+        <li key={i} className="!text-base !text-[var(--light-text)]">
+          <Check aria-hidden />
           <span>{i}</span>
         </li>
       ))}
@@ -111,11 +149,11 @@ export function CardGrid({
   return (
     <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {items.map((s, idx) => (
-        <li key={s.title} className="rounded-2xl border border-[var(--light-border)] bg-white p-5">
+        <li key={s.title} className="ds-card p-5">
           {numbered ? (
-            <span className="text-sm font-bold text-[var(--light-primary)]">{idx + 1}</span>
+            <span className="proc-num !static !h-8 !w-8 !text-sm">{idx + 1}</span>
           ) : null}
-          <h3 className="mt-1 text-lg font-semibold text-[var(--light-text)]">{s.title}</h3>
+          <h3 className="mt-2 text-lg font-bold text-[var(--light-navy)]">{s.title}</h3>
           <p className="mt-2 text-sm leading-relaxed text-[var(--light-text-muted)]">{s.body}</p>
         </li>
       ))}
@@ -135,20 +173,18 @@ export function CtaBand({
   contact: string;
 }) {
   return (
-    <section className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
-      <div className="rounded-3xl border border-[var(--light-border)] bg-[var(--light-surface)] p-6 sm:p-8">
-        <h2 className="text-2xl font-bold text-[var(--light-emphasis)]">{title}</h2>
-        <p className="mt-2 max-w-2xl text-base text-[var(--light-text-muted)]">{body}</p>
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-          <Link
-            href="/audit-gratuito"
-            className="inline-flex items-center justify-center rounded-xl bg-[var(--light-primary)] px-6 py-3 text-sm font-semibold text-white transition hover:brightness-110"
-          >
+    <section className="ds-wrap py-10">
+      <div className="fin-cta">
+        <h2>{title}</h2>
+        <p>{body}</p>
+        <div className="relative mt-6 flex flex-col gap-3 sm:flex-row">
+          <Link href="/audit-gratuito" className="ds-btn ds-btn--glow">
             {audit}
+            <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
           <Link
             href="/contatti"
-            className="inline-flex items-center justify-center rounded-xl border border-[var(--light-border)] bg-white px-6 py-3 text-sm font-semibold text-[var(--light-text)] transition hover:bg-[var(--light-surface)]"
+            className="ds-btn border border-white/40 text-white hover:bg-white/10"
           >
             {contact}
           </Link>

@@ -1,72 +1,91 @@
 import { getTranslations } from "next-intl/server";
-import { Check } from "lucide-react";
+import { ArrowRight, Check, Globe2, Workflow } from "lucide-react";
 import { Link } from "@/i18n/routing";
 
-type Path = {
-  tag: string;
-  headline: string;
-  price: string;
+type Card = {
+  title: string;
+  sub: string;
   points: string[];
+  priceLabel: string;
+  price: string;
+  priceAlt: string;
+  note: string;
   cta: string;
 };
 
+/** Soluzioni: due card (Siti per PMI / Portali e Automazione). `bare` = senza sezione, usato in /servizi. */
 export async function HomePaths({ bare = false }: { bare?: boolean } = {}) {
-  const t = await getTranslations("home.paths");
-  const sme = t.raw("sme") as Path;
-  const portals = t.raw("portals") as Path;
+  const t = await getTranslations("homeV3.solutions");
+  const sme = t.raw("sme") as Card;
+  const portals = t.raw("portals") as Card;
 
-  const cards: { key: string; path: Path; href: "/prezzi" | "/contatti" }[] = [
-    { key: "sme", path: sme, href: "/prezzi" },
-    { key: "portals", path: portals, href: "/contatti" },
+  const cards = [
+    { key: "sme", card: sme, href: "/prezzi" as const, Icon: Globe2, iconClass: "ds-icon ds-icon--blue", lilac: false },
+    { key: "portals", card: portals, href: "/contatti" as const, Icon: Workflow, iconClass: "ds-icon ds-icon--violet", lilac: true },
   ];
 
+  const grid = (
+    <div className="sol-cards">
+      {cards.map(({ key, card, href, Icon, iconClass, lilac }) => (
+        <article key={key} className={`ds-card sol-card${lilac ? " ds-card--lilac" : ""}`}>
+          <span className={iconClass} aria-hidden>
+            <Icon className="h-6 w-6" />
+          </span>
+          <h3>{card.title}</h3>
+          <p className="sol-sub">{card.sub}</p>
+          <ul className="ds-check">
+            {card.points.map((point) => (
+              <li key={point}>
+                <Check aria-hidden />
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="sol-price">
+            <span>{card.priceLabel}</span>
+            <strong>{card.price}</strong>
+            {card.priceAlt ? <span>· {card.priceAlt}</span> : null}
+          </p>
+          <p className="sol-note">{card.note}</p>
+          <div className="sol-card-foot">
+            <Link href={href} className="ds-btn ds-btn--primary">
+              {card.cta}
+              <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          </div>
+        </article>
+      ))}
+    </div>
+  );
+
+  const guide = (
+    <p className="price-extra">
+      {t("guide")}{" "}
+      <Link href="/prezzi">{t("guideLink")}</Link>
+    </p>
+  );
+
+  if (bare) {
+    return (
+      <section className="mt-10">
+        {grid}
+        {guide}
+      </section>
+    );
+  }
+
   return (
-    <section id={bare ? undefined : "percorsi"} className={bare ? "mt-10" : "section-y bg-[var(--light-surface)]"}>
-      <div className={bare ? undefined : "mx-auto max-w-6xl px-4 sm:px-6"}>
-        <h2 className="text-3xl font-bold tracking-tight text-[var(--light-emphasis)] sm:text-4xl">
-          {t("title")}
-        </h2>
-        <p className="mt-3 max-w-2xl text-base text-[var(--light-text-muted)]">
-          {t("intro")}
-        </p>
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
-          {cards.map(({ key, path, href }) => (
-            <article
-              key={key}
-              className="flex flex-col rounded-2xl border border-[var(--light-border)] bg-white p-6"
-            >
-              <p className="text-xs font-semibold uppercase tracking-widest text-[var(--light-primary)]">
-                {path.tag}
-              </p>
-              <h3 className="mt-2 text-2xl font-bold text-[var(--light-emphasis)]">
-                {path.headline}
-              </h3>
-              <p className="mt-2 text-base font-semibold text-[var(--light-text)]">
-                {path.price}
-              </p>
-              <ul className="mt-5 space-y-3">
-                {path.points.map((point) => (
-                  <li
-                    key={point}
-                    className="flex gap-2.5 text-sm leading-relaxed text-[var(--light-text-muted)]"
-                  >
-                    <Check
-                      className="mt-0.5 h-4 w-4 shrink-0 text-[var(--light-primary)]"
-                      aria-hidden
-                    />
-                    <span>{point}</span>
-                  </li>
-                ))}
-              </ul>
-              <Link
-                href={href}
-                className="mt-6 inline-flex w-fit items-center justify-center rounded-xl bg-[var(--light-primary)] px-6 py-3 text-sm font-semibold text-white transition hover:brightness-110"
-              >
-                {path.cta}
-              </Link>
-            </article>
-          ))}
+    <section id="percorsi" className="ds-section">
+      <div className="ds-wrap">
+        <div className="sol-grid">
+          <div>
+            <span className="ds-eyebrow">{t("eyebrow")}</span>
+            <h2 className="ds-title">{t("title")}</h2>
+            <p className="ds-lead">{t("lead")}</p>
+          </div>
+          {grid}
         </div>
+        {guide}
       </div>
     </section>
   );

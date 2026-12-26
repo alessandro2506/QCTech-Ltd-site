@@ -1,36 +1,49 @@
-import { getLocale, getTranslations } from "next-intl/server";
+import Image from "next/image";
+import { getTranslations } from "next-intl/server";
+import { ArrowRight, Check, MapPin } from "lucide-react";
 import { Link } from "@/i18n/routing";
-import { getWhatsAppHref } from "@/lib/get-whatsapp-href";
-import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 export async function HomeFinalCta() {
-  const locale = await getLocale();
-  const t = await getTranslations("home.finalCta");
-  const whatsappHref = getWhatsAppHref(locale);
+  const t = await getTranslations("homeV3.final");
+  const ticks = t.raw("ticks") as string[];
 
   return (
-    <section className="section-y bg-[var(--light-cta-dark)]">
-      <div className="mx-auto max-w-3xl px-4 text-center sm:px-6">
-        <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-          {t("title")}
-        </h2>
-        <p className="mt-3 text-base text-slate-300">{t("body")}</p>
-        <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <Link
-            href="/contatti"
-            className="inline-flex items-center justify-center rounded-xl bg-[var(--light-primary)] px-7 py-3.5 text-sm font-semibold text-white transition hover:brightness-110"
-          >
-            {t("quote")}
-          </Link>
-          <a
-            href={whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-white/10"
-          >
-            <WhatsAppIcon className="h-5 w-5 shrink-0" decorative />
-            {t("whatsapp")}
-          </a>
+    <section className="ds-section">
+      <div className="ds-wrap">
+        <div className="fin-grid">
+          <div className="fin-town">
+            <Image
+              src="/photos/hertfordshire.webp"
+              alt={t("town.alt")}
+              fill
+              sizes="(min-width:900px) 40vw, 100vw"
+              loading="lazy"
+            />
+            <div className="fin-town-card">
+              <small>
+                <MapPin className="h-3.5 w-3.5" aria-hidden />
+                {t("town.small")}
+              </small>
+              <strong>{t("town.name")}</strong>
+              <small className="mt-1">{t("town.sub")}</small>
+            </div>
+          </div>
+          <div className="fin-cta">
+            <h2>{t("title")}</h2>
+            <p>{t("body")}</p>
+            <ul>
+              {ticks.map((tick) => (
+                <li key={tick}>
+                  <Check className="h-4 w-4" aria-hidden />
+                  {tick}
+                </li>
+              ))}
+            </ul>
+            <Link href="/audit-gratuito" className="ds-btn ds-btn--glow">
+              {t("cta")}
+              <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          </div>
         </div>
       </div>
     </section>
