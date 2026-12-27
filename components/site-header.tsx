@@ -5,7 +5,7 @@ import { useParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, Menu, X } from "lucide-react";
-import { primaryNavRoutes, secondaryNavRoutes } from "@/app.config";
+import { primaryNavRoutes, secondaryNavRoutes, siteConfig } from "@/app.config";
 import { QCTechLogo } from "@/components/qctech-logo";
 import { Link, usePathname } from "@/i18n/routing";
 
@@ -113,13 +113,14 @@ export function SiteHeader() {
         </div>
 
         <div className="site-header-mobile site-header-mobile--light">
-          <div className="flex min-w-0 items-center overflow-hidden">
+          <div className="site-header-mobile-logo">
             <QCTechLogo variant="header" onLight linkToHome />
           </div>
+          <p className="site-header-mobile-name">{siteConfig.name}</p>
           <button
             type="button"
             onClick={() => setDrawerOpen(true)}
-            className="flex h-11 w-11 items-center justify-center justify-self-end rounded-xl text-[var(--light-text)] transition-colors hover:bg-black/5"
+            className="site-header-mobile-burger"
             aria-expanded={drawerOpen}
             aria-controls="site-drawer"
             aria-label={t("openMenu")}

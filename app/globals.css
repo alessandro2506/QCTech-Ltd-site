@@ -254,11 +254,58 @@ body {
   inset-inline: 0;
   top: 0;
   z-index: 50;
-  display: flex;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) 52px;
   align-items: center;
-  justify-content: space-between;
+  column-gap: 0.4rem;
   height: 60px;
-  padding: 0 0.75rem;
+  padding: 0 0.5rem 0 0.6rem;
+}
+
+.site-header-mobile-logo {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  overflow: visible;
+}
+
+.site-header-mobile-name {
+  margin: 0;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.005em;
+  color: var(--light-navy);
+  text-wrap: balance;
+}
+
+.site-header-mobile-burger {
+  display: flex;
+  height: 44px;
+  width: 44px;
+  align-items: center;
+  justify-content: center;
+  justify-self: end;
+  border-radius: 12px;
+  color: var(--light-text);
+  transition: background-color 0.2s;
+}
+
+.site-header-mobile-burger:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+@media (min-width: 380px) {
+  .site-header-mobile-name {
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 480px) {
+  .site-header-mobile-name {
+    font-size: 1rem;
+  }
 }
 
 .site-header-mobile--light {
@@ -289,6 +336,7 @@ body {
 }
 
 .hero-aurora {
+  --aurora-top: 60px;
   position: absolute;
   top: -60px;
   right: 0;
@@ -303,6 +351,7 @@ body {
 
 @media (min-width: 1024px) {
   .hero-aurora {
+    --aurora-top: 98px;
     top: -98px;
   }
 }
@@ -345,7 +394,8 @@ body {
   background: rgb(14 165 168 / 26%);
 }
 
-.hero-aurora-spot {
+.hero-aurora-spot,
+.hero-orb {
   display: none;
 }
 
@@ -394,12 +444,12 @@ body {
     border-radius: 50%;
     background: radial-gradient(
       closest-side,
-      rgb(30 111 219 / 28%),
-      rgb(86 42 197 / 14%) 45%,
+      rgb(30 111 219 / 34%),
+      rgb(86 42 197 / 17%) 45%,
       transparent 70%
     );
     opacity: 0;
-    transform: translate3d(calc(var(--px) - 260px), calc(var(--py) - 260px), 0);
+    transform: translate3d(calc(var(--px) - 260px), calc(var(--py) + var(--aurora-top) - 260px), 0);
     transition:
       transform 0.18s linear,
       opacity 0.3s;
@@ -407,6 +457,56 @@ body {
 
   .hero-home.is-pointer .hero-aurora-spot {
     opacity: 1;
+  }
+
+  /* Sfere che seguono il puntatore: piccole, luminose, con ritardo diverso. */
+  .hero-orb {
+    --orb: 18px;
+    --lag: 0.14s;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: var(--orb);
+    height: var(--orb);
+    border-radius: 50%;
+    background: radial-gradient(circle at 34% 30%, #fff 0 14%, #8dbbff 46%, #1e6fdb 100%);
+    box-shadow:
+      0 0 22px rgb(30 111 219 / 38%),
+      0 0 4px rgb(255 255 255 / 80%) inset;
+    opacity: 0;
+    transform: translate3d(calc(var(--px) - var(--orb) / 2), calc(var(--py) + var(--aurora-top) - var(--orb) / 2), 0);
+    transition:
+      transform var(--lag) cubic-bezier(0.19, 1, 0.22, 1),
+      opacity 0.35s;
+    will-change: transform;
+  }
+
+  .hero-orb-b {
+    --orb: 11px;
+    --lag: 0.42s;
+    background: radial-gradient(circle at 34% 30%, #fff 0 16%, #b6a6ff 50%, #6c4fe0 100%);
+    box-shadow: 0 0 16px rgb(108 79 224 / 34%);
+  }
+
+  .hero-orb-c {
+    --orb: 7px;
+    --lag: 0.78s;
+    background: radial-gradient(circle at 34% 30%, #fff 0 18%, #7be9ee 55%, #0ea5a8 100%);
+    box-shadow: 0 0 12px rgb(14 165 168 / 36%);
+  }
+
+  .hero-home.is-pointer .hero-orb {
+    opacity: 0.9;
+  }
+
+  .hero-home.is-pointer .hero-orb-b {
+    opacity: 0.75;
+  }
+
+  .hero-home.is-pointer .hero-orb-c {
+    opacity: 0.65;
   }
 }
 
@@ -417,7 +517,8 @@ body {
     transition: none;
   }
 
-  .hero-aurora-spot {
+  .hero-aurora-spot,
+  .hero-orb {
     display: none;
   }
 }
@@ -597,6 +698,7 @@ body {
   content: "";
   position: absolute;
   inset: -12%;
+  border-radius: 50%;
   background: radial-gradient(circle at 50% 50%, rgba(30, 111, 219, 0.18), transparent 62%);
   pointer-events: none;
 }
@@ -608,6 +710,9 @@ body {
   background-image: radial-gradient(circle, rgba(15, 23, 42, 0.14) 1px, transparent 1.4px);
   background-size: 14px 14px;
   opacity: 0.45;
+  border-radius: 50%;
+  -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
   pointer-events: none;
 }
 
@@ -1288,6 +1393,7 @@ body {
   }
 }
 
+
 .quantis-float {
   --quantis-bob: 12px;
   --quantis-ring: #58e2eb;
@@ -1368,6 +1474,13 @@ body {
 .quantis-float:focus-visible {
   outline: 2px solid var(--light-primary);
   outline-offset: 3px;
+}
+
+.quantis-float--hero {
+  --qs-w: #1e6fdb;
+  --qs-c: #4f8ef0;
+  --qs-b: #0ea5a8;
+  --quantis-ring: #4f8ef0;
 }
 
 .quantis-float--hero:focus-visible {
@@ -1474,22 +1587,22 @@ body {
   pointer-events: none;
   transition: filter 0.35s ease;
   background-image:
-    radial-gradient(1.2px 1.2px at 12% 22%, rgba(255, 255, 255, 0.95) 70%, transparent 72%),
-    radial-gradient(1px 1px at 28% 8%, rgba(180, 245, 255, 0.85) 70%, transparent 72%),
-    radial-gradient(1.2px 1.2px at 46% 16%, rgba(255, 255, 255, 0.7) 70%, transparent 72%),
-    radial-gradient(1px 1px at 68% 10%, rgba(88, 226, 235, 0.9) 70%, transparent 72%),
-    radial-gradient(1.2px 1.2px at 86% 24%, rgba(255, 255, 255, 0.85) 70%, transparent 72%),
-    radial-gradient(1px 1px at 92% 48%, rgba(180, 245, 255, 0.75) 70%, transparent 72%),
-    radial-gradient(1.2px 1.2px at 80% 72%, rgba(255, 255, 255, 0.8) 70%, transparent 72%),
-    radial-gradient(1px 1px at 62% 90%, rgba(88, 226, 235, 0.8) 70%, transparent 72%),
-    radial-gradient(1.2px 1.2px at 38% 86%, rgba(255, 255, 255, 0.75) 70%, transparent 72%),
-    radial-gradient(1px 1px at 14% 78%, rgba(180, 245, 255, 0.8) 70%, transparent 72%),
-    radial-gradient(1.2px 1.2px at 6% 52%, rgba(255, 255, 255, 0.7) 70%, transparent 72%),
-    radial-gradient(1px 1px at 22% 42%, rgba(88, 226, 235, 0.7) 70%, transparent 72%),
-    radial-gradient(1px 1px at 54% 38%, rgba(255, 255, 255, 0.55) 70%, transparent 72%),
-    radial-gradient(1.2px 1.2px at 74% 42%, rgba(180, 245, 255, 0.65) 70%, transparent 72%),
-    radial-gradient(1px 1px at 48% 64%, rgba(255, 255, 255, 0.6) 70%, transparent 72%),
-    radial-gradient(1px 1px at 32% 62%, rgba(88, 226, 235, 0.55) 70%, transparent 72%);
+    radial-gradient(1.2px 1.2px at 12% 22%, color-mix(in srgb, var(--qs-w, #fff) 95%, transparent) 70%, transparent 72%),
+    radial-gradient(1px 1px at 28% 8%, color-mix(in srgb, var(--qs-c, #b4f5ff) 85%, transparent) 70%, transparent 72%),
+    radial-gradient(1.2px 1.2px at 46% 16%, color-mix(in srgb, var(--qs-w, #fff) 70%, transparent) 70%, transparent 72%),
+    radial-gradient(1px 1px at 68% 10%, color-mix(in srgb, var(--qs-b, #58e2eb) 90%, transparent) 70%, transparent 72%),
+    radial-gradient(1.2px 1.2px at 86% 24%, color-mix(in srgb, var(--qs-w, #fff) 85%, transparent) 70%, transparent 72%),
+    radial-gradient(1px 1px at 92% 48%, color-mix(in srgb, var(--qs-c, #b4f5ff) 75%, transparent) 70%, transparent 72%),
+    radial-gradient(1.2px 1.2px at 80% 72%, color-mix(in srgb, var(--qs-w, #fff) 80%, transparent) 70%, transparent 72%),
+    radial-gradient(1px 1px at 62% 90%, color-mix(in srgb, var(--qs-b, #58e2eb) 80%, transparent) 70%, transparent 72%),
+    radial-gradient(1.2px 1.2px at 38% 86%, color-mix(in srgb, var(--qs-w, #fff) 75%, transparent) 70%, transparent 72%),
+    radial-gradient(1px 1px at 14% 78%, color-mix(in srgb, var(--qs-c, #b4f5ff) 80%, transparent) 70%, transparent 72%),
+    radial-gradient(1.2px 1.2px at 6% 52%, color-mix(in srgb, var(--qs-w, #fff) 70%, transparent) 70%, transparent 72%),
+    radial-gradient(1px 1px at 22% 42%, color-mix(in srgb, var(--qs-b, #58e2eb) 70%, transparent) 70%, transparent 72%),
+    radial-gradient(1px 1px at 54% 38%, color-mix(in srgb, var(--qs-w, #fff) 55%, transparent) 70%, transparent 72%),
+    radial-gradient(1.2px 1.2px at 74% 42%, color-mix(in srgb, var(--qs-c, #b4f5ff) 65%, transparent) 70%, transparent 72%),
+    radial-gradient(1px 1px at 48% 64%, color-mix(in srgb, var(--qs-w, #fff) 60%, transparent) 70%, transparent 72%),
+    radial-gradient(1px 1px at 32% 62%, color-mix(in srgb, var(--qs-b, #58e2eb) 55%, transparent) 70%, transparent 72%);
   animation: quantis-twinkle 4s ease-in-out infinite;
 }
 
@@ -2629,13 +2742,20 @@ body {
 
 .hero-visual-bg {
   position: absolute;
-  inset: 4% 2%;
+  inset: 3%;
   z-index: 0;
-  border-radius: 46% 54% 52% 48% / 48% 44% 56% 52%;
+  border-radius: 50%;
+  /* Sfera morbida: luce in alto a sinistra, bordo sfumato (nessun contorno netto). */
   background:
-    radial-gradient(circle at 70% 25%, rgba(108, 79, 224, 0.2), transparent 55%),
-    radial-gradient(circle at 25% 75%, rgba(88, 226, 235, 0.22), transparent 55%),
-    linear-gradient(135deg, #f1f6ff, #ebe9ff);
+    radial-gradient(circle at 30% 26%, rgba(255, 255, 255, 0.95) 0, rgba(255, 255, 255, 0) 38%),
+    radial-gradient(circle at 74% 80%, rgba(88, 226, 235, 0.3), transparent 52%),
+    radial-gradient(circle at 24% 78%, rgba(108, 79, 224, 0.14), transparent 50%),
+    radial-gradient(circle at 50% 50%, #e3eeff 0%, #d3e3ff 55%, #c3d9ff 100%);
+  -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+  opacity: 0.9;
+  transform: translate3d(calc(var(--mx) * -8px), calc(var(--my) * -8px), 0);
+  transition: transform 0.35s cubic-bezier(0.19, 1, 0.22, 1);
   pointer-events: none;
 }
 
@@ -2732,22 +2852,44 @@ body {
   }
 }
 
-/* Touch / mobile: card statiche in riga sotto il simbolo, nessun movimento. */
+/* Touch / mobile: sfera 70-80vw dentro il viewport, card statiche in riga sotto. */
 @media (max-width: 1023.98px) {
+  .hero-home-mark {
+    margin-top: 1.5rem;
+  }
   .hero-visual {
-    width: min(100%, 420px);
+    --disc: min(76vw, 300px);
+    width: min(100%, 400px);
     aspect-ratio: auto;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.6rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+    justify-items: stretch;
   }
   .hero-visual-bg {
-    inset: 0 0 24%;
+    inset: auto;
+    top: 0;
+    left: 50%;
+    width: var(--disc);
+    height: var(--disc);
+    transform: translateX(-50%);
+    opacity: 0.8;
   }
   .hero-visual .hero-quantis-halo {
     grid-column: 1 / -1;
-    width: 220px;
-    height: 220px;
-    margin-block: 0.5rem 0.25rem;
+    justify-self: center;
+    width: var(--disc);
+    height: var(--disc);
+    margin: 0 0 0.75rem;
+  }
+  .hero-visual .quantis-float--hero {
+    width: 64%;
+    height: 64%;
+  }
+  .hero-visual .hero-quantis-halo::before {
+    inset: 0;
+  }
+  .hero-visual .hero-quantis-halo::after {
+    display: none;
   }
   .hero-card {
     position: relative;
@@ -2755,7 +2897,18 @@ body {
     min-width: 0;
     animation: none;
     transform: none;
-    padding: 0.6rem 0.55rem;
+    padding: 0.55rem 0.5rem;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(30, 64, 140, 0.1);
+  }
+  .hero-card strong {
+    font-size: 0.74rem;
+    line-height: 1.2;
+  }
+  .hero-card .hero-card-icon {
+    margin-bottom: 0.25rem;
+    height: 28px;
+    width: 28px;
   }
   .hero-card span {
     display: none;
@@ -2767,7 +2920,11 @@ body {
     animation: none;
     transform: none !important;
   }
+  .hero-visual-bg {
+    transition: none;
+  }
 }
+
 
 /* ---- Strip performance ---- */
 .ds-strip {
@@ -3611,12 +3768,16 @@ body {
 .ph-symbol::before {
   content: "";
   position: absolute;
-  inset: -8%;
-  border-radius: 46% 54% 52% 48% / 48% 44% 56% 52%;
+  inset: -4%;
+  border-radius: 50%;
   background:
-    radial-gradient(circle at 70% 25%, rgba(108, 79, 224, 0.18), transparent 55%),
-    radial-gradient(circle at 25% 75%, rgba(88, 226, 235, 0.2), transparent 55%),
-    linear-gradient(135deg, #f1f6ff, #ebe9ff);
+    radial-gradient(circle at 30% 26%, rgba(255, 255, 255, 0.95) 0, rgba(255, 255, 255, 0) 38%),
+    radial-gradient(circle at 74% 80%, rgba(88, 226, 235, 0.3), transparent 52%),
+    radial-gradient(circle at 24% 78%, rgba(108, 79, 224, 0.14), transparent 50%),
+    radial-gradient(circle at 50% 50%, #e3eeff 0%, #d3e3ff 55%, #c3d9ff 100%);
+  -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+  opacity: 0.85;
 }
 
 .ph-symbol img {
@@ -3688,12 +3849,6 @@ body {
   background: #fafcff;
 }
 
-/* Cookie / floating su mobile: piu piccoli per non coprire i contenuti */
-@media (max-width: 639.98px) {
-  .scroll-to-top {
-    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-  }
-}
 
 /* ---- Footer (Round 3) ---- */
 .site-footer-top {
@@ -3753,5 +3908,26 @@ body {
 }
 
 .fin-cta .ds-btn {
-  margin-top: 0;
+  margin-top: 0.9rem;
+}
+
+/* ---- Round 4: pulsanti flottanti impilati su mobile (in fondo al file per vincere sugli override) ---- */
+@media (max-width: 1023.98px) {
+  .quantis-float--dock {
+    right: max(16px, env(safe-area-inset-right, 0px));
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .quantis-float--dock.is-shifted {
+    transform: none;
+  }
+
+  .scroll-to-top {
+    right: max(16px, env(safe-area-inset-right, 0px));
+    bottom: calc(16px + 48px + 12px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .site-footer {
+    padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+  }
 }

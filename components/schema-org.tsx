@@ -11,7 +11,7 @@ export function SchemaOrg({ locale }: { locale: string }) {
         legalName: "Quantum Code Technologies Ltd",
         alternateName: ["Quantum Code Technologies", "QC Tech Ltd"],
         description:
-          "Quantum Code Technologies Ltd (QC Tech) is a UK company registered in Bishop's Stortford. New websites, redesigns, web apps and e-commerce for studios, trades and restaurants in Hertfordshire, Cambridge and London.",
+          "Quantum Code Technologies Ltd (QC Tech) is a UK company registered in Bishop's Stortford. New websites, redesigns, web apps and e-commerce for studios, trades and restaurants in Hertfordshire, London and Cambridge.",
         url: "https://www.qc-tech.co.uk",
         logo: "https://www.qc-tech.co.uk/logo-full.svg",
         email: "hello@qc-tech.co.uk",

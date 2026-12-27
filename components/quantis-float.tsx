@@ -253,6 +253,7 @@ export function QuantisFloat({
             width={markPx}
             height={markPx}
             sizes={sizes}
+            preload={placement === "hero"}
             draggable={false}
           />
         </span>

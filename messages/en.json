@@ -3,11 +3,11 @@
     "defaultTitle": "QC Tech | Web, E-commerce & Mobile",
     "defaultDescription": "The digital studio based in the UK, built to work globally.",
     "servicesTitle": "Services",
-    "servicesDescription": "Websites, mobile apps and SEO focused on ROI for UK and Italian clients.",
+    "servicesDescription": "Websites, mobile apps and SEO focused on ROI. Based in Bishop's Stortford, serving Hertfordshire, London and Cambridge.",
     "visionTitle": "About",
-    "visionDescription": "Who we are: Quantum Code Technologies Ltd, a UK company in Bishop's Stortford building websites and practical systems for local businesses.",
+    "visionDescription": "Who we are: Quantum Code Technologies Ltd, a UK company based in Bishop's Stortford, serving Hertfordshire, London and Cambridge.",
     "contactsTitle": "Contact",
-    "contactsDescription": "Request a quote or a free website audit from Quantum Code Technologies Ltd."
+    "contactsDescription": "Request a quote or a free website audit from Quantum Code Technologies Ltd, based in Bishop's Stortford and serving Hertfordshire, London and Cambridge."
   },
   "nav": {
     "home": "Home",
@@ -44,7 +44,8 @@
     "companyNo": "Company No. 17317573",
     "registered": "Registered in the United Kingdom",
     "ico": "ICO registration ZC288640",
-    "terms": "Terms & Conditions"
+    "terms": "Terms & Conditions",
+    "area": "Based in Bishop's Stortford, serving Hertfordshire, London and Cambridge."
   },
   "common": {
     "scrollToTop": "Back to top",
@@ -92,18 +93,18 @@
     "headlineAEm": "enquiries.",
     "headlineB": "Systems that",
     "headlineBEm": "save time.",
-    "intro": "We design clear, fast websites and build practical systems for local businesses in Bishop's Stortford and Hertfordshire, so you get more enquiries, less admin and more time for what you do best.",
+    "intro": "We design clear, fast websites and build practical systems for local businesses across Hertfordshire, London and Cambridge, so you get more enquiries, less admin and more time for what you do best.",
     "ctaPrimary": "Get Your Free Website Audit",
     "ctaSecondary": "View Our Work",
     "reply": "Reply within 48 working hours.",
     "trust": [
       {
         "title": "UK company",
-        "sub": "registered in Bishop's Stortford"
+        "sub": "based in Bishop's Stortford"
       },
       {
-        "title": "Bishop's Stortford,",
-        "sub": "Hertfordshire"
+        "title": "Serving Hertfordshire,",
+        "sub": "London and Cambridge"
       },
       {
         "title": "Clear pricing,",
@@ -164,7 +165,7 @@
     },
     "sectors": {
       "title": "Who we work with",
-      "intro": "Local businesses and professional firms, starting with Bishop's Stortford and the surrounding area.",
+      "intro": "Local businesses and professional firms across Hertfordshire, London and Cambridge, from our base in Bishop's Stortford.",
       "items": [
         {
           "title": "Hospitality",
@@ -426,7 +427,7 @@
   "contactsPage": {
     "eyebrow": "Contact",
     "title": "Let’s talk about your project",
-    "intro": "Tell us what you need. We reply within 48 working hours with a clear next step.",
+    "intro": "Tell us what you need. We reply within 48 working hours with a clear next step. Based in Bishop's Stortford, serving Hertfordshire, London and Cambridge.",
     "addressLabel": "Registered office",
     "formTitle": "Request form",
     "formHint": "Submissions are sent securely to our team by email.",
@@ -456,7 +457,7 @@
   "servicesPage": {
     "eyebrow": "Services",
     "title": "Websites and systems for local businesses",
-    "intro": "Two clear paths: a professional website, or a custom system that takes the admin off your plate. Starting prices are public; the final price is set in a written quote.",
+    "intro": "Two clear paths: a professional website, or a custom system that takes the admin off your plate. Starting prices are public; the final price is set in a written quote. Based in Bishop's Stortford, serving Hertfordshire, London and Cambridge.",
     "sectorsEyebrow": "Active collaborations",
     "sectorsTitle": "Sectors we work with",
     "sectorsIntro": "Websites, portals, integrations and digital tools for businesses in these sectors.",
@@ -696,7 +697,7 @@
   "Metadata": {
     "title": "Web Design in Bishop's Stortford, Cambridge & London | QC Tech",
     "description": "New websites and redesigns for studios, trades and restaurants in Bishop's Stortford, Cambridge and London, with a quote that doesn't change halfway through.",
-    "keywords": "web agency UK, web development Hertfordshire, app development UK, e-commerce UK Italy, web agency Bishop's Stortford, React Native app UK, Next.js development UK, Italian web agency UK"
+    "keywords": "web agency UK, web development Hertfordshire, web design London, web design Cambridge, app development UK, e-commerce UK Italy, web agency Bishop's Stortford, React Native app UK, Next.js development UK, Italian web agency UK"
   },
   "Hero": {
     "badge": "UK · Italy · Digital Studio",
@@ -777,7 +778,7 @@
     "q16": "Can the price change during the project?",
     "a16": "No. The quote we agree in writing is what you pay. If you ask for something outside it, we quote that separately and you decide before we start it.",
     "q17": "Where are you based? Can I visit your office?",
-    "a17": "We are a UK company registered in Bishop's Stortford and we work with businesses in Hertfordshire, Cambridge and London. We don't have a walk-in studio: we work by video call, phone and email, and you follow every step on a preview link.",
+    "a17": "We are a UK company based in Bishop's Stortford, serving businesses in Hertfordshire, London and Cambridge. We don't have a walk-in studio in any of these places: we work by video call, phone and email, and you follow every step on a preview link.",
     "q18": "Will my website show up on Google in my area?",
     "a18": "We write and build each page for the searches your customers make in your area, and set up Google Search Console and your Google Business Profile. Rankings also depend on reviews and on other sites mentioning you, which takes months, so we don't promise positions.",
     "q19": "Do you make digital menus for restaurants?",
@@ -807,7 +808,7 @@
     },
     "chips": [
       "UK registered company",
-      "Bishop's Stortford, Hertfordshire",
+      "Serving Hertfordshire, London & Cambridge",
       "England & Italy"
     ],
     "story": {
@@ -816,7 +817,7 @@
     },
     "team": {
       "title": "Who we are",
-      "body": "We are a small team working between England and Italy. Our commercial operations are based at Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX and are led by Vincenzo Sedita. We work remotely with clients across the UK and Europe."
+      "body": "We are a small team working between England and Italy. Our commercial operations are based at Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX and are led by Vincenzo Sedita. We serve clients in Hertfordshire, London and Cambridge, and work remotely with clients across the UK and Europe."
     },
     "values": {
       "title": "How we work",
@@ -1192,7 +1193,7 @@
     "points": [
       "Reviewed by a person, not an automated score",
       "Clear priorities you can act on, with us or on your own",
-      "UK company in Bishop's Stortford, serving Hertfordshire, Cambridge and London"
+      "UK company based in Bishop's Stortford, serving Hertfordshire, London and Cambridge"
     ],
     "form": {
       "title": "Get your free audit",
@@ -1413,7 +1414,7 @@
     },
     "eyebrow": "Pricing",
     "title": "Simple starting prices, a written quote for every project",
-    "intro": "Prices are in pounds sterling, VAT added where applicable. “From” means the starting point: the final price is set in the quote, after we have agreed the scope.",
+    "intro": "Prices are in pounds sterling, VAT added where applicable. “From” means the starting point: the final price is set in the quote, after we have agreed the scope. Based in Bishop's Stortford, serving Hertfordshire, London and Cambridge.",
     "smeTitle": "Websites for SMEs",
     "head": [
       "Service",
@@ -1565,7 +1566,7 @@
     },
     "eyebrow": "Sectors",
     "title": "Who we build for",
-    "intro": "Local businesses and professional firms, starting with Bishop's Stortford and the surrounding area. The sectors below are the ones we know best; they are examples of the type of work, not a client list.",
+    "intro": "Local businesses and professional firms across Hertfordshire, London and Cambridge, from our base in Bishop's Stortford. The sectors below are the ones we know best; they are examples of the type of work, not a client list.",
     "workTitle": "What we usually build",
     "work": [
       "A clear site that explains what you do and who it is for.",
@@ -1698,7 +1699,7 @@
       "title": "Clear pricing, set out in writing.",
       "lead": "Transparent packages with everything you need to get started, and room to grow.",
       "cta": "Get Your Free Website Audit",
-      "note": "Free, no-obligation audit for Bishop's Stortford and surrounding areas.",
+      "note": "Free, no-obligation audit for businesses in Bishop's Stortford, Hertfordshire, London and Cambridge.",
       "all": "See all prices, maintenance and extras",
       "starter": {
         "name": "Starter · Welcome offer",
@@ -1749,9 +1750,9 @@
     },
     "final": {
       "town": {
-        "small": "Proudly based in",
-        "name": "Bishop's Stortford, Hertfordshire",
-        "sub": "Serving local businesses, with clients anywhere in the UK.",
+        "small": "Based in",
+        "name": "Bishop's Stortford",
+        "sub": "Serving Hertfordshire, London and Cambridge.",
         "alt": "Illustrative photo of a Hertfordshire village green"
       },
       "title": "Ready to grow online?",
@@ -1789,7 +1790,7 @@
     ],
     "contact": [
       "Reply within 48 working hours",
-      "UK company in Bishop's Stortford"
+      "Hertfordshire, London & Cambridge"
     ],
     "faq": [
       "Clear answers",

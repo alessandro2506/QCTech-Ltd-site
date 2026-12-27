@@ -62,7 +62,7 @@ export function SiteFooter() {
         <ul className="site-footer-contact">
           <li>
             <MapPin className="h-4 w-4 shrink-0 text-[var(--light-primary)]" aria-hidden />
-            {siteConfig.address.addressLocality}, {siteConfig.address.addressRegion}
+            <span>{tf("area")}</span>
           </li>
           <li>
             <Mail className="h-4 w-4 shrink-0 text-[var(--light-primary)]" aria-hidden />

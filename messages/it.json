@@ -3,11 +3,11 @@
     "defaultTitle": "QC Tech | Web, E-commerce & Mobile",
     "defaultDescription": "Lo studio digitale con sede in UK, costruito per lavorare con il mondo.",
     "servicesTitle": "Servizi",
-    "servicesDescription": "Siti web, app mobile e SEO orientati al ROI per clienti UK e Italia.",
+    "servicesDescription": "Siti web, app mobile e SEO orientati al ROI. Con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge.",
     "visionTitle": "Chi siamo",
-    "visionDescription": "Chi siamo: Quantum Code Technologies Ltd, società britannica a Bishop's Stortford che realizza siti web e sistemi pratici per attività locali.",
+    "visionDescription": "Chi siamo: Quantum Code Technologies Ltd, società britannica con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge.",
     "contactsTitle": "Contatti",
-    "contactsDescription": "Richiedi un preventivo o un audit gratuito a Quantum Code Technologies Ltd."
+    "contactsDescription": "Richiedi un preventivo o un audit gratuito a Quantum Code Technologies Ltd, con sede a Bishop's Stortford e al servizio di Hertfordshire, Londra e Cambridge."
   },
   "nav": {
     "home": "Home",
@@ -44,7 +44,8 @@
     "companyNo": "Company No. 17317573",
     "registered": "Registrata nel Regno Unito",
     "ico": "Registrazione ICO ZC288640",
-    "terms": "Termini e Condizioni"
+    "terms": "Termini e Condizioni",
+    "area": "Con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge."
   },
   "common": {
     "scrollToTop": "Torna in cima",
@@ -92,18 +93,18 @@
     "headlineAEm": "richieste.",
     "headlineB": "Sistemi che",
     "headlineBEm": "fanno risparmiare tempo.",
-    "intro": "Progettiamo siti chiari e veloci e costruiamo sistemi pratici per attività locali a Bishop's Stortford e nell'Hertfordshire: più richieste, meno burocrazia e più tempo per ciò che sai fare meglio.",
+    "intro": "Progettiamo siti chiari e veloci e costruiamo sistemi pratici per attività locali in Hertfordshire, Londra e Cambridge: più richieste, meno burocrazia e più tempo per ciò che sai fare meglio.",
     "ctaPrimary": "Richiedi il tuo audit gratuito",
     "ctaSecondary": "Guarda i nostri lavori",
     "reply": "Risposta entro 48 ore lavorative.",
     "trust": [
       {
         "title": "Società britannica",
-        "sub": "registrata a Bishop's Stortford"
+        "sub": "con sede a Bishop's Stortford"
       },
       {
-        "title": "Bishop's Stortford,",
-        "sub": "Hertfordshire"
+        "title": "Al servizio di Hertfordshire,",
+        "sub": "Londra e Cambridge"
       },
       {
         "title": "Prezzi chiari,",
@@ -164,7 +165,7 @@
     },
     "sectors": {
       "title": "Con chi lavoriamo",
-      "intro": "Attività locali e studi professionali, a partire da Bishop's Stortford e dintorni.",
+      "intro": "Attività locali e studi professionali in Hertfordshire, Londra e Cambridge, con base a Bishop's Stortford.",
       "items": [
         {
           "title": "Ospitalità",
@@ -426,7 +427,7 @@
   "contactsPage": {
     "eyebrow": "Contatti",
     "title": "Parliamo del tuo progetto",
-    "intro": "Dicci di cosa hai bisogno. Rispondiamo entro 48 ore lavorative con un passo successivo chiaro.",
+    "intro": "Dicci di cosa hai bisogno. Rispondiamo entro 48 ore lavorative con un passo successivo chiaro. Con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge.",
     "addressLabel": "Sede legale",
     "formTitle": "Modulo richiesta",
     "formHint": "Le richieste sono inviate in modo sicuro al nostro team via email.",
@@ -456,7 +457,7 @@
   "servicesPage": {
     "eyebrow": "Servizi",
     "title": "Siti e sistemi per attività locali",
-    "intro": "Due percorsi chiari: un sito professionale, oppure un sistema su misura che ti toglie la burocrazia di dosso. I prezzi di partenza sono pubblici; il prezzo finale è definito in un preventivo scritto.",
+    "intro": "Due percorsi chiari: un sito professionale, oppure un sistema su misura che ti toglie la burocrazia di dosso. I prezzi di partenza sono pubblici; il prezzo finale è definito in un preventivo scritto. Con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge.",
     "sectorsEyebrow": "Collaborazioni attive",
     "sectorsTitle": "Settori in cui operiamo",
     "sectorsIntro": "Siti, portali, integrazioni e strumenti digitali per attività di questi settori.",
@@ -696,7 +697,7 @@
   "Metadata": {
     "title": "Siti web a Bishop's Stortford, Cambridge e Londra | QC Tech",
     "description": "Siti nuovi e restyle per studi, artigiani e ristoranti a Bishop's Stortford, Cambridge e Londra, con un preventivo che non cambia a metà lavoro.",
-    "keywords": "agenzia web UK, sviluppo web Hertfordshire, sviluppo app mobile UK, e-commerce UK Italia, agenzia web italiana UK, React Native UK, Next.js UK, agenzia digitale italiani in UK"
+    "keywords": "agenzia web UK, sviluppo web Hertfordshire, siti web Londra, siti web Cambridge, sviluppo app mobile UK, e-commerce UK Italia, agenzia web italiana UK, React Native UK, Next.js UK, agenzia digitale italiani in UK"
   },
   "Hero": {
     "badge": "UK · Italia · Studio Digitale",
@@ -777,7 +778,7 @@
     "q16": "Il prezzo può cambiare durante il lavoro?",
     "a16": "No. Il preventivo concordato per iscritto è quello che paghi. Se chiedi qualcosa in più, lo quotiamo a parte e decidi tu prima che iniziamo.",
     "q17": "Dove siete? Posso venire in ufficio?",
-    "a17": "Siamo una società britannica registrata a Bishop's Stortford e lavoriamo con attività di Hertfordshire, Cambridge e Londra. Non abbiamo uno studio aperto al pubblico: lavoriamo con videochiamate, telefono ed email, e segui ogni passaggio su un link di anteprima.",
+    "a17": "Siamo una società britannica con sede a Bishop's Stortford e lavoriamo con attività di Hertfordshire, Londra e Cambridge. Non abbiamo uno studio aperto al pubblico in nessuna di queste zone: lavoriamo con videochiamate, telefono ed email, e segui ogni passaggio su un link di anteprima.",
     "q18": "Il mio sito comparirà su Google nella mia zona?",
     "a18": "Scriviamo e costruiamo ogni pagina per le ricerche che fanno i tuoi clienti nella tua zona, e configuriamo Google Search Console e il tuo Google Business Profile. Il posizionamento dipende anche dalle recensioni e da quanto altri siti ti citano, e richiede mesi: per questo non promettiamo posizioni.",
     "q19": "Realizzate menù digitali per ristoranti?",
@@ -807,7 +808,7 @@
     },
     "chips": [
       "Società registrata nel Regno Unito",
-      "Bishop's Stortford, Hertfordshire",
+      "Al servizio di Hertfordshire, Londra e Cambridge",
       "Inghilterra e Italia"
     ],
     "story": {
@@ -816,7 +817,7 @@
     },
     "team": {
       "title": "Chi siamo",
-      "body": "Siamo un piccolo team che lavora tra Inghilterra e Italia. Le operazioni commerciali hanno sede a Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX e sono seguite da Vincenzo Sedita. Lavoriamo da remoto con clienti in UK e in Europa."
+      "body": "Siamo un piccolo team che lavora tra Inghilterra e Italia. Le operazioni commerciali hanno sede a Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX e sono seguite da Vincenzo Sedita. Serviamo clienti in Hertfordshire, Londra e Cambridge e lavoriamo da remoto con clienti in UK e in Europa."
     },
     "values": {
       "title": "Come lavoriamo",
@@ -1192,7 +1193,7 @@
     "points": [
       "Analizzato da una persona, non da un punteggio automatico",
       "Priorità chiare da applicare con noi o in autonomia",
-      "Azienda UK con sede a Bishop's Stortford, operativa anche in Italia"
+      "Azienda UK con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge; operativa anche in Italia"
     ],
     "form": {
       "title": "Richiedi l'audit gratuito",
@@ -1413,7 +1414,7 @@
     },
     "eyebrow": "Prezzi",
     "title": "Prezzi di partenza semplici, preventivo scritto per ogni progetto",
-    "intro": "I prezzi sono in euro, IVA esclusa dove applicabile. “Da” indica il punto di partenza: il prezzo finale è definito nel preventivo, dopo aver concordato l'ambito.",
+    "intro": "I prezzi sono in euro, IVA esclusa dove applicabile. “Da” indica il punto di partenza: il prezzo finale è definito nel preventivo, dopo aver concordato l'ambito. Con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge.",
     "smeTitle": "Siti per PMI",
     "head": [
       "Servizio",
@@ -1565,7 +1566,7 @@
     },
     "eyebrow": "Settori",
     "title": "Per chi lavoriamo",
-    "intro": "Attività locali e studi professionali, a partire da Bishop's Stortford e dintorni. I settori qui sotto sono quelli che conosciamo meglio; sono esempi del tipo di lavoro, non un elenco di clienti.",
+    "intro": "Attività locali e studi professionali in Hertfordshire, Londra e Cambridge, con base a Bishop's Stortford. I settori qui sotto sono quelli che conosciamo meglio; sono esempi del tipo di lavoro, non un elenco di clienti.",
     "workTitle": "Cosa costruiamo di solito",
     "work": [
       "Un sito chiaro che spiega cosa fai e per chi.",
@@ -1698,7 +1699,7 @@
       "title": "Prezzi chiari, indicati per iscritto.",
       "lead": "Pacchetti trasparenti con tutto ciò che serve per partire, e spazio per crescere.",
       "cta": "Richiedi il tuo audit gratuito",
-      "note": "Audit gratuito e senza impegno per Bishop's Stortford e dintorni.",
+      "note": "Audit gratuito e senza impegno per attività a Bishop's Stortford, Hertfordshire, Londra e Cambridge.",
       "all": "Vedi tutti i prezzi, la manutenzione e gli extra",
       "starter": {
         "name": "Starter · Offerta Welcome",
@@ -1750,8 +1751,8 @@
     "final": {
       "town": {
         "small": "Con sede a",
-        "name": "Bishop's Stortford, Hertfordshire",
-        "sub": "Al servizio delle attività locali, con clienti in tutto il Regno Unito.",
+        "name": "Bishop's Stortford",
+        "sub": "Al servizio di Hertfordshire, Londra e Cambridge.",
         "alt": "Foto illustrativa di un prato in un villaggio dell'Hertfordshire"
       },
       "title": "Pronto a crescere online?",
@@ -1789,7 +1790,7 @@
     ],
     "contact": [
       "Risposta entro 48 ore lavorative",
-      "Società britannica a Bishop's Stortford"
+      "Hertfordshire, Londra e Cambridge"
     ],
     "faq": [
       "Risposte chiare",
