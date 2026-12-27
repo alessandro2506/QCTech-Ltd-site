@@ -107,7 +107,7 @@ const PRICE_EN: typeof PRICE_IT = {
   "p-webapp": {
     question: "How much does a web app or portal cost?",
     answer:
-      "Web apps and portals start from an MVP quoted after we understand scope and integrations. List prices in pounds start from £8,000.",
+      "Web apps and portals start from an MVP quoted after we understand scope and integrations. List prices in pounds start from £10,000.",
     keywords: ["web app", "webapp", "portal", "dashboard", "saas"],
   },
   "p-seo": {

@@ -9,18 +9,18 @@ export async function HomeBlog() {
   const posts = getAllPosts(locale).slice(0, 3);
 
   return (
-    <section className="section-y bg-[var(--light-bg)]">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+    <section className="ds-section">
+      <div className="ds-wrap">
         <h2 className="text-3xl font-bold tracking-tight text-[var(--light-emphasis)] sm:text-4xl">
           {t("title")}
         </h2>
         {posts.length > 0 ? (
-          <ul className="mt-8 space-y-3">
+          <ul className="mt-8 grid gap-4 md:grid-cols-3">
             {posts.map((post) => (
-              <li key={post.slug}>
+              <li key={post.slug} className="ds-card">
                 <NextLink
                   href={`/${locale}/blog/${post.slug}`}
-                  className="font-medium text-[var(--light-primary)] hover:underline"
+                  className="block h-full p-5 font-semibold leading-snug text-[var(--light-navy)] transition hover:text-[var(--light-primary)]"
                 >
                   {post.title}
                 </NextLink>

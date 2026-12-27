@@ -3,6 +3,7 @@
  * Testi approvati: ClaudesBrain/CAREERS_SITO.md (20/11/2026). Non riscrivere.
  * Aggiornato il 27/11/2026: obiettivo di riferimento e premio annuale (art. 6A del contratto).
  * Aggiornato il 28/11/2026: preferenza per figure con partita IVA / self-employed, apertura a figure senza.
+ * Aggiornato il 26/12/2026: regole Client Introducer approvate da Vincenzo e Alessandro (Website Preview MD, 06_INTRODUCER + 00_REGOLE_SEMPLICI): tabella provvigioni, manutenzione, bonus, conferma lead 48h lavorative, protezione 90 giorni, inattività 90 giorni. Rimossi: conferma 5 giorni, obiettivo £1.000/mese, premio 5% al migliore, corso/manuale/strumento prezzi.
  * Una nuova posizione si aggiunge solo qui, senza toccare i componenti.
  */
 
@@ -24,10 +25,15 @@ export type CareerLanguage = (typeof CAREER_LANGUAGES)[number];
 
 export type CareerSection =
   | { kind: "text"; title: string; body: string[] }
-  | { kind: "list"; title: string; items: string[] };
+  | { kind: "list"; title: string; items: string[] }
+  /** Tariffe provvigioni: componente condiviso con la landing Client Introducer; items = condizioni contrattuali. */
+  | { kind: "commission"; title: string; items: string[] };
 
 export type CareerContent = {
   slug: string;
+  /** Title/description SEO dedicati (distinti dalla landing del programma). */
+  metaTitle?: string;
+  metaDescription?: string;
   title: string;
   subtitle: string;
   summary: string;
@@ -58,9 +64,12 @@ export const CAREER_JOBS: CareerJob[] = [
     content: {
       it: {
         slug: "procacciatore-di-clienti",
-        title: "Procacciatore di clienti",
+        metaTitle: "Client Introducer (procacciatore di clienti): candidatura",
+        metaDescription:
+          "Client Introducer, collaborazione autonoma a sola provvigione: da remoto, Italia o Regno Unito, 10–30% sui progetti firmati. Condizioni e candidatura.",
+        title: "Client Introducer",
         subtitle:
-          "Collaborazione autonoma a provvigione · Full remote · Italia o Regno Unito",
+          "Procacciatore di clienti · Collaborazione autonoma a provvigione · Da remoto · Italia o Regno Unito",
         summary:
           "Cerchiamo professionisti con una rete di contatti tra imprenditori, studi e attività che possano aver bisogno di un sito, di un'applicazione o di un'automazione. Il ruolo è segnalarci potenziali clienti e accompagnarli fino alla firma del contratto. Preventivi, contratti e realizzazione sono a carico di QC Tech.",
         sections: [
@@ -82,11 +91,10 @@ export const CAREER_JOBS: CareerJob[] = [
             kind: "list",
             title: "Cosa farà",
             items: [
-              "Individuare potenziali clienti e registrarli presso QC Tech prima di presentarli: la registrazione viene confermata per iscritto entro 5 giorni lavorativi.",
+              "Individuare potenziali clienti e registrarli presso QC Tech prima del contatto autonomo del cliente: confermiamo per iscritto, entro 48 ore lavorative, se il lead è libero o già noto.",
               "Condurre il primo colloquio conoscitivo con il cliente (attività, obiettivi, tempi, budget, chi decide) e inviarci il riepilogo.",
-              "Presentare al cliente il preventivo preparato da QC Tech e seguirlo fino alla firma.",
+              "Presentare al cliente il preventivo preparato da QC Tech e seguirlo fino alla firma. Prezzi, sconti, firma del contratto e incasso restano sempre a QC Tech: l'introducer non ha autorità su questi aspetti.",
               "Organizzare il proprio lavoro in autonomia: nessuna zona assegnata, nessuna esclusiva, nessun obbligo di segnalazione, nessun orario.",
-              "Obiettivo di riferimento: £1.000 al mese di valore di sviluppo dei contratti firmati, come indicazione e non come obbligo.",
             ],
           },
           {
@@ -102,16 +110,20 @@ export const CAREER_JOBS: CareerJob[] = [
             ],
           },
           {
-            kind: "list",
+            kind: "commission",
             title: "Cosa offriamo",
             items: [
-              "Provvigione dal 10% al 30% del valore di sviluppo di ogni contratto firmato, a scaglioni in base al valore del contratto.",
-              "Pagamento entro 30 giorni dall'incasso del primo acconto del cliente: in euro per chi risiede in Italia, in sterline per chi risiede nel Regno Unito.",
+              "Pagamento 30 giorni dopo l'incasso della prima quota del cliente; per la manutenzione, 30 giorni dopo l'incasso della mensilità; per il bonus, 30 giorni dal raggiungimento della soglia. Importi in sterline, secondo contratto.",
               "Nessun tetto ai compensi.",
-              "Premio annuale del 5% sul valore di sviluppo dei contratti firmati, al collaboratore che ne ha chiusi di più nell'anno (ad esempio, £100.000 danno £5.000).",
               "Collaborazione non esclusiva, compatibile con altre attività.",
-              "Formazione iniziale e materiali di supporto: corso, manuale e strumento di stima dei prezzi.",
               "Lavoro interamente da remoto.",
+            ],
+          },
+          {
+            kind: "text",
+            title: "Regole sui lead",
+            body: [
+              "Le regole di registrazione e conferma dei lead sono nella pagina del programma: un lead confermato è protetto per 90 giorni e, se per 90 giorni non invii alcuna segnalazione qualificata, la collaborazione si chiude via email. Provvigioni e bonus già maturati restano dovuti.",
             ],
           },
           {
@@ -141,6 +153,9 @@ export const CAREER_JOBS: CareerJob[] = [
       },
       en: {
         slug: "client-introducer",
+        metaTitle: "Client Introducer Role: Self-Employed, Commission Only",
+        metaDescription:
+          "Apply for the self-employed, commission-only Client Introducer role: remote, Italy or UK, 10–30% on signed projects. Contract terms and application.",
         title: "Client Introducer",
         subtitle:
           "Self-employed, commission only · Fully remote · Italy or United Kingdom",
@@ -165,11 +180,10 @@ export const CAREER_JOBS: CareerJob[] = [
             kind: "list",
             title: "What you will do",
             items: [
-              "Identify potential clients and register them with QC Tech before introducing them: we confirm the registration in writing within 5 working days.",
+              "Identify potential clients and register them with QC Tech before the client contacts us independently: we confirm in writing, within 48 working hours, whether the lead is free or already known to us.",
               "Hold the first discovery conversation with the client (business, goals, timing, budget, who decides) and send us a summary.",
-              "Present the quote prepared by QC Tech to the client and follow them through to signature.",
+              "Present the quote prepared by QC Tech to the client and follow them through to signature. Prices, discounts, contract signing and payment collection always stay with QC Tech: the introducer has no authority over them.",
               "Organise your own work: no assigned territory, no exclusivity, no obligation to refer, no set hours.",
-              "Reference target: £1,000 a month in development value of signed contracts, as a guide rather than an obligation.",
             ],
           },
           {
@@ -185,16 +199,20 @@ export const CAREER_JOBS: CareerJob[] = [
             ],
           },
           {
-            kind: "list",
+            kind: "commission",
             title: "What we offer",
             items: [
-              "Commission from 10% to 30% of the development value of each signed contract, tiered by contract value.",
-              "Payment within 30 days of the client's first deposit: in pounds sterling if you live in the UK, in euros if you live in Italy.",
+              "Payment 30 days after the client's first instalment is collected; for maintenance, 30 days after the monthly fee is collected; for the bonus, 30 days from reaching the threshold. Amounts in pounds sterling, as set out in the contract.",
               "No cap on earnings.",
-              "Annual bonus of 5% of the development value of signed contracts for the introducer who closes the most in the year (for example, £100,000 gives a £5,000 bonus).",
               "A non-exclusive arrangement you can take on alongside your current work.",
-              "Initial training and support materials: course, handbook and pricing estimate tool.",
               "Fully remote work.",
+            ],
+          },
+          {
+            kind: "text",
+            title: "Lead rules",
+            body: [
+              "Lead registration and confirmation rules are on the programme page: a confirmed lead is protected for 90 days, and if you send no qualified referral for 90 days the arrangement ends by email. Commission and bonus already earned remain due.",
             ],
           },
           {

@@ -5,10 +5,14 @@ import { useLocale, useTranslations } from "next-intl";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import {
+  BUDGET_VALUES,
   CONTACT_TOPICS,
+  DECISION_VALUES,
+  TIMELINE_VALUES,
   type ContactTopic,
   isContactTopic,
 } from "@/lib/contact";
+import { Link as IntlLink } from "@/i18n/routing";
 import {
   formatPlanMessageBlock,
   type PlanForMessage,
@@ -31,6 +35,22 @@ type Props = {
 function topicNeedsPlan(topic: ContactTopic | ""): boolean {
   return topic === "web" || topic === "mobile" || topic === "ecommerce" || topic === "presence";
 }
+
+const TOPIC_KEYS = {
+  web: "topicWeb",
+  restyle: "topicRestyle",
+  ecommerce: "topicEcommerce",
+  portals: "topicPortals",
+  maintenance: "topicMaintenance",
+  presence: "topicPresence",
+  quantis: "topicQuantis",
+  introducer: "topicIntroducer",
+  mobile: "topicMobile",
+  ownmenu: "topicOwnmenu",
+  copilot: "topicCopilot",
+  audit: "topicAudit",
+  other: "topicOther",
+} as const satisfies Record<ContactTopic, string>;
 
 export function ContactForm({
   defaultTopic = "",
@@ -57,6 +77,14 @@ export function ContactForm({
   const [email, setEmail] = useState("");
   const [messageExtra, setMessageExtra] = useState("");
   const [messageOther, setMessageOther] = useState("");
+  const [company, setCompany] = useState("");
+  const [phone, setPhone] = useState("");
+  const [budget, setBudget] = useState("");
+  const [timeline, setTimeline] = useState("");
+  const [decision, setDecision] = useState("");
+  const [consentPrivacy, setConsentPrivacy] = useState(false);
+  const [consentMarketing, setConsentMarketing] = useState(false);
+  const [website, setWebsite] = useState(""); // honeypot
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">(
     "idle",
   );
@@ -121,28 +149,7 @@ export function ContactForm({
   const topicOptions = useMemo(
     () => [
       { value: "" as const, label: t("topicPlaceholder") },
-      ...CONTACT_TOPICS.map((value) => ({
-        value,
-        label: t(
-          value === "web"
-            ? "topicWeb"
-            : value === "mobile"
-              ? "topicMobile"
-              : value === "ecommerce"
-                ? "topicEcommerce"
-                : value === "presence"
-                  ? "topicPresence"
-                  : value === "ownmenu"
-                    ? "topicOwnmenu"
-                    : value === "quantis"
-                      ? "topicQuantis"
-                      : value === "copilot"
-                        ? "topicCopilot"
-                        : value === "audit"
-                          ? "topicAudit"
-                          : "topicOther",
-        ),
-      })),
+      ...CONTACT_TOPICS.map((value) => ({ value, label: t(TOPIC_KEYS[value]) })),
     ],
     [t],
   );
@@ -151,18 +158,10 @@ export function ContactForm({
   const sectionLabel = useMemo(() => defaultSection.trim(), [defaultSection]);
   const visiblePlanLabel = selectedPlan?.name ?? planLabel;
   const hasSelectedTopic = topic !== "" && isContactTopic(topic);
-  const currentTopicLabel = useMemo(() => {
-    if (topic === "web") return t("topicWeb");
-    if (topic === "mobile") return t("topicMobile");
-    if (topic === "ecommerce") return t("topicEcommerce");
-    if (topic === "presence") return t("topicPresence");
-    if (topic === "ownmenu") return t("topicOwnmenu");
-    if (topic === "quantis") return t("topicQuantis");
-    if (topic === "copilot") return t("topicCopilot");
-    if (topic === "audit") return t("topicAudit");
-    if (topic === "other") return t("topicOther");
-    return "";
-  }, [topic, t]);
+  const currentTopicLabel = useMemo(
+    () => (topic && isContactTopic(topic) ? t(TOPIC_KEYS[topic]) : ""),
+    [topic, t],
+  );
 
   const showPlanSelect = topicNeedsPlan(topic) && pricingPlans.length > 0;
 
@@ -195,6 +194,12 @@ export function ContactForm({
       return;
     }
 
+    if (!consentPrivacy) {
+      setErrorMessage(t("errorConsent"));
+      setStatus("error");
+      return;
+    }
+
     const msg = composedMessage.trim();
     if (!msg) {
       setErrorMessage(t("errorMessageEmpty"));
@@ -216,6 +221,14 @@ export function ContactForm({
           plan: selectedPlan?.name ?? planLabel,
           section: sectionLabel,
           locale,
+          company,
+          phone,
+          budget,
+          timeline,
+          decision,
+          consentPrivacy,
+          consentMarketing,
+          website,
         }),
       });
       const data = (await res.json().catch(() => ({}))) as {
@@ -244,6 +257,13 @@ export function ContactForm({
       setMessageExtra("");
       setMessageOther("");
       setSelectedPlanId("");
+      setCompany("");
+      setPhone("");
+      setBudget("");
+      setTimeline("");
+      setDecision("");
+      setConsentPrivacy(false);
+      setConsentMarketing(false);
       setTopic(isContactTopic(defaultTopic) ? defaultTopic : "");
     } catch {
       setErrorMessage(t("errorNetwork"));
@@ -256,7 +276,7 @@ export function ContactForm({
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.4 }}
-      className="space-y-5"
+      className="relative space-y-5"
       onSubmit={onSubmit}
     >
       {draftNotice ? (
@@ -452,6 +472,146 @@ export function ContactForm({
         </div>
       )}
 
+      <div className="grid gap-5 sm:grid-cols-2">
+        <div>
+          <label htmlFor="company" className="block text-sm font-medium text-[var(--light-text)]">
+            {t("company")}
+          </label>
+          <input
+            id="company"
+            name="company"
+            autoComplete="organization"
+            maxLength={200}
+            value={company}
+            onChange={(e) => setCompany(e.target.value)}
+            disabled={status === "loading"}
+            className="mt-1.5 w-full rounded-xl border border-[var(--light-border)] bg-white px-4 py-3 text-[var(--light-text)] shadow-sm outline-none ring-[var(--light-primary)]/40 transition placeholder:text-[var(--light-text-muted)] focus:border-[var(--light-primary)] focus:ring-2 disabled:opacity-60"
+          />
+        </div>
+        <div>
+          <label htmlFor="phone" className="block text-sm font-medium text-[var(--light-text)]">
+            {t("phone")}
+          </label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            autoComplete="tel"
+            maxLength={40}
+            value={phone}
+            onChange={(e) => setPhone(e.target.value)}
+            disabled={status === "loading"}
+            className="mt-1.5 w-full rounded-xl border border-[var(--light-border)] bg-white px-4 py-3 text-[var(--light-text)] shadow-sm outline-none ring-[var(--light-primary)]/40 transition placeholder:text-[var(--light-text-muted)] focus:border-[var(--light-primary)] focus:ring-2 disabled:opacity-60"
+          />
+        </div>
+      </div>
+      <div className="grid gap-5 sm:grid-cols-3">
+        <div>
+          <label htmlFor="budget" className="block text-sm font-medium text-[var(--light-text)]">
+            {t("budget")}
+          </label>
+          <select
+            id="budget"
+            name="budget"
+            value={budget}
+            onChange={(e) => setBudget(e.target.value)}
+            disabled={status === "loading"}
+            className="mt-1.5 w-full rounded-xl border border-[var(--light-border)] bg-white px-4 py-3 text-[var(--light-text)] shadow-sm outline-none ring-[var(--light-primary)]/40 transition placeholder:text-[var(--light-text-muted)] focus:border-[var(--light-primary)] focus:ring-2 disabled:opacity-60"
+          >
+            <option value="">{t("budgetPlaceholder")}</option>
+            {BUDGET_VALUES.map((v) => (
+              <option key={v} value={v}>
+                {t(`budgetOptions.${v}`)}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div>
+          <label htmlFor="timeline" className="block text-sm font-medium text-[var(--light-text)]">
+            {t("timeline")}
+          </label>
+          <select
+            id="timeline"
+            name="timeline"
+            value={timeline}
+            onChange={(e) => setTimeline(e.target.value)}
+            disabled={status === "loading"}
+            className="mt-1.5 w-full rounded-xl border border-[var(--light-border)] bg-white px-4 py-3 text-[var(--light-text)] shadow-sm outline-none ring-[var(--light-primary)]/40 transition placeholder:text-[var(--light-text-muted)] focus:border-[var(--light-primary)] focus:ring-2 disabled:opacity-60"
+          >
+            <option value="">{t("timelinePlaceholder")}</option>
+            {TIMELINE_VALUES.map((v) => (
+              <option key={v} value={v}>
+                {t(`timelineOptions.${v}`)}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div>
+          <label htmlFor="decision" className="block text-sm font-medium text-[var(--light-text)]">
+            {t("decision")}
+          </label>
+          <select
+            id="decision"
+            name="decision"
+            value={decision}
+            onChange={(e) => setDecision(e.target.value)}
+            disabled={status === "loading"}
+            className="mt-1.5 w-full rounded-xl border border-[var(--light-border)] bg-white px-4 py-3 text-[var(--light-text)] shadow-sm outline-none ring-[var(--light-primary)]/40 transition placeholder:text-[var(--light-text-muted)] focus:border-[var(--light-primary)] focus:ring-2 disabled:opacity-60"
+          >
+            <option value="">{t("decisionPlaceholder")}</option>
+            {DECISION_VALUES.map((v) => (
+              <option key={v} value={v}>
+                {t(`decisionOptions.${v}`)}
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+
+      <div className="space-y-3 rounded-xl border border-[var(--light-border)] bg-[var(--light-surface)] p-4">
+        <label className="flex items-start gap-3 text-sm text-[var(--light-text)]">
+          <input
+            type="checkbox"
+            name="consentPrivacy"
+            required
+            checked={consentPrivacy}
+            onChange={(e) => setConsentPrivacy(e.target.checked)}
+            disabled={status === "loading"}
+            className="mt-0.5 h-4 w-4 shrink-0 accent-[var(--light-primary)]"
+          />
+          <span>
+            {t("consentPrivacyBefore")}
+            <IntlLink href="/privacy" className="font-semibold underline">
+              {t("consentPrivacyLink")}
+            </IntlLink>
+            {t("consentPrivacyAfter")}
+          </span>
+        </label>
+        <label className="flex items-start gap-3 text-sm text-[var(--light-text)]">
+          <input
+            type="checkbox"
+            name="consentMarketing"
+            checked={consentMarketing}
+            onChange={(e) => setConsentMarketing(e.target.checked)}
+            disabled={status === "loading"}
+            className="mt-0.5 h-4 w-4 shrink-0 accent-[var(--light-primary)]"
+          />
+          <span>{t("consentMarketing")}</span>
+        </label>
+      </div>
+
+      <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+        <label htmlFor="website-hp">Website</label>
+        <input
+          id="website-hp"
+          name="website"
+          tabIndex={-1}
+          autoComplete="off"
+          value={website}
+          onChange={(e) => setWebsite(e.target.value)}
+        />
+      </div>
+
       <button
         type="submit"
         disabled={status === "loading"}
@@ -459,6 +619,8 @@ export function ContactForm({
       >
         {status === "loading" ? t("submitting") : t("submit")}
       </button>
+
+      <p className="text-xs text-[var(--light-text-muted)]">{t("replyPromise")}</p>
 
       {status === "success" ? (
         <p className="text-sm font-medium text-[var(--light-primary)]" role="status">

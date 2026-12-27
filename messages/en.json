@@ -2,22 +2,22 @@
   "meta": {
     "defaultTitle": "QC Tech | Web, E-commerce & Mobile",
     "defaultDescription": "The digital studio based in the UK, built to work globally.",
-    "servicesTitle": "Services",
-    "servicesDescription": "Websites, mobile apps and SEO focused on ROI for UK and Italian clients.",
-    "visionTitle": "Vision",
-    "visionDescription": "Technical scalability, evolving architectures and product roadmap for QC Tech.",
-    "contactsTitle": "Contact",
-    "contactsDescription": "Request a quote or a free website audit from Quantum Code Technologies Ltd."
+    "servicesTitle": "Web Design & Client Portals in Bishop's Stortford",
+    "servicesDescription": "Websites from £900, client portals and workflow automation from £10,000. Based in Bishop's Stortford, serving Hertfordshire, London and Cambridge.",
+    "visionTitle": "About QC Tech: Web Studio in Bishop's Stortford",
+    "visionDescription": "Who we are: Quantum Code Technologies Ltd, a UK company based in Bishop's Stortford, serving Hertfordshire, London and Cambridge.",
+    "contactsTitle": "Contact QC Tech: Request a Web Design Quote",
+    "contactsDescription": "Request a quote or a free website audit from Quantum Code Technologies Ltd, based in Bishop's Stortford and serving Hertfordshire, London and Cambridge."
   },
   "nav": {
     "home": "Home",
     "services": "Services",
-    "vision": "Vision",
+    "vision": "About",
     "faq": "FAQ",
     "blog": "Blog",
     "projects": "Projects",
     "copilot": "Copilot Ltd",
-    "copilotBadge": "New",
+    "copilotBadge": "Waitlist",
     "freeAudit": "Free audit",
     "contacts": "Contact",
     "privacy": "Privacy Policy",
@@ -29,7 +29,13 @@
     "navLabel": "Navigation",
     "openMenu": "Open menu",
     "langIt": "IT",
-    "langEn": "EN"
+    "langEn": "EN",
+    "pricing": "Pricing",
+    "introducer": "Client Introducer",
+    "process": "Process",
+    "sectors": "Sectors",
+    "auditCta": "Free Website Audit",
+    "more": "More"
   },
   "footer": {
     "careers": "Careers",
@@ -38,7 +44,8 @@
     "companyNo": "Company No. 17317573",
     "registered": "Registered in the United Kingdom",
     "ico": "ICO registration ZC288640",
-    "terms": "Terms & Conditions"
+    "terms": "Terms & Conditions",
+    "area": "Based in Bishop's Stortford, serving Hertfordshire, London and Cambridge."
   },
   "common": {
     "scrollToTop": "Back to top",
@@ -80,137 +87,52 @@
     "statusClosed": "Chat closed"
   },
   "hero": {
-    "headline": "Websites and redesigns for UK businesses. With a quote that won't change.",
-    "headlineLead": "Websites and redesigns for UK businesses.",
-    "headlineEmphasis": "With a quote that won't change.",
-    "ctaPrimary": "Request a quote",
-    "ctaSecondary": "Free website audit",
-    "availability": "Taking on new projects",
-    "intro": "Websites, web apps and e-commerce for studios, trades and restaurants.",
+    "headline": "Websites that bring enquiries. Systems that save time.",
+    "badge": "Websites · Client Portals · Automation",
+    "headlineA": "Websites that bring",
+    "headlineAEm": "enquiries.",
+    "headlineB": "Systems that",
+    "headlineBEm": "save time.",
+    "intro": "We design clear, mobile-friendly websites and build practical systems for local businesses across Hertfordshire, London and Cambridge, so you can get more enquiries, spend less time on admin and focus on your work.",
+    "ctaPrimary": "Get Your Free Website Audit",
+    "ctaSecondary": "See portals & automation",
+    "reply": "Reply within 48 working hours.",
     "trust": [
-      "UK company registered in Bishop's Stortford",
-      "Serving Hertfordshire, Cambridge and London",
-      "Reply within 48 hours"
-    ],
-    "chipsLabel": "Use cases",
-    "chips": [
       {
-        "id": "web",
-        "label": "Website",
-        "support": "Landing, brochure or corporate: a clear site that explains who you are and asks for the right action."
+        "title": "UK company",
+        "sub": "based in Bishop's Stortford"
       },
       {
-        "id": "restyle",
-        "label": "Restyle",
-        "support": "We refresh the site you already have: structure, copy and look, without starting from scratch."
+        "title": "Serving Hertfordshire,",
+        "sub": "London and Cambridge"
       },
       {
-        "id": "ecommerce",
-        "label": "E-commerce",
-        "support": "Catalogue, payments and checkout built to sell, not just to display products."
-      },
-      {
-        "id": "app",
-        "label": "Mobile app",
-        "support": "An iOS and Android app from MVP to a live product, with one team."
+        "title": "Clear pricing,",
+        "sub": "set out in writing"
       }
-    ]
+    ],
+    "cards": [
+      {
+        "title": "More Enquiries",
+        "sub": "From your website"
+      },
+      {
+        "title": "Portals & Automation",
+        "sub": "Less manual work"
+      },
+      {
+        "title": "Faster Responses",
+        "sub": "Bookings, forms & CRM"
+      }
+    ],
+    "tagline": "Websites that bring enquiries. Systems that save time.",
+    "portalsSub": "When requests, bookings and admin outgrow email and spreadsheets, we build client portals and automation around the way you work.",
+    "ctaWork": "View our work"
   },
   "home": {
-    "services": {
-      "title": "Services",
-      "intro": "Seven lines of work, with starting prices. Every quote is tailored.",
-      "cursor": "Discover →",
-      "rows": [
-        {
-          "id": "web",
-          "title": "Websites",
-          "description": "Landing, brochure, brochure pro or corporate, from a first page to a full site.",
-          "fromPrice": "from £480",
-          "previewAlt": "Website example",
-          "tags": [
-            "Landing",
-            "Business site",
-            "Corporate"
-          ]
-        },
-        {
-          "id": "restyle",
-          "title": "Website restyle",
-          "description": "A redesign of the site you already have: content, structure and look.",
-          "fromPrice": "from £350",
-          "previewAlt": "Before and after restyle example",
-          "tags": [
-            "New design",
-            "Reworked structure",
-            "Updated content"
-          ]
-        },
-        {
-          "id": "ecommerce",
-          "title": "E-commerce",
-          "description": "Custom stores, catalogue and checkout. Base or Advanced depending on the catalogue.",
-          "fromPrice": "from £3,200",
-          "previewAlt": "Online store example",
-          "tags": [
-            "Catalogue",
-            "Checkout",
-            "Base or Advanced"
-          ]
-        },
-        {
-          "id": "app",
-          "title": "Mobile apps",
-          "description": "MVP or standard apps for iOS and Android, delivered by one team.",
-          "fromPrice": "from £6,500",
-          "previewAlt": "App screens example",
-          "tags": [
-            "iOS",
-            "Android",
-            "MVP or Standard"
-          ]
-        },
-        {
-          "id": "webapp",
-          "title": "Web apps and portals",
-          "description": "Bespoke tools and portals. Scope and price are set in the quote.",
-          "fromPrice": "from £8,000",
-          "previewAlt": "Dashboard example",
-          "tags": [
-            "Portals",
-            "Custom tools",
-            "MVP"
-          ]
-        },
-        {
-          "id": "seo",
-          "title": "Visibility on Google and AI",
-          "description": "Monthly SEO Base. AEO and GEO only as add-ons alongside SEO, with no guarantee of appearing in AI answers.",
-          "fromPrice": "from £500/month",
-          "previewAlt": "Search visibility example",
-          "tags": [
-            "SEO Base",
-            "AEO (add-on)",
-            "GEO (add-on)"
-          ]
-        },
-        {
-          "id": "maintenance",
-          "title": "Website maintenance",
-          "description": "Monthly plan: security updates, monitoring, content changes and bug fixes.",
-          "fromPrice": "from £90/month",
-          "previewAlt": "Maintenance panel example",
-          "tags": [
-            "Security updates",
-            "Monitoring",
-            "Bug fixes"
-          ]
-        }
-      ]
-    },
     "projects": {
       "title": "Work",
-      "intro": "Websites and apps built for our clients, and the SaaS products we develop ourselves.",
+      "intro": "Example sites that show the type of work we do, and the SaaS products we develop ourselves.",
       "ownProductBadge": "QC Tech product",
       "productsTitle": "QC Tech products",
       "productsIntro": "SaaS platforms developed by QC Tech.",
@@ -221,7 +143,7 @@
       "productLabel": "Product type",
       "clientLabel": "Client type",
       "descriptionLabel": "Description",
-      "realizedTitle": "Sites we have built",
+      "realizedTitle": "Example sites",
       "labels": {
         "quipalermo": "QuiPalermo",
         "hotel-boutique": "Boutique hotel",
@@ -236,146 +158,46 @@
         "educazione-cinofila": "Dog training",
         "ambulatorio-veterinario": "Veterinary clinic",
         "centro-cinofilo-demo": "Dog centre"
-      }
-    },
-    "method": {
-      "title": "How we work",
-      "intro": "Four steps, from the first conversation to support after launch.",
-      "steps": [
-        {
-          "title": "Listen",
-          "body": "Understand goals, constraints and who will use the site or app."
-        },
-        {
-          "title": "Propose",
-          "body": "A clear proposal: scope, timeline and a starting price."
-        },
-        {
-          "title": "Build",
-          "body": "We build, show progress and adjust where it matters."
-        },
-        {
-          "title": "Launch and support",
-          "body": "Go-live, handover and support after launch."
-        }
-      ]
-    },
-    "plans": {
-      "title": "Plans",
-      "intro": "Starting prices. Every quote is tailored.",
-      "cta": "Request a quote",
-      "promoLabel": "Welcome offer",
-      "tabs": [
-        {
-          "id": "web",
-          "label": "Website",
-          "fromPrice": "from £480",
-          "note": "Landing, brochure, brochure pro or corporate.",
-          "items": [
-            {
-              "name": "Landing",
-              "price": "from £900"
-            },
-            {
-              "name": "Brochure",
-              "oldPrice": "£1,200",
-              "price": "from £480",
-              "promo": true
-            },
-            {
-              "name": "Brochure Pro",
-              "price": "from £2,800"
-            },
-            {
-              "name": "Corporate",
-              "price": "from £8,000"
-            }
-          ]
-        },
-        {
-          "id": "restyle",
-          "topic": "web",
-          "label": "Website restyle",
-          "fromPrice": "from £350",
-          "note": "Redesign of your existing website or e-commerce: content, structure and look.",
-          "items": [
-            {
-              "name": "Website restyle",
-              "oldPrice": "£700",
-              "price": "from £350",
-              "promo": true
-            },
-            {
-              "name": "E-commerce restyle",
-              "price": "quote on request"
-            }
-          ]
-        },
-        {
-          "id": "mobile",
-          "label": "Mobile app",
-          "fromPrice": "from £6,500",
-          "note": "MVP or standard apps for iOS and Android.",
-          "items": [
-            {
-              "name": "MVP",
-              "price": "from £6,500"
-            },
-            {
-              "name": "Standard",
-              "price": "from £12,000"
-            }
-          ]
-        },
-        {
-          "id": "ecommerce",
-          "label": "E-commerce",
-          "fromPrice": "from £3,200",
-          "note": "Base or Advanced depending on the catalogue.",
-          "items": [
-            {
-              "name": "Base",
-              "price": "from £3,200"
-            },
-            {
-              "name": "Advanced",
-              "price": "from £6,500"
-            }
-          ]
-        },
-        {
-          "id": "presence",
-          "label": "Digital presence",
-          "fromPrice": "from £75 / month",
-          "note": "Monthly packages, separate from website maintenance.",
-          "items": [
-            {
-              "name": "Starter",
-              "price": "£75 / month"
-            },
-            {
-              "name": "Digital Presence",
-              "price": "£100 / month"
-            }
-          ]
-        }
-      ]
+      },
+      "demoNote": "Some of these are concept or demo sites we built to show our approach, not live client projects."
     },
     "faq": {
       "title": "Frequently asked questions",
       "allLink": "All FAQs"
     },
-    "finalCta": {
-      "title": "Let’s talk about your project",
-      "body": "Request a quote or message us on WhatsApp.",
-      "quote": "Request a quote",
-      "whatsapp": "WhatsApp"
+    "sectors": {
+      "title": "Who we work with",
+      "intro": "Local businesses and professional firms across Hertfordshire, London and Cambridge, from our base in Bishop's Stortford.",
+      "items": [
+        {
+          "title": "Hospitality",
+          "body": "Restaurants, hotels and B&Bs: a clear site, digital menu and online enquiries."
+        },
+        {
+          "title": "Chauffeur and transport",
+          "body": "Chauffeur hire and transport firms: a site that explains the service and takes booking requests."
+        },
+        {
+          "title": "Removals",
+          "body": "Removal companies: a site that explains the service and takes quote requests."
+        },
+        {
+          "title": "Local services",
+          "body": "Trades and local service businesses: be found locally and make it easy to get in touch."
+        },
+        {
+          "title": "Clinics, practices and professional firms",
+          "body": "Clinics, practices and professional firms: a clear site and client enquiries handled in one place."
+        }
+      ],
+      "cta": "Get a free website audit",
+      "allLink": "See all sectors"
     }
   },
   "pricingWeb": {
     "eyebrow": "Professional website",
     "title": "The right site for every stage of growth.",
-    "description": "From a high-converting landing page to a full corporate site, fixed price, no surprises.",
+    "description": "From a landing page to a full corporate site. Starting prices are public and the final price is set in a written quote. We reply within 48 working hours and never share your details.",
     "cta": "Request a quote: Website",
     "plans": [
       {
@@ -400,7 +222,7 @@
         "bullets": [
           "Up to 5 pages (Home, About, Services, Blog, Contact)",
           "Custom design: no templates",
-          "On-page SEO and Core Web Vitals",
+          "On-page SEO and a speed check",
           "Mobile-first and SSL included",
           "CMS option available"
         ]
@@ -536,13 +358,13 @@
     ]
   },
   "contactForm": {
-    "topicPlaceholder": "Select a topic",
-    "topicWeb": "Professional website",
+    "topicPlaceholder": "Select a service",
+    "topicWeb": "Websites (new site)",
     "topicMobile": "Mobile app (RN / Flutter)",
-    "topicEcommerce": "E-commerce / inventory",
-    "topicPresence": "Digital Presence Management",
+    "topicEcommerce": "E-commerce",
+    "topicPresence": "Google Business Profile & digital presence",
     "topicOwnmenu": "OwnMenu (digital menu)",
-    "topicQuantis": "Quantis PA (Personal Assistant)",
+    "topicQuantis": "Q.U.A.N.T.I.S. P.A. (AI assistant)",
     "topicCopilot": "Copilot Ltd (set up a UK Ltd)",
     "topicAudit": "Free website audit",
     "topicOther": "Other",
@@ -566,22 +388,58 @@
     "selectPlanPlaceholder": "Select",
     "messageDetailsLabel": "Additional details (optional)",
     "messagePlanIncluded": "Plan summary (included in your message)",
-    "topicWord": "topic"
+    "topicWord": "topic",
+    "topicRestyle": "Website restyle",
+    "topicPortals": "Portals & Automation (web apps, portals)",
+    "topicMaintenance": "Maintenance",
+    "topicIntroducer": "Client Introducer",
+    "company": "Company (optional)",
+    "phone": "Phone (optional)",
+    "budget": "Budget range (optional)",
+    "budgetPlaceholder": "Select",
+    "budgetOptions": {
+      "lt1k": "Under £1,000",
+      "1to3k": "£1,000 – £3,000",
+      "3to10k": "£3,000 – £10,000",
+      "gt10k": "Over £10,000",
+      "unsure": "Not sure yet"
+    },
+    "timeline": "When do you want to start? (optional)",
+    "timelinePlaceholder": "Select",
+    "timelineOptions": {
+      "asap": "As soon as possible",
+      "1to3m": "In 1–3 months",
+      "3to6m": "In 3–6 months",
+      "explore": "Just exploring"
+    },
+    "decision": "Who decides? (optional)",
+    "decisionPlaceholder": "Select",
+    "decisionOptions": {
+      "me": "I decide",
+      "shared": "I decide together with others",
+      "other": "Someone else decides"
+    },
+    "consentPrivacyBefore": "I have read the ",
+    "consentPrivacyLink": "Privacy Policy",
+    "consentPrivacyAfter": " and agree to be contacted about this request. *",
+    "consentMarketing": "I would also like to receive occasional news and offers from QC Tech by email (optional, separate from the above; you can withdraw at any time).",
+    "errorConsent": "Please confirm you have read the Privacy Policy.",
+    "replyPromise": "We reply within 48 working hours."
   },
   "contactsPage": {
     "eyebrow": "Contact",
-    "title": "Let’s talk about your next release",
-    "intro": "We respond from the UK and Italy. Share your stack, target market and urgency, we’ll prepare a clear proposal.",
+    "title": "Let’s talk about your project",
+    "intro": "Tell us what you need. We reply within 48 working hours with a clear next step. Based in Bishop's Stortford, serving Hertfordshire, London and Cambridge.",
     "addressLabel": "Registered office",
     "formTitle": "Request form",
     "formHint": "Submissions are sent securely to our team by email.",
     "socialProof": {
-      "guarantee": "Reply within 48 hours",
+      "guarantee": "Reply within 48 working hours",
       "freeQuote": "Free quote, no commitment"
     }
   },
   "ctaBanner": {
-    "text": "Ready to start? Request a free quote. We reply within 48 hours.",
+    "text": "Ready to start? Request a free quote. We reply within 48 working hours.",
     "cta": "Get a Quote"
   },
   "Contact": {
@@ -595,16 +453,16 @@
       "satTime": "Closed",
       "sun": "Sunday",
       "sunTime": "Closed",
-      "note": "We reply to emails and WhatsApp messages within 48 hours, even outside office hours."
+      "note": "We reply to emails and WhatsApp messages within 48 working hours, even outside office hours."
     }
   },
   "servicesPage": {
     "eyebrow": "Services",
-    "title": "ROI-first: technology in service of the business",
-    "intro": "Every offer is structured to reduce risk, speed up time-to-value and tie marketing spend to measurable outcomes.",
+    "title": "Web design, client portals and automation for local businesses",
+    "intro": "Two clear paths: a professional website, or a custom system that takes the admin off your plate. Starting prices are public; the final price is set in a written quote. Based in Bishop's Stortford, serving Hertfordshire, London and Cambridge.",
     "sectorsEyebrow": "Active collaborations",
     "sectorsTitle": "Sectors we work with",
-    "sectorsIntro": "We actively partner with operating businesses: websites, portals, integrations and digital tools shipped to production in these verticals.",
+    "sectorsIntro": "Websites, portals, integrations and digital tools for businesses in these sectors.",
     "sectors": [
       {
         "id": "hotel",
@@ -612,7 +470,7 @@
         "title": "Hospitality & direct booking",
         "description": "Projects for hotels and B&Bs: booking engines, multilingual sites, upsells and integrations with channel managers / PMS.",
         "bullets": [
-          "Fast, mobile-first sites for local and international search",
+          "Mobile-first sites for local and international search",
           "Booking flows and forms with conversion tracking",
           "Hospitality SEO and seasonal content (offers, events)"
         ]
@@ -658,7 +516,7 @@
         "bullets": [
           "Corporate sites with case studies, team and practice areas",
           "Landing pages for services, webinars and qualified lead capture",
-          "Blog, resources and SEO for B2B niche positioning"
+          "Blog, resources and SEO for B2B niches"
         ]
       },
       {
@@ -676,7 +534,7 @@
         "id": "veterinario",
         "label": "Healthcare & Veterinary",
         "title": "Clinics, medical & veterinary practices",
-        "description": "Experience with healthcare facilities and veterinary clinics: institutional sites, bookings, patient education and privacy-aware design.",
+        "description": "Sites for healthcare facilities and veterinary clinics: institutional sites, bookings, patient education and privacy-aware design.",
         "bullets": [
           "Clear sites for services, hours, emergencies and departments",
           "Appointment request forms and reminders where applicable",
@@ -684,8 +542,8 @@
         ]
       }
     ],
-    "pastSectorsTitle": "Industries we've worked in",
-    "pastSectorsIntro": "Projects shipped to production, proof that we deliver in these verticals, not just plan.",
+    "pastSectorsTitle": "Example projects by sector",
+    "pastSectorsIntro": "Anonymised examples of the kind of project we take on in each sector. This is not a client list: ask us for details on any of them.",
     "pastSectors": [
       {
         "id": "ristorazione",
@@ -725,16 +583,16 @@
     "welcome": {
       "eyebrow": "Welcome offer",
       "title": "Websites and restyles at a launch price for our first 50 clients",
-      "body": "Sign your project contract together with the monthly Basic maintenance plan and get:",
+      "body": "Aimed at professionals, micro-businesses, startups and local businesses starting online. Sign your project contract together with the monthly Basic maintenance plan and get:",
       "items": [
         {
           "label": "Website",
-          "price": "from £480",
+          "price": "£480",
           "note": "instead of £1,200 (−60%)"
         },
         {
           "label": "Website restyle",
-          "price": "from £350",
+          "price": "£350",
           "note": "instead of £700 (−50%)"
         },
         {
@@ -835,12 +693,13 @@
     "body": "Invalid body",
     "fields": "Required fields missing or invalid.",
     "emailInvalid": "Invalid email address.",
-    "sendFailed": "Could not send. Please try again later."
+    "sendFailed": "Could not send. Please try again later.",
+    "consent": "Please confirm you have read the Privacy Policy."
   },
   "Metadata": {
-    "title": "Web Design in Bishop's Stortford, Cambridge & London | QC Tech",
-    "description": "New websites and redesigns for studios, trades and restaurants in Bishop's Stortford, Cambridge and London, with a quote that doesn't change halfway through.",
-    "keywords": "web agency UK, web development Hertfordshire, app development UK, e-commerce UK Italy, web agency Bishop's Stortford, React Native app UK, Next.js development UK, Italian web agency UK"
+    "title": "Web Design in Bishop's Stortford, serving London & Cambridge | QC Tech",
+    "description": "New websites and redesigns for studios, trades and restaurants. Based in Bishop's Stortford, serving London and Cambridge. Written quote, no surprises.",
+    "keywords": "web agency UK, web development Hertfordshire, web design London, web design Cambridge, app development UK, e-commerce UK Italy, web agency Bishop's Stortford, React Native app UK, Next.js development UK, Italian web agency UK"
   },
   "Hero": {
     "badge": "UK · Italy · Digital Studio",
@@ -862,11 +721,11 @@
   "Services": {
     "web": {
       "title": "Websites that generate leads",
-      "description": "From landing pages to full corporate sites. Built to rank on Google and convert visitors into enquiries. Performance-first, mobile-first, SEO-first."
+      "description": "From landing pages to full corporate sites. Designed to be found in local search and to turn visitors into enquiries. Mobile-friendly and with a search-ready structure."
     },
     "ecommerce": {
       "title": "E-commerce built to sell",
-      "description": "Online stores optimised for conversion. UX, speed, and checkout flows designed to reduce abandonment and increase average order value."
+      "description": "Online stores built around catalogue, checkout and stock. UX and checkout flows designed to reduce abandoned baskets."
     },
     "mobile": {
       "title": "Mobile apps with AI integration",
@@ -884,85 +743,100 @@
     "cta": "Request a free website audit via the contact form. No commitment."
   },
   "FAQ": {
-    "title": "Frequently asked questions",
-    "ctaTitle": "Ready to start? Request a free quote. We reply within 48 hours.",
-    "ctaBody": "The free website audit is a review of your current site, requested through the form on our free audit page. Within 48 hours we send you a short video walkthrough and a written summary of what is stopping conversions, with no obligation.",
+    "title": "Website and portal FAQs: prices, timelines and how we work",
+    "ctaTitle": "Ready to start? Request a free quote. We reply within 48 working hours.",
+    "ctaBody": "The free website audit is a review of your current site, requested through the form on our free audit page. Within 48 working hours we send you a short video walkthrough and a written summary of what is stopping conversions, with no obligation.",
     "ctaButton": "Get a Quote",
     "q1": "How much does a website cost?",
-    "a1": "Our websites start from £900 for a landing page, from £1,200 for a business website, from £8,000 for a corporate platform. Every project gets a personalised quote.",
+    "a1": "Landing pages start from £900. Our Welcome offer is £480 for professionals, micro-businesses, startups and local businesses starting online: it is open to our first 50 clients, together with the Basic maintenance plan (minimum 24 months) and a defined, agreed scope. Outside the offer, brochure sites start from £1,200, Brochure Pro (for structured SMEs) from £2,800 and corporate sites from £8,000. Web apps and portals start from £10,000. Every project gets a written quote.",
     "q2": "Do you work with Italian companies?",
-    "a2": "Yes. We operate across both UK and Italy. We handle IT and EN content, UK GDPR and EU GDPR compliance, and billing in both GBP and EUR.",
+    "a2": "Yes. We work with clients in the UK and in Italy. We handle IT and EN content and build with UK GDPR and EU GDPR requirements in mind. Prices are in pounds sterling; the Italian site shows indicative euro amounts, and the written quote is what counts.",
     "q3": "What is a free site audit?",
-    "a3": "The free website audit is a review of your current site, requested through the form on our free audit page. Within 48 hours we send you a short video walkthrough and a written summary of what is stopping conversions, with no obligation.",
+    "a3": "The free website audit is a review of your current site, requested through the form on our free audit page. Within 48 working hours we send you a short video walkthrough and a written summary of what is stopping conversions, with no obligation.",
     "q4": "How long does a website project take?",
     "a4": "Landing pages: 1–2 weeks. Full websites: 4–8 weeks. E-commerce: 6–12 weeks. Mobile apps: 3–6 months depending on complexity.",
     "q5": "What technologies do you use?",
     "a5": "Next.js, React Native, Tailwind CSS, TypeScript, Supabase, and AI integrations (OpenAI, Google Vision). We choose the right tool for each project, not the trendy one.",
     "q6": "How do I get started with a website for my business?",
-    "a6": "The first step is to describe your project through the contact form: we reply within 48 hours with a clear proposal, with no obligation.",
+    "a6": "The first step is to describe your project through the contact form: we reply within 48 working hours with a clear proposal, with no obligation.",
     "q7": "I want to start a business, do I need a website from day one?",
     "a7": "Not necessarily, but having a professional digital presence from the start significantly increases credibility with potential clients, investors and partners. Even a well-built landing page with your offer, contact details and a clear call to action can generate enquiries immediately. We can have you online within 1–2 weeks.",
     "q8": "What is the difference between a website and a web application?",
     "a8": "A website presents information, it's what users read and browse. A web application allows users to interact, log in, manage data, make purchases or perform actions. Most modern businesses need a hybrid: a site that looks great and also performs actions like booking, purchasing or account management. We build both.",
     "q9": "How do I choose the right agency to build my website or app?",
-    "a9": "Look for three things: a clear portfolio with real results, transparent pricing with no hidden costs, and a team that asks about your business goals before talking about technology. Be cautious of agencies that lead with tools and frameworks rather than outcomes. We always start from the business problem, not the tech stack.",
+    "a9": "Look for three things: a clear portfolio that explains what was built and why, transparent pricing with no hidden costs, and a team that asks about your business goals before talking about technology. Be cautious of agencies that lead with tools and frameworks rather than outcomes. We always start from the business problem, not the tech stack.",
     "q10": "Can you redesign my existing website without losing my Google ranking?",
     "a10": "Yes, and this is critical. A redesign done without SEO care can destroy years of ranking. We conduct a full SEO audit before any redesign, preserve all existing URLs or set up correct redirects, and transfer all structured data and metadata. Your Google visibility is protected throughout the process.",
     "q11": "Do you offer website maintenance after launch?",
-    "a11": "Yes. We offer monthly maintenance plans starting from £90/month covering security updates, performance monitoring, content changes, bug fixes and uptime checks. Long-term clients also get priority response times. A website without maintenance is a liability, we make sure yours stays fast, secure and up to date.",
+    "a11": "Yes. We offer monthly maintenance plans starting from £90/month. Plans cover security updates, performance monitoring, content changes and bug fixes, and the scope grows with the plan: £90, £160, £280 or £500 a month for websites. Web apps and apps have their own plans (£220, £380 or £650 a month). A website without maintenance degrades over time: we take care of keeping yours up to date and monitored.",
     "q12": "Can you integrate AI into my website or app?",
     "a12": "Absolutely. AI integration is one of our core strengths. We implement AI for: intelligent chatbots and customer service automation, content analysis and moderation, personalisation engines, predictive search, image recognition, and automated reporting. We use OpenAI, Google AI, and custom models depending on the use case, always where it genuinely adds business value.",
     "q13": "What is an MVP and do I need one for my app idea?",
     "a13": "An MVP (Minimum Viable Product) is the smallest version of your app that delivers real value to users and allows you to test market demand before investing in the full product. For most new app ideas, starting with an MVP is the right approach, it reduces risk, speeds up time to market, and generates real user feedback. We specialise in building focused, well-engineered MVPs that are designed to scale.",
     "q14": "How do you handle data privacy and GDPR compliance?",
-    "a14": "All our projects are built with privacy by design. We implement cookie consent management, privacy policies, data minimisation principles, and secure data handling from day one. For UK clients we follow UK GDPR; for EU clients we follow EU GDPR; for global clients we apply the stricter of the two as a baseline. We also advise on which data processors and third-party services are compliant.",
+    "a14": "We design with privacy in mind from day one: cookie consent, privacy policies, data minimisation and careful handling of personal data. For UK clients we work to UK GDPR; for EU clients to EU GDPR; for clients in both we apply the stricter of the two as a baseline. We help you choose data processors and third-party services with suitable safeguards. We are not a law firm: legal compliance also depends on how your business uses the data, so we recommend checking it with your adviser.",
     "q15": "What makes QC Tech different from other web agencies?",
-    "a15": "Three things: we operate across UK and Italy with a distributed senior team, which means no single point of failure and broad market knowledge. We build with modern, production-grade technology, not WordPress templates or drag-and-drop builders. And we measure success by business outcomes, leads generated, conversion rates, revenue, not just by delivering a file. We don't disappear after launch.",
+    "a15": "Three things: we operate across UK and Italy with a small team working between England and Italy, so we know both markets. We build with modern, production-grade technology, not WordPress templates or drag-and-drop builders. And we measure success by business outcomes, leads generated, conversion rates, revenue, not just by delivering a file. We don't disappear after launch.",
     "q16": "Can the price change during the project?",
     "a16": "No. The quote we agree in writing is what you pay. If you ask for something outside it, we quote that separately and you decide before we start it.",
     "q17": "Where are you based? Can I visit your office?",
-    "a17": "We are a UK company registered in Bishop's Stortford and we work with businesses in Hertfordshire, Cambridge and London. We don't have a walk-in studio: we work by video call, phone and email, and you follow every step on a preview link.",
+    "a17": "We are a UK company based in Bishop's Stortford, serving businesses in Hertfordshire, London and Cambridge. We don't have a walk-in studio in any of these places: we work by video call, phone and email, and you follow every step on a preview link.",
     "q18": "Will my website show up on Google in my area?",
     "a18": "We write and build each page for the searches your customers make in your area, and set up Google Search Console and your Google Business Profile. Rankings also depend on reviews and on other sites mentioning you, which takes months, so we don't promise positions.",
     "q19": "Do you make digital menus for restaurants?",
     "a19": "Yes. A digital QR menu in your colours, in English and Italian if you need it, costs £29 a month with up to 2 updates a month and a minimum of 6 months. Set-up is £149, or £75 if we also build your website. You can have it even if you already have a website.",
     "q20": "Can you add a client area, online booking or connect a shop to our stock?",
-    "a20": "Yes. Client portals, booking flows and integrations with stock, ERP or marketplaces are quoted after a call, because the price depends on what they need to do."
+    "a20": "Yes. Client portals, booking flows and integrations with stock, ERP or marketplaces are quoted after a call, because the price depends on what they need to do.",
+    "q21": "How much does a portal or web app cost?",
+    "a21": "Portals and web apps start from £10,000, for companies with processes, bookings, CRM or client areas. We start with a paid discovery, then agree a defined scope in writing, so the quote does not change if the scope does not.",
+    "q22": "How much does website maintenance cost?",
+    "a22": "Website maintenance is £90, £160, £280 or £500 a month, depending on the plan. Web apps and apps have their own plans (£220, £380 or £650 a month). Plans are chosen in the quote.",
+    "q23": "How much is Q.U.A.N.T.I.S. P.A.?",
+    "a23": "Q.U.A.N.T.I.S. P.A., our AI assistant for your website, starts from £79 a month. The final price depends on the setup, and we confirm it in the quote.",
+    "q24": "What is the Client Introducer programme?",
+    "a24": "If you know a business that needs a website, portal or automation, you can introduce it to QC Tech and earn a commission on each signed project: 10% up to £999, 15% from £1,000 to £2,799, 20% from £2,800 to £7,999, 25% from £8,000 to £9,999 and 30% from £10,000. We confirm each lead in writing within 48 working hours.",
+    "metaTitle": "FAQ: Website Prices, Timelines and Client Portals",
+    "metaDescription": "Answers on website prices from £900, portals from £10,000, timelines and maintenance. Based in Bishop's Stortford, serving Hertfordshire, London, Cambridge."
   },
   "FinalCTA": {
     "headline": "Ready to turn your site into a client machine?",
-    "subheadline": "Request a free website audit through the contact form. We'll tell you in writing, within 48 hours, what's holding your site back, no commitment.",
+    "subheadline": "Request a free website audit through the contact form. We'll tell you in writing, within 48 working hours, what's holding your site back, no commitment.",
     "button": "Request your free audit",
-    "note": "We respond within 48 hours."
+    "note": "We respond within 48 working hours."
   },
   "Vision": {
     "hero": {
-      "label": "About us",
-      "title": "A studio built between two countries, for the whole world",
-      "subtitle": "Quantum Code Technologies Ltd is registered in the UK and operates with a distributed team across England and Italy. We build digital products for businesses that want to grow, regardless of where they are."
+      "label": "About",
+      "title": "A small UK studio working between England and Italy",
+      "subtitle": "Quantum Code Technologies Ltd is registered in the UK and works with clients in England and Italy. We build websites and practical systems for businesses that want more enquiries and less admin."
     },
+    "chips": [
+      "UK registered company",
+      "Serving Hertfordshire, London & Cambridge",
+      "England & Italy"
+    ],
     "story": {
       "title": "Why QC Tech exists",
-      "body": "We started from a simple observation: too many businesses have a digital presence that doesn't work. Sites that don't rank, apps that don't convert, e-commerce that loses customers at checkout. QC Tech was born to fix this, with a pragmatic approach, clear pricing and measurable results."
+      "body": "We started from a simple observation: too many businesses have a website that doesn't bring enquiries and admin that eats their week. QC Tech exists to fix that, with a practical approach and prices set out in writing."
     },
     "team": {
       "title": "Who we are",
-      "body": "We are a senior team, distributed across England and Italy. Our commercial operations are based at Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX and are led by Vincenzo Sedita. We work remotely with clients across the UK, Europe and beyond, time zones are not a barrier."
+      "body": "We are a small team working between England and Italy. Our commercial operations are based at Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX and are led by Vincenzo Sedita. We serve clients in Hertfordshire, London and Cambridge, and work remotely with clients across the UK and Europe."
     },
     "values": {
       "title": "How we work",
       "v1_title": "No jargon",
       "v1_body": "We explain what we do in plain language. You always know what you're paying for and why.",
-      "v2_title": "Results first",
-      "v2_body": "Every decision is justified by a business outcome, more leads, lower bounce rate, faster load time.",
-      "v3_title": "Long-term thinking",
-      "v3_body": "We build things that last. Clean code, documented systems, no vendor lock-in.",
-      "v4_title": "Radical transparency",
-      "v4_body": "Fixed prices, clear timelines, honest assessments. If something isn't right for you, we'll tell you."
+      "v2_title": "Built around your goals",
+      "v2_body": "Every project starts from what you want to achieve: more enquiries, faster replies, less repetitive admin.",
+      "v3_title": "Built to last",
+      "v3_body": "We aim for clean, maintainable work and clear handover, so you are never left guessing.",
+      "v4_title": "Clear prices, in writing",
+      "v4_body": "Starting prices are public and the final price is set in a written quote after we agree the scope. If something is not right for you, we will tell you."
     },
     "cta": {
       "title": "Ready to work together?",
-      "button": "Get in touch →"
+      "button": "Get in touch"
     }
   },
   "quantisPa": {
@@ -1055,20 +929,23 @@
     "subtitle": "Tools for UK and Italian businesses, built by the team that builds your website.",
     "copilot": {
       "title": "Copilot Ltd",
-      "badge": "New",
-      "body": "Your UK company, opened step by step and in Italian. We check your details before you file."
+      "badge": "Waitlist",
+      "body": "Your UK company, opened step by step and in Italian. We check your details before you file.",
+      "status": "Not live yet: join the waitlist and we will tell you at launch."
     },
     "quantis": {
       "title": "Q.U.A.N.T.I.S P.A.",
       "body": "An AI assistant that answers your customers at any hour in their own language, recommends the right service and pre-fills the request for you.",
       "price": "from £79/month",
-      "cta": "Discover Q.U.A.N.T.I.S P.A."
+      "cta": "Discover Q.U.A.N.T.I.S P.A.",
+      "status": "Available. Try it on this site."
     },
     "ownmenu": {
       "title": "OwnMenu",
       "body": "The digital menu for restaurants, cafes and bars: guests scan a QR code and read it in their own language, with all 14 allergens clearly shown. We handle every update.",
       "price": "from £29/month",
-      "cta": "See OwnMenu"
+      "cta": "See OwnMenu",
+      "status": "Available. Live demo online."
     }
   },
   "copilotPromo": {
@@ -1186,7 +1063,7 @@
     "meta": {
       "title": "Careers",
       "description": "Open positions at QC Tech: remote opportunities for people living in Italy or the United Kingdom.",
-      "jobDescriptionSuffix": "Careers | QC Tech"
+      "jobDescriptionSuffix": "Careers"
     },
     "list": {
       "eyebrow": "Careers",
@@ -1236,7 +1113,11 @@
       "detailMode": "Work mode",
       "detailCountries": "Countries",
       "detailLanguages": "Languages",
-      "applyCta": "Apply"
+      "applyCta": "Apply",
+      "rulesLinkTitle": "Full programme rules",
+      "rulesLinkBody": "Lead registration, written confirmation, 90-day protection and what the introducer does not do are set out on the Client Introducer programme page.",
+      "rulesLinkCta": "Read the programme rules",
+      "leadRulesShort": "Lead registration and confirmation rules are on the programme page: a confirmed lead is protected for 90 days, and if you send no qualified referral for 90 days the arrangement ends by email."
     },
     "form": {
       "title": "Application",
@@ -1278,7 +1159,15 @@
       "errorNetwork": "Network error. Please try again later.",
       "privacyTitle": "Candidate privacy notice",
       "privacyBody": "Controller: Quantum Code Technologies Ltd, Company No. 17317573, Flat 3, Jackson Wharf, Adderley Road, Bishop's Stortford, CM23 3AX, United Kingdom, hello@qc-tech.co.uk, ICO registration ZC288640. We use the data in this form only to assess your application and contact you (steps taken at your request before entering into a contract, art. 6(1)(b) UK GDPR / GDPR). We receive it by email and do not store it on the website. We keep it for 12 months from submission, then delete it; if we start working together, the terms of the agreement apply. You can ask for access, correction or deletion by writing to hello@qc-tech.co.uk and complain to the ICO (United Kingdom) or the Garante per la protezione dei dati personali (Italy). Details in the website Privacy Policy.",
-      "privacyPolicyLink": "Privacy Policy"
+      "privacyPolicyLink": "Privacy Policy",
+      "status": "Business status *",
+      "statusPlaceholder": "Select",
+      "statusOptions": {
+        "selfVat": "Self-employed, with VAT number",
+        "selfNoVat": "Self-employed, without VAT number",
+        "company": "Company",
+        "notYet": "Not registered yet"
+      }
     },
     "api": {
       "emailSubject": "Application: {job}, {name}",
@@ -1297,21 +1186,22 @@
       "emailLocale": "Site language",
       "autoReplySubject": "We have received your application | QC Tech",
       "autoReplyBody": "Dear {name}, thank you for applying for the {job} position. We will review your application and, if your profile is a good fit, we will contact you to arrange a conversation. Quantum Code Technologies Ltd",
-      "rateLimited": "Too many submissions in a short time. Please try again in a few minutes."
+      "rateLimited": "Too many submissions in a short time. Please try again in a few minutes.",
+      "emailStatus": "Business status"
     }
   },
   "freeAudit": {
     "meta": {
-      "title": "Free website audit | QC Tech",
-      "description": "Send us your website and we'll review it for free: design, speed, Google visibility and enquiries. Video walkthrough and written summary within 48 hours."
+      "title": "Free Website Audit for Small Businesses",
+      "description": "Send us your website for a free review of design, speed, Google visibility and enquiries. Video walkthrough and written summary within 48 working hours."
     },
-    "badge": "Free · No obligation · Reply within 48 hours",
+    "badge": "Free · No obligation · Reply within 48 working hours",
     "title": "Is your website bringing you customers?",
-    "intro": "Send us your site and we'll review it for free. Within 48 hours you get a short video walkthrough and a written summary with 3–5 practical priorities on design, speed, Google visibility and enquiries.",
+    "intro": "Send us your site and we'll review it for free. Within 48 working hours you get a short video walkthrough and a written summary with 3–5 practical priorities on design, speed, Google visibility and enquiries.",
     "points": [
       "Reviewed by a person, not an automated score",
       "Clear priorities you can act on, with us or on your own",
-      "UK company in Bishop's Stortford, serving Hertfordshire, Cambridge and London"
+      "UK company based in Bishop's Stortford, serving Hertfordshire, London and Cambridge"
     ],
     "form": {
       "title": "Get your free audit",
@@ -1333,10 +1223,10 @@
       "notes": "Anything else we should know? (optional)",
       "submit": "Get my free audit",
       "sending": "Sending…",
-      "success": "Thank you! We've received your request. You'll hear from us within 48 hours.",
+      "success": "Thank you! We've received your request. You'll hear from us within 48 working hours.",
       "errorWebsite": "Please enter your website address, or choose \"I don't have a website yet\".",
       "errorGeneric": "Something went wrong. Please try again or email hello@qc-tech.co.uk.",
-      "privacy": "We reply within 48 hours and never share your details.",
+      "privacy": "We reply within 48 working hours and never share your details.",
       "messageWebsite": "Website",
       "messageConcern": "Main concern",
       "messageNotes": "Notes"
@@ -1350,7 +1240,7 @@
         },
         {
           "title": "Speed and mobile",
-          "body": "How fast it loads and how it works on the phone your customers use."
+          "body": "How quickly it loads and how it works on the phone your customers use."
         },
         {
           "title": "Google visibility",
@@ -1375,7 +1265,7 @@
         },
         {
           "title": "You get your priorities",
-          "body": "A short video and a written summary with 3–5 clear priorities, within 48 hours. No obligation."
+          "body": "A short video and a written summary with 3–5 clear priorities, within 48 working hours. No obligation."
         }
       ]
     },
@@ -1399,6 +1289,564 @@
     "final": {
       "title": "Find out what your website could be doing better.",
       "button": "Get my free audit"
+    }
+  },
+  "introducerPage": {
+    "meta": {
+      "title": "Client Introducer Programme: Commission Rates 10–30%",
+      "description": "Introduce a business to QC Tech and earn 10–30% commission on each signed project. Rates by project value, lead confirmed in 48 working hours, 90-day cover."
+    },
+    "eyebrow": "Client Introducer",
+    "title": "Introduce a client. Earn when the project is signed.",
+    "intro": "If you know a business that needs a website, a portal or an automation, you can introduce it to QC Tech. You don't sell or manage the project: we prepare the quote, the contract and the delivery. You earn a commission on each introduction that becomes a signed project.",
+    "ctaApply": "Apply to become an introducer",
+    "ctaRegister": "Register a lead",
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "title": "Register the lead",
+        "body": "Send us the business details with the form below, before the business contacts QC Tech on its own."
+      },
+      {
+        "title": "We confirm in writing",
+        "body": "Within 48 working hours we tell you whether the lead is free or already known to us."
+      },
+      {
+        "title": "We take it from there",
+        "body": "QC Tech runs discovery, quote, contract and delivery. Prices, discounts, signature and payment always stay with QC Tech."
+      },
+      {
+        "title": "You get paid",
+        "body": "Commission is paid 30 days after we collect the client's payment."
+      }
+    ],
+    "ratesTitle": "Commission",
+    "rulesTitle": "Lead rules",
+    "rules": [
+      "Register the lead before the business contacts QC Tech on its own.",
+      "Confirmation: within 48 working hours, in writing.",
+      "A confirmed lead is protected for 90 days.",
+      "If two introducers register the same business, the first registration prevails.",
+      "Existing QC Tech clients cannot be registered."
+    ],
+    "notTitle": "What the introducer does not do",
+    "not": [
+      "Does not set prices, give discounts or sign on behalf of QC Tech.",
+      "Does not collect payments from the client.",
+      "Does not promise results, timelines or features that are not in the quote."
+    ],
+    "formTitle": "Register a lead",
+    "formIntro": "Only register businesses that know you are introducing them and that you may pass details of.",
+    "applyTitle": "Want to become an introducer?",
+    "applyBody": "Read the full terms and send your application. The role is self-employed, commission-only and fully remote.",
+    "applyCta": "See terms and apply",
+    "seeAlso": "See what we sell: websites for SMEs, portals and automation.",
+    "seeAlsoCta": "View services and pricing",
+    "commission": {
+      "tiersTitle": "Commission by project value",
+      "tiersNote": "The rate depends on the one-off development value of each signed client contract, excluding VAT. The rate of the band reached applies to the whole amount.",
+      "tiers": [
+        {
+          "range": "Up to £999",
+          "rate": "10%"
+        },
+        {
+          "range": "£1,000 – £2,799",
+          "rate": "15%"
+        },
+        {
+          "range": "£2,800 – £7,999",
+          "rate": "20%"
+        },
+        {
+          "range": "£8,000 – £9,999",
+          "rate": "25%"
+        },
+        {
+          "range": "From £10,000",
+          "rate": "30%"
+        }
+      ],
+      "maintenance": {
+        "label": "Maintenance",
+        "rate": "10%",
+        "body": "of each monthly fee actually collected in the first 12 months."
+      },
+      "bonusLabel": "Bonus",
+      "bonus": [
+        {
+          "amount": "£500",
+          "body": "when £25,000 has been collected within 12 months."
+        },
+        {
+          "amount": "+ £1,500",
+          "body": "at £50,000 collected in the same period."
+        }
+      ],
+      "pills": [
+        "Lead confirmed in writing within 48 working hours",
+        "Confirmed lead protected for 90 days",
+        "Only money collected counts"
+      ],
+      "currency": "Amounts are in pounds sterling (£), as set out in the contract."
+    }
+  },
+  "introducerLead": {
+    "yourDetails": "Your details",
+    "leadDetails": "Business you are introducing",
+    "introducerName": "Your name",
+    "introducerEmail": "Your email",
+    "introducerPhone": "Your phone (optional)",
+    "company": "Business name",
+    "contact": "Contact person and role",
+    "email": "Contact email",
+    "phone": "Contact phone",
+    "location": "Town / area",
+    "sector": "Sector (optional)",
+    "service": "What do they need?",
+    "servicePlaceholder": "Select",
+    "serviceOptions": {
+      "web": "Website",
+      "restyle": "Restyle",
+      "ecommerce": "E-commerce",
+      "portals": "Portal / automation",
+      "maintenance": "Maintenance",
+      "other": "Not sure"
+    },
+    "publicBody": "Is the business a public body?",
+    "yes": "Yes",
+    "no": "No",
+    "unknown": "Not sure",
+    "notes": "Context (optional)",
+    "informed": "The business knows I am introducing it and agrees that I pass its contact details to QC Tech. *",
+    "privacyLink": "Privacy Policy",
+    "submit": "Register lead",
+    "sending": "Sending…",
+    "success": "Lead received. We will confirm in writing within 48 working hours whether it is free or already known.",
+    "errorRequired": "Please fill in the required fields and tick the confirmations.",
+    "errorGeneric": "Could not send. Please try again or email hello@qc-tech.co.uk.",
+    "remember": "Reply within 48 working hours. A confirmed lead is protected for 90 days.",
+    "privacyBefore": "I have read the ",
+    "privacyAfter": ". *"
+  },
+  "pricingPage": {
+    "meta": {
+      "title": "Website Prices and Client Portal Costs (UK)",
+      "description": "Website prices from £900, portals and automation from £10,000, maintenance from £90 a month. Prices in pounds, written quote for every project."
+    },
+    "eyebrow": "Pricing",
+    "title": "Website and portal prices, with a written quote for every project",
+    "intro": "Prices are in pounds sterling (£), excluding VAT. The Italian site shows indicative euro amounts. “From” means the starting point: the final price is set in the written quote, after we have agreed the scope. Based in Bishop's Stortford, serving Hertfordshire, London and Cambridge.",
+    "smeTitle": "Websites for professionals and SMEs",
+    "head": [
+      "Service",
+      "Price",
+      "Notes"
+    ],
+    "sme": [
+      [
+        "Welcome offer",
+        "£480",
+        "For professionals, micro-businesses, startups and local businesses starting online: our first 50 clients, together with the Basic maintenance plan (minimum 24 months). Defined and agreed scope, not unlimited."
+      ],
+      [
+        "Landing page",
+        "from £900",
+        "One page focused on one action."
+      ],
+      [
+        "Brochure site",
+        "from £1,200",
+        "Outside the Welcome offer."
+      ],
+      [
+        "Brochure Pro",
+        "from £2,800",
+        "For structured SMEs: 6–10 pages, CMS, blog and map."
+      ],
+      [
+        "Corporate site",
+        "from £8,000",
+        "Larger structure and integrations."
+      ],
+      [
+        "Restyle",
+        "from £700",
+        "£350 only with the conditional Welcome offer."
+      ],
+      [
+        "E-commerce",
+        "from £3,200",
+        "Base shop. Complex e-commerce starts from £10,000 (see below)."
+      ]
+    ],
+    "portalsTitle": "Portals & Automation",
+    "portals": [
+      [
+        "Web app or portal",
+        "from £10,000",
+        "For companies with processes, bookings, CRM or client areas. Paid discovery first, then a defined and agreed scope. Log-in, roles, integrations."
+      ],
+      [
+        "Complex e-commerce",
+        "from £10,000",
+        "Custom integrations (stock, ERP, marketplaces), several channels or roles."
+      ],
+      [
+        "Q.U.A.N.T.I.S. P.A.",
+        "from £79/month",
+        "AI assistant that answers from the content you approve."
+      ]
+    ],
+    "ecomTitle": "E-commerce: base or complex?",
+    "ecomBody": "Base e-commerce (from £3,200) is a shop with catalogue, checkout and standard payments. Complex e-commerce and portals (from £10,000) need custom work: integrations with stock or management systems, several sales channels, user roles or business rules. We tell you which one you need after the first conversation.",
+    "maintTitle": "Maintenance",
+    "maintHead": [
+      "Plan",
+      "Price"
+    ],
+    "maintSite": [
+      "Website maintenance",
+      "£90, £160, £280 or £500 per month"
+    ],
+    "maintApp": [
+      "Web app and app maintenance",
+      "£220, £380 or £650 per month"
+    ],
+    "maintGbp": [
+      "Google Business Profile",
+      "£55 per month"
+    ],
+    "maintSeo": [
+      "SEO",
+      "from £500 per month"
+    ],
+    "maintNote": "Website plans don't apply to products with log-in, roles or sensitive data. The plan is chosen in the quote.",
+    "otherTitle": "Other services",
+    "other": [
+      [
+        "Mobile app",
+        "from £6,500",
+        "Secondary service, quoted on scope."
+      ],
+      [
+        "SEO",
+        "from £500/month",
+        "Secondary service, monthly."
+      ]
+    ],
+    "welcomeTitle": "Welcome offer conditions",
+    "welcome": "£480 website (instead of £1,200) and £350 restyle (instead of £700), only for our first 50 clients who sign the project contract and the monthly Basic maintenance plan (minimum term 24 months). Basic maintenance is £80/month for the first 6 months instead of £160.",
+    "payTitle": "Payments",
+    "pay": "Payments are staged and set out in the contract.",
+    "ctaTitle": "Not sure which one fits?",
+    "ctaBody": "Start with a free audit of your current site, or tell us about your project.",
+    "ctaAudit": "Get a free website audit",
+    "ctaContact": "Request a discovery call",
+    "currencyTitle": "Currency and VAT",
+    "currencyBody": "Prices on the English site are in pounds sterling (£), the currency of our contracts. The Italian site shows euro (€) amounts for clients in Italy and the EU: they are indicative, because they are based on the value of sterling, and the amount that counts is the one in the written quote. Amounts exclude VAT. VAT is added only where it applies, and the quote states whether it does for your case: UK client, or business client in Italy or the EU."
+  },
+  "processPage": {
+    "meta": {
+      "title": "Our Web Design Process: From Free Audit to Launch",
+      "description": "How a website or portal project works: free audit, written scope, staged payments, launch and support. What we need from you at each step."
+    },
+    "eyebrow": "Process",
+    "title": "How a website project works: from free audit to launch and support",
+    "intro": "A short, predictable process. You always know the next step, what it costs and when you need to decide.",
+    "steps": [
+      {
+        "title": "Free audit",
+        "body": "We review your current site and tell you what is stopping enquiries: a short video and a written summary with 3–5 priorities, within 48 working hours. No obligation."
+      },
+      {
+        "title": "Discovery and quote",
+        "body": "We agree goals, users and scope in writing, so the quote stays the same. For portals and web apps, discovery is a paid first step. A written quote with a closed scope and staged payments, set out in the contract."
+      },
+      {
+        "title": "Build sprint",
+        "body": "We build in short sprints and you follow every step on a preview link."
+      },
+      {
+        "title": "Launch and support",
+        "body": "Go-live, handover and support after launch, with a maintenance plan if you want one."
+      }
+    ],
+    "needTitle": "What we need from you",
+    "need": [
+      "A person who can decide, or who can reach the decision maker quickly.",
+      "Texts, photos and logo, or a brief on what you would like us to prepare.",
+      "Feedback on each preview within the agreed time."
+    ],
+    "ctaTitle": "Start with the audit",
+    "ctaBody": "It is free and it tells you where you stand before you decide anything.",
+    "ctaAudit": "Get a free website audit",
+    "ctaContact": "Request a discovery call"
+  },
+  "sectorsPage": {
+    "meta": {
+      "title": "Websites for Hospitality, Trades and Local Services",
+      "description": "Websites and systems for hotels, restaurants, chauffeur and removals firms, local services, clinics and professional firms in Hertfordshire, London, Cambridge."
+    },
+    "eyebrow": "Sectors",
+    "title": "Websites and systems for hospitality, trades and professional firms",
+    "intro": "Local businesses and professional firms across Hertfordshire, London and Cambridge, from our base in Bishop's Stortford. The sectors below are the ones we know best; they are examples of the type of work, not a client list.",
+    "workTitle": "What we usually build",
+    "work": [
+      "A clear site that explains what you do and who it is for.",
+      "Forms and contact paths that bring enquiries, quote requests or bookings.",
+      "A local presence: Google Business Profile and local search basics."
+    ],
+    "portalsNote": "For businesses that need log-in, roles or automation, see Portals & Automation.",
+    "portalsCta": "View services and pricing",
+    "ctaTitle": "Not on the list?",
+    "ctaBody": "Tell us what you do. If we are not the right fit, we will say so.",
+    "ctaAudit": "Get a free website audit",
+    "ctaContact": "Request a discovery call"
+  },
+  "notFoundPage": {
+    "title": "We can't find that page",
+    "body": "The address may have changed or the page no longer exists. Here is where you can go next.",
+    "home": "Home",
+    "services": "Services and pricing",
+    "audit": "Get a free website audit",
+    "contact": "Contact us",
+    "links": "Useful pages"
+  },
+  "homeV3": {
+    "strip": {
+      "title": "Designed for growth • Built for performance",
+      "items": [
+        "Modern, Mobile-First Websites",
+        "Mobile-friendly & maintained",
+        "Systems built around your workflow",
+        "Designed for enquiries"
+      ]
+    },
+    "solutions": {
+      "eyebrow": "What we do",
+      "title": "Solutions that work as hard as you do",
+      "lead": "From a professional online presence to fully automated business systems: choose what you need now, and scale when you are ready.",
+      "sme": {
+        "title": "Websites for professionals and SMEs",
+        "sub": "Clear, mobile-friendly websites designed to turn visitors into enquiries.",
+        "points": [
+          "Mobile-first design",
+          "SEO-ready structure",
+          "Contact & booking forms",
+          "Easy to update"
+        ],
+        "priceLabel": "Welcome offer",
+        "price": "£480",
+        "priceAlt": "Pro from £2,800",
+        "note": "Welcome: for professionals and micro-businesses, our first 50 clients, conditions apply.",
+        "cta": "Explore Websites"
+      },
+      "portals": {
+        "title": "Portals & Automation",
+        "sub": "Custom systems for companies with processes, bookings, CRM or client areas.",
+        "points": [
+          "Client portals & dashboards",
+          "Booking & workflow automation",
+          "Integrations & CRM",
+          "Less repetitive admin"
+        ],
+        "priceLabel": "from",
+        "price": "£10,000",
+        "priceAlt": "",
+        "note": "Paid discovery first, then a closed scope.",
+        "cta": "Explore Systems"
+      },
+      "guide": "Which one is which? Welcome (£480, conditions apply) is for professionals, micro-businesses, startups and local businesses getting online. Pro (from £2,800) is for structured SMEs that need a larger site with CMS, blog and map. Portals & Automation (from £10,000) is for companies with processes, bookings, CRM or client areas. Landing pages start from £900.",
+      "guideLink": "See all prices"
+    },
+    "sectors": {
+      "eyebrow": "Sectors we support",
+      "title": "Built for your industry",
+      "lead": "We understand the needs of local and service-based businesses, and design accordingly.",
+      "learn": "Learn more",
+      "note": "Photos are illustrative stock images, not client work.",
+      "items": [
+        {
+          "key": "hospitality",
+          "title": "Hospitality",
+          "body": "Hotels, B&Bs, pubs and cafés that need more direct bookings."
+        },
+        {
+          "key": "restaurants",
+          "title": "Restaurants",
+          "body": "Menus, reservations and takeaway enquiries made simple."
+        },
+        {
+          "key": "chauffeur",
+          "title": "Chauffeur",
+          "body": "Transfers and corporate travel, with booking requests handled in one place."
+        },
+        {
+          "key": "removals",
+          "title": "Removals",
+          "body": "Quote requests and scheduling that keep your team moving."
+        },
+        {
+          "key": "local",
+          "title": "Local Services",
+          "body": "Trades, clinics, salons and more: a professional website that makes it easy to get in touch."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Our process",
+      "title": "Simple. Clear. Step by step.",
+      "lead": "A straightforward journey from first conversation to ongoing support.",
+      "more": "See the full process",
+      "steps": [
+        {
+          "title": "Audit",
+          "body": "We review your current website, systems and goals, and show you where the quick wins are."
+        },
+        {
+          "title": "Discovery",
+          "body": "We listen, plan and map out the best solution for your business and budget."
+        },
+        {
+          "title": "Build",
+          "body": "We design and build your website or system with care, speed and attention to detail."
+        },
+        {
+          "title": "Support",
+          "body": "We launch, hand over and support you, so you keep growing with confidence."
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Clear pricing, set out in writing.",
+      "lead": "Transparent packages with everything you need to get started, and room to grow.",
+      "cta": "Get Your Free Website Audit",
+      "note": "Free, no-obligation audit for businesses in Bishop's Stortford, Hertfordshire, London and Cambridge.",
+      "all": "See all prices, maintenance and extras",
+      "starter": {
+        "name": "Starter · Welcome offer",
+        "label": "Welcome offer",
+        "price": "£480",
+        "desc": "For professionals, micro-businesses, startups and local businesses getting online.",
+        "points": [
+          "Up to 5 pages, custom design",
+          "Mobile-first, SSL included",
+          "Contact form and map",
+          "On-page SEO basics and a speed check",
+          "Hosting guidance"
+        ],
+        "cond": "For our first 50 clients, with the Basic maintenance plan (minimum 24 months). Selected scope, not unlimited.",
+        "cta": "Start with Welcome"
+      },
+      "pro": {
+        "badge": "Most popular",
+        "name": "Pro Website",
+        "label": "from",
+        "price": "£2,800",
+        "desc": "For structured SMEs ready to grow.",
+        "points": [
+          "6–10 pages, custom design",
+          "CMS and blog: easy to update",
+          "Map and contact form",
+          "On-page SEO",
+          "Baseline integrations"
+        ],
+        "cond": "The final price is set in a written quote.",
+        "cta": "Start with Pro"
+      },
+      "portals": {
+        "name": "Portals & Automation",
+        "label": "from",
+        "price": "£10,000",
+        "desc": "For companies with processes, bookings, CRM or client areas.",
+        "points": [
+          "Bespoke portal or web app",
+          "Log-in, roles and integrations",
+          "Workflow automation",
+          "CRM and integrations",
+          "Staged payments"
+        ],
+        "cond": "Paid discovery first, then a closed scope.",
+        "cta": "Discuss Your Project"
+      }
+    },
+    "final": {
+      "town": {
+        "small": "Based in",
+        "name": "Bishop's Stortford",
+        "sub": "Serving Hertfordshire, London and Cambridge.",
+        "alt": "Illustrative photo of a Hertfordshire village green"
+      },
+      "title": "Ready to grow online?",
+      "body": "Get a free, no-obligation website audit and find out where your site can bring in more enquiries.",
+      "cta": "Claim Your Free Website Audit",
+      "ticks": [
+        "No obligation",
+        "Actionable insights",
+        "Tailored recommendations"
+      ]
+    }
+  },
+  "pageChips": {
+    "services": [
+      "Websites for professionals and SMEs",
+      "Portals & Automation",
+      "A written quote for every project"
+    ],
+    "sectors": [
+      "Hospitality",
+      "Restaurants",
+      "Chauffeur",
+      "Removals",
+      "Local services"
+    ],
+    "process": [
+      "Free audit",
+      "Written scope",
+      "Staged payments"
+    ],
+    "pricing": [
+      "Prices set out in writing",
+      "Pounds sterling, excluding VAT",
+      "Staged payments"
+    ],
+    "contact": [
+      "Reply within 48 working hours",
+      "Hertfordshire, London & Cambridge"
+    ],
+    "faq": [
+      "Clear answers",
+      "Prices in writing"
+    ],
+    "introducer": [
+      "Commission from 10% to 30%",
+      "Confirmation within 48 working hours",
+      "90-day protection"
+    ],
+    "faqIntro": "Straight answers on pricing, timings, what is included and how we work.",
+    "projects": [
+      "Portfolio and demos",
+      "Concepts labelled as such"
+    ]
+  },
+  "inBrief": {
+    "home": {
+      "title": "In brief",
+      "text": "QC Tech (Quantum Code Technologies Ltd) is a UK web studio based in Bishop's Stortford, Hertfordshire. We serve businesses in Hertfordshire, London and Cambridge, and clients in Italy. Landing pages start from £900, the Welcome offer is £480 for our first 50 clients (conditions apply), and client portals and automation start from £10,000. Every project starts with a free audit or a call, then a written quote. We reply within 48 working hours."
+    },
+    "services": {
+      "title": "In brief",
+      "text": "QC Tech builds two kinds of project: websites for professionals and SMEs (landing pages from £900, Brochure Pro from £2,800, corporate sites from £8,000) and client portals and workflow automation for companies with bookings, CRM or client areas (from £10,000). We are based in Bishop's Stortford and serve Hertfordshire, London and Cambridge. Prices are set out in a written quote."
+    },
+    "pricing": {
+      "title": "In brief",
+      "text": "Website prices start from £900 for a landing page, £1,200 for a brochure site, £2,800 for Brochure Pro and £8,000 for a corporate site. The Welcome offer is £480 for our first 50 clients, with the Basic maintenance plan (minimum 24 months). Portals and web apps start from £10,000. Maintenance is £90 to £500 a month for websites. Every price is confirmed in a written quote, and payments are staged."
+    },
+    "faq": {
+      "title": "In brief",
+      "text": "QC Tech is a UK web studio in Bishop's Stortford serving Hertfordshire, London and Cambridge. Websites start from £900, portals from £10,000. The quote is fixed in writing and does not change unless the scope changes. A landing page takes 1–2 weeks and a full website 4–8 weeks. We reply within 48 working hours."
     }
   }
 }

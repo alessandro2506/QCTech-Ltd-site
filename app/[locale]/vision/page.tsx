@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
-import { Cpu, Layers, Rocket, Sparkles } from "lucide-react";
+import { ArrowRight, Cpu, Layers, Rocket, Sparkles } from "lucide-react";
+import { PageHero } from "@/components/content-ui";
 import { Link } from "@/i18n/routing";
 const iconMap = {
   layers: Layers,
@@ -47,28 +48,24 @@ export default async function VisionPage() {
   ];
 
   return (
-    <div className="page-top relative pb-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <p className="text-xs font-semibold uppercase tracking-widest text-[var(--light-primary)]">
-          {t("hero.label")}
-        </p>
-        <h1 className="mt-2 max-w-3xl text-3xl font-bold tracking-tight text-[var(--light-emphasis)] sm:text-4xl md:text-5xl">
-          {t("hero.title")}
-        </h1>
-        <p className="mt-6 max-w-3xl text-lg text-[var(--light-text-muted)]">
-          {t("hero.subtitle")}
-        </p>
+    <div className="page-top relative">
+      <PageHero
+        eyebrow={t("hero.label")}
+        title={t("hero.title")}
+        intro={t("hero.subtitle")}
+        chips={t.raw("chips") as string[]}
+      />
 
-        <div className="section-stack mt-14 grid sm:grid-cols-2">
-          <section className="rounded-2xl border border-[var(--light-border)] bg-white p-8">
-            <h2 className="text-xl font-bold text-[var(--light-emphasis)]">{t("story.title")}</h2>
+      <div className="ds-wrap">
+        <div className="mt-10 grid gap-5 md:grid-cols-2">
+          <section className="ds-card p-7">
+            <h2 className="text-xl font-bold text-[var(--light-navy)]">{t("story.title")}</h2>
             <p className="mt-3 text-sm leading-relaxed text-[var(--light-text-muted)]">
               {t("story.body")}
             </p>
           </section>
-
-          <section className="rounded-2xl border border-[var(--light-border)] bg-white p-8">
-            <h2 className="text-xl font-bold text-[var(--light-emphasis)]">{t("team.title")}</h2>
+          <section className="ds-card ds-card--lilac p-7">
+            <h2 className="text-xl font-bold text-[var(--light-navy)]">{t("team.title")}</h2>
             <p className="mt-3 text-sm leading-relaxed text-[var(--light-text-muted)]">
               {t("team.body")}
             </p>
@@ -76,23 +73,16 @@ export default async function VisionPage() {
         </div>
 
         <section className="mt-12">
-          <h2 className="text-2xl font-bold tracking-tight text-[var(--light-emphasis)] sm:text-3xl">
-            {t("values.title")}
-          </h2>
-          <div className="section-stack mt-6 grid sm:grid-cols-2">
+          <h2 className="ds-title !mt-0">{t("values.title")}</h2>
+          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {values.map((p) => {
               const Icon = iconMap[p.icon];
               return (
-                <div
-                  key={p.title}
-                  className="relative overflow-hidden rounded-2xl border border-[var(--light-border)] bg-white p-8"
-                >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--light-surface)] text-[var(--light-primary)]">
-                    <Icon className="h-6 w-6" aria-hidden />
-                  </div>
-                  <h2 className="mt-5 text-lg font-bold text-[var(--light-emphasis)]">
-                    {p.title}
-                  </h2>
+                <div key={p.title} className="ds-card p-6">
+                  <span className="ds-icon" aria-hidden>
+                    <Icon className="h-6 w-6" />
+                  </span>
+                  <h3 className="mt-5 text-lg font-bold text-[var(--light-navy)]">{p.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-[var(--light-text-muted)]">
                     {p.body}
                   </p>
@@ -102,15 +92,11 @@ export default async function VisionPage() {
           </div>
         </section>
 
-        <section className="mt-12 rounded-2xl border border-[var(--light-border)] bg-[var(--light-surface)] p-8 text-center">
-          <h2 className="text-2xl font-bold tracking-tight text-[var(--light-emphasis)] sm:text-3xl">
-            {t("cta.title")}
-          </h2>
-          <Link
-            href="/contatti"
-            className="mt-5 inline-flex rounded-full bg-[var(--light-primary)] px-8 py-3.5 text-sm font-semibold text-white transition hover:brightness-110"
-          >
+        <section className="fin-cta mb-16 mt-12 text-center">
+          <h2 className="mx-auto">{t("cta.title")}</h2>
+          <Link href="/contatti" className="ds-btn ds-btn--glow mt-6">
             {t("cta.button")}
+            <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
         </section>
       </div>

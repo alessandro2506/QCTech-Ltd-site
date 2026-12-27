@@ -6,15 +6,34 @@ import { CAREER_JOBS } from "@/lib/careers-data";
 const baseUrl = "https://www.qc-tech.co.uk";
 
 /** Last real content update for core pages (not regenerated on every deploy). */
-const CORE_LASTMOD = new Date("2026-08-05T00:00:00.000Z");
+const CORE_LASTMOD = new Date("2026-12-27T00:00:00.000Z");
+
+/** Mai una data futura in lastmod. */
+const clampPast = (d: Date): Date => (d.getTime() > Date.now() ? new Date() : d);
 
 /** Ultimo aggiornamento della sezione Careers. */
-const CAREERS_LASTMOD = new Date("2026-11-20T00:00:00.000Z");
+const CAREERS_LASTMOD = new Date("2026-12-27T00:00:00.000Z");
 
 function parsePostDate(date: string): Date {
   const parsed = new Date(`${date}T00:00:00.000Z`);
   return Number.isNaN(parsed.getTime()) ? CORE_LASTMOD : parsed;
 }
+
+/** Percorsi localizzati (devono coincidere con i18n/routing.ts). */
+const IT_TO_EN: Record<string, string> = {
+  "/servizi": "/services",
+  "/vision": "/about",
+  "/contatti": "/contacts",
+  "/audit-gratuito": "/free-website-audit",
+  "/progetti": "/projects",
+  "/termini": "/terms",
+  "/prezzi": "/pricing",
+  "/processo": "/process",
+  "/settori": "/sectors",
+};
+const EN_TO_IT: Record<string, string> = Object.fromEntries(
+  Object.entries(IT_TO_EN).map(([it, en]) => [en, it]),
+);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const itPages = [
@@ -25,6 +44,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/it/blog", priority: 0.9, freq: "weekly" as const },
     { path: "/it/contatti", priority: 0.8, freq: "monthly" as const },
     { path: "/it/audit-gratuito", priority: 0.8, freq: "monthly" as const },
+    { path: "/it/prezzi", priority: 0.8, freq: "monthly" as const },
+    { path: "/it/processo", priority: 0.6, freq: "monthly" as const },
+    { path: "/it/settori", priority: 0.6, freq: "monthly" as const },
+    { path: "/it/client-introducer", priority: 0.7, freq: "monthly" as const },
     { path: "/it/copilot-ltd", priority: 0.7, freq: "monthly" as const },
     { path: "/it/quantis-pa", priority: 0.7, freq: "monthly" as const },
     { path: "/it/progetti", priority: 0.8, freq: "monthly" as const },
@@ -40,6 +63,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/en/blog", priority: 0.9, freq: "weekly" as const },
     { path: "/en/contacts", priority: 0.8, freq: "monthly" as const },
     { path: "/en/free-website-audit", priority: 0.8, freq: "monthly" as const },
+    { path: "/en/pricing", priority: 0.8, freq: "monthly" as const },
+    { path: "/en/process", priority: 0.6, freq: "monthly" as const },
+    { path: "/en/sectors", priority: 0.6, freq: "monthly" as const },
+    { path: "/en/client-introducer", priority: 0.7, freq: "monthly" as const },
     { path: "/en/copilot-ltd", priority: 0.7, freq: "monthly" as const },
     { path: "/en/quantis-pa", priority: 0.7, freq: "monthly" as const },
     { path: "/en/projects", priority: 0.8, freq: "monthly" as const },
@@ -71,40 +98,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const page of [...itPages, ...enPages]) {
     const barePath = page.path.replace(/^\/(it|en)/, "");
     const normalizedPath = barePath === "" ? "/" : barePath;
-    const itPath =
-      normalizedPath === "/services"
-        ? "/servizi"
-        : normalizedPath === "/about"
-          ? "/vision"
-          : normalizedPath === "/contacts"
-            ? "/contatti"
-            : normalizedPath === "/free-website-audit"
-              ? "/audit-gratuito"
-            : normalizedPath === "/projects"
-              ? "/progetti"
-              : normalizedPath === "/terms"
-                ? "/termini"
-                : normalizedPath;
-    const enPath =
-      normalizedPath === "/servizi"
-        ? "/services"
-        : normalizedPath === "/vision"
-          ? "/about"
-          : normalizedPath === "/contatti"
-            ? "/contacts"
-            : normalizedPath === "/audit-gratuito"
-              ? "/free-website-audit"
-            : normalizedPath === "/progetti"
-              ? "/projects"
-              : normalizedPath === "/termini"
-                ? "/terms"
-                : normalizedPath;
+    const itPath = EN_TO_IT[normalizedPath] ?? normalizedPath;
+    const enPath = IT_TO_EN[normalizedPath] ?? normalizedPath;
 
     const isBlogIndex = normalizedPath === "/blog";
 
     entries.push({
       url: `${baseUrl}${page.path}`,
-      lastModified: isBlogIndex ? latestPostDate : CORE_LASTMOD,
+      lastModified: clampPast(isBlogIndex ? latestPostDate : CORE_LASTMOD),
       changeFrequency: page.freq,
       priority: page.priority,
       alternates: {
@@ -144,7 +145,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (pair.it && itUrl) {
       entries.push({
         url: itUrl,
-        lastModified: parsePostDate(pair.it.date),
+        lastModified: clampPast(parsePostDate(pair.it.date)),
         changeFrequency: "monthly",
         priority: 0.7,
         alternates: { languages },
@@ -153,7 +154,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (pair.en && enUrl) {
       entries.push({
         url: enUrl,
-        lastModified: parsePostDate(pair.en.date),
+        lastModified: clampPast(parsePostDate(pair.en.date)),
         changeFrequency: "monthly",
         priority: 0.7,
         alternates: { languages },
@@ -164,7 +165,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const slug of PORTFOLIO_IDS) {
     entries.push({
       url: `${baseUrl}/it/progetti/${slug}`,
-      lastModified: CORE_LASTMOD,
+      lastModified: clampPast(CORE_LASTMOD),
       changeFrequency: "monthly",
       priority: 0.6,
       alternates: {
@@ -177,7 +178,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
     entries.push({
       url: `${baseUrl}/en/projects/${slug}`,
-      lastModified: CORE_LASTMOD,
+      lastModified: clampPast(CORE_LASTMOD),
       changeFrequency: "monthly",
       priority: 0.6,
       alternates: {
@@ -198,7 +199,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const url of [careersLanguages.it, careersLanguages.en]) {
     entries.push({
       url,
-      lastModified: CAREERS_LASTMOD,
+      lastModified: clampPast(CAREERS_LASTMOD),
       changeFrequency: "weekly",
       priority: 0.6,
       alternates: { languages: careersLanguages },
@@ -214,7 +215,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const url of [languages.it, languages.en]) {
       entries.push({
         url,
-        lastModified: CAREERS_LASTMOD,
+        lastModified: clampPast(CAREERS_LASTMOD),
         changeFrequency: "monthly",
         priority: 0.5,
         alternates: { languages },

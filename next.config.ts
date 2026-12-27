@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { SEARCH_CONSOLE_REDIRECTS } from "./lib/redirects";
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
@@ -18,6 +19,9 @@ const nextConfig: NextConfig = {
       { source: "/en/servizi", destination: "/en/services", permanent: true },
       { source: "/en/vision", destination: "/en/about", permanent: true },
       { source: "/en/contatti", destination: "/en/contacts", permanent: true },
+      { source: "/en/contact", destination: "/en/contacts", permanent: true },
+      { source: "/en/free-site-audit", destination: "/en/free-website-audit", permanent: true },
+      ...SEARCH_CONSOLE_REDIRECTS.map((r) => ({ ...r, permanent: true })),
     ];
   },
   async headers() {

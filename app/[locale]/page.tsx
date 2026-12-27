@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { HeroHome } from "@/components/hero-home";
-import { HomeServiceRows } from "@/components/home-service-rows";
+import { HomeStrip } from "@/components/home-strip";
+import { HomePricing } from "@/components/home-pricing";
 import { HomeProjects } from "@/components/home-projects";
 import { HomeMethod } from "@/components/home-method";
-import { HomePlans } from "@/components/home-plans";
 import { HomeFaq } from "@/components/home-faq";
 import { HomeBlog } from "@/components/home-blog";
 import { HomeFinalCta } from "@/components/home-final-cta";
 import { HomeProducts } from "@/components/home-products";
+import { HomePaths } from "@/components/home-paths";
+import { HomeSectors } from "@/components/home-sectors";
+import { InBrief } from "@/components/in-brief";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -34,13 +37,16 @@ export default async function HomePage() {
   return (
     <>
       <HeroHome />
-      <HomeServiceRows />
-      <div className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+      <HomeStrip />
+      <InBrief variant="home" />
+      <HomePaths />
+      <HomeSectors />
+      <HomeMethod />
+      <HomePricing />
+      <div className="ds-wrap pb-12">
         <HomeProducts />
       </div>
       <HomeProjects />
-      <HomeMethod />
-      <HomePlans />
       <HomeFaq />
       <HomeBlog />
       <HomeFinalCta />

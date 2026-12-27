@@ -1,3 +1,4 @@
+import { PageHero } from "@/components/content-ui";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { ProjectsGrid } from "@/components/projects-grid";
@@ -31,29 +32,28 @@ export default async function ProgettiPage({ params }: PageProps) {
   const { locale } = await params;
   const isIt = locale === "it";
   const t = await getTranslations("home.projects");
+  const tc = await getTranslations("pageChips");
   const labels = Object.fromEntries(
     PORTFOLIO_IDS.map((id) => [id, t(`labels.${id}`)]),
   ) as Record<PortfolioId, string>;
 
   return (
-    <div className="page-top bg-[var(--light-bg)] pb-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <p className="text-xs font-semibold uppercase tracking-widest text-[var(--light-primary)]">
-          {isIt ? "Portfolio" : "Portfolio"}
-        </p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight text-[var(--light-text)] sm:text-4xl">
-          {isIt ? "I Nostri Progetti" : "Our Projects"}
-        </h1>
-        <p className="mt-4 max-w-2xl text-lg text-[var(--light-text-muted)]">
-          {t("intro")}
-        </p>
-        <section className="mt-12">
+    <div className="page-top pb-24">
+      <PageHero
+        eyebrow="Portfolio"
+        title={isIt ? "I Nostri Progetti" : "Our Projects"}
+        intro={t("intro")}
+        chips={tc.raw("projects") as string[]}
+      />
+      <div className="ds-wrap">
+        <section className="mt-10">
           <h2 className="text-2xl font-bold tracking-tight text-[var(--light-emphasis)]">
             {t("realizedTitle")}
           </h2>
           <div className="mt-6">
             <PortfolioGallery scope="all" labels={labels} />
           </div>
+          <p className="mt-4 text-sm text-[var(--light-text-muted)]">{t("demoNote")}</p>
         </section>
         <section id="prodotti" className="mt-16 scroll-mt-28">
           <h2 className="text-2xl font-bold tracking-tight text-[var(--light-emphasis)]">

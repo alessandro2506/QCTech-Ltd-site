@@ -1,22 +1,13 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { useTranslations } from "next-intl";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Building2, MapPin, MessageCircle, ReceiptText, TrendingUp, Workflow } from "lucide-react";
 import { QuantisFloat } from "@/components/quantis-float";
 import { Link } from "@/i18n/routing";
 
-type HeroChip = {
-  id: string;
-  label: string;
-  support: string;
-};
-
 export function HeroHome() {
   const t = useTranslations("hero");
-  const chips = t.raw("chips") as HeroChip[];
-  const [activeId, setActiveId] = useState(chips[0]?.id ?? "");
-  const active = chips.find((chip) => chip.id === activeId) ?? chips[0];
   const sectionRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -106,6 +97,11 @@ export function HeroHome() {
     };
   }, []);
 
+  const trust = t.raw("trust") as { title: string; sub: string }[];
+  const cards = t.raw("cards") as { title: string; sub: string }[];
+  const trustIcons = [Building2, MapPin, ReceiptText];
+  const cardIcons = [TrendingUp, Workflow, MessageCircle];
+
   return (
     <section ref={sectionRef} className="hero-home">
       <div className="hero-aurora" aria-hidden>
@@ -113,68 +109,96 @@ export function HeroHome() {
         <span className="hero-aurora-blob hero-aurora-blob-b" />
         <span className="hero-aurora-blob hero-aurora-blob-c" />
         <span className="hero-aurora-spot" />
+        <span className="hero-orb hero-orb-a" />
+        <span className="hero-orb hero-orb-b" />
+        <span className="hero-orb hero-orb-c" />
         <span className="hero-aurora-dots" />
       </div>
       <div className="hero-home-grid">
         <div className="hero-home-copy">
           <p className="hero-home-badge">
             <span className="hero-home-badge-dot" aria-hidden />
-            {t("availability")}
+            {t("badge")}
           </p>
 
-          <h1 className="hero-home-title">
-            {t("headlineLead")}{" "}
-            <span className="hero-home-title-emphasis">{t("headlineEmphasis")}</span>
+          <h1 className="hero-home-title" aria-label={t("headline")}>
+            <span className="hero-home-title-line" aria-hidden>
+              {t("headlineA")}{" "}
+              <span className="hero-home-title-emphasis hero-home-title-swoosh">
+                {t("headlineAEm")}
+              </span>
+            </span>
+            <span className="hero-home-title-line" aria-hidden>
+              {t("headlineB")}{" "}
+              <span className="hero-home-title-emphasis hero-home-title-swoosh">
+                {t("headlineBEm")}
+              </span>
+            </span>
           </h1>
 
           <p className="hero-home-support">{t("intro")}</p>
-
-          <div
-            className="hero-home-chips"
-            role="group"
-            aria-label={t("chipsLabel")}
-          >
-            {chips.map((chip) => {
-              const selected = chip.id === active?.id;
-              return (
-                <button
-                  key={chip.id}
-                  type="button"
-                  aria-pressed={selected}
-                  onClick={() => setActiveId(chip.id)}
-                  className={`hero-home-chip${selected ? " is-active" : ""}`}
-                >
-                  {chip.label}
-                </button>
-              );
-            })}
-          </div>
-
-          {active ? <p className="hero-home-chip-support">{active.support}</p> : null}
+          <p className="hero-home-support hero-home-support--portals">{t("portalsSub")}</p>
 
           <div className="hero-home-cta">
-            <Link href="/contatti" className="hero-home-cta-primary">
+            <Link href="/audit-gratuito" className="hero-home-cta-primary">
               {t("ctaPrimary")}
               <ArrowRight className="h-5 w-5" aria-hidden />
             </Link>
-            <Link href="/audit-gratuito" className="hero-home-cta-secondary">
+            <Link
+              href={{ pathname: "/servizi", hash: "portals" }}
+              className="hero-home-cta-secondary"
+            >
               {t("ctaSecondary")}
+              <Workflow className="h-4 w-4" aria-hidden />
             </Link>
           </div>
+          <p className="hero-home-note">
+            {t("reply")}{" "}
+            <Link href="/progetti" className="hero-home-work-link">
+              {t("ctaWork")}
+            </Link>
+          </p>
 
           <ul className="hero-home-trust" aria-label="QC Tech">
-            {(t.raw("trust") as string[]).map((item) => (
-              <li key={item}>
-                <Check className="h-4 w-4 shrink-0" aria-hidden />
-                {item}
-              </li>
-            ))}
+            {trust.map((item, i) => {
+              const Icon = trustIcons[i] ?? Building2;
+              return (
+                <li key={item.title}>
+                  <span className="hero-trust-icon" aria-hidden>
+                    <Icon className="h-[18px] w-[18px]" />
+                  </span>
+                  <span>
+                    <strong className="block font-semibold">{item.title}</strong>
+                    {item.sub}
+                  </span>
+                </li>
+              );
+            })}
           </ul>
         </div>
 
         <div className="hero-home-mark">
-          <div className="hero-quantis-halo">
-            <QuantisFloat placement="hero" />
+          <div className="hero-visual">
+            <span className="hero-visual-bg" aria-hidden />
+            <div className="hero-quantis-halo">
+              <QuantisFloat placement="hero" />
+            </div>
+            {cards.map((card, i) => {
+              const Icon = cardIcons[i] ?? Workflow;
+              return (
+                <div
+                  key={card.title}
+                  className={`hero-card hero-card--${["a", "b", "c"][i]}`}
+                  aria-hidden
+                >
+                  <span className="hero-card-icon">
+                    <Icon className="h-4 w-4" />
+                  </span>
+                  <strong>{card.title}</strong>
+                  <span>{card.sub}</span>
+                </div>
+              );
+            })}
           </div>
         </div>
       </div>

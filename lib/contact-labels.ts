@@ -29,6 +29,14 @@ export function contactTopicLabel(
       return f.topicCopilot;
     case "audit":
       return f.topicAudit;
+    case "restyle":
+      return f.topicRestyle;
+    case "portals":
+      return f.topicPortals;
+    case "maintenance":
+      return f.topicMaintenance;
+    case "introducer":
+      return f.topicIntroducer;
     case "other":
       return f.topicOther;
   }
@@ -40,4 +48,13 @@ export function apiErrors(locale: string) {
 
 export function apiContactStrings(locale: string) {
   return (locale === "en" ? en : it).apiContact;
+}
+
+export function apiContactFieldLabels(locale: string) {
+  const f = (locale === "en" ? en : it).contactForm;
+  return {
+    budget: f.budgetOptions as Record<string, string>,
+    timeline: f.timelineOptions as Record<string, string>,
+    decision: f.decisionOptions as Record<string, string>,
+  };
 }
