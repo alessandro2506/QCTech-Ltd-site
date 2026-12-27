@@ -66,7 +66,7 @@ export const CAREER_JOBS: CareerJob[] = [
         slug: "procacciatore-di-clienti",
         metaTitle: "Client Introducer (procacciatore di clienti): candidatura",
         metaDescription:
-          "Candidati come Client Introducer, collaborazione autonoma a sola provvigione: da remoto, Italia o Regno Unito, dal 10% al 30% sui progetti firmati. Condizioni e candidatura.",
+          "Client Introducer, collaborazione autonoma a sola provvigione: da remoto, Italia o Regno Unito, 10–30% sui progetti firmati. Condizioni e candidatura.",
         title: "Client Introducer",
         subtitle:
           "Procacciatore di clienti · Collaborazione autonoma a provvigione · Da remoto · Italia o Regno Unito",
