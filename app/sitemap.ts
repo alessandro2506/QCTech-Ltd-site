@@ -6,10 +6,13 @@ import { CAREER_JOBS } from "@/lib/careers-data";
 const baseUrl = "https://www.qc-tech.co.uk";
 
 /** Last real content update for core pages (not regenerated on every deploy). */
-const CORE_LASTMOD = new Date("2026-08-05T00:00:00.000Z");
+const CORE_LASTMOD = new Date("2026-12-27T00:00:00.000Z");
+
+/** Mai una data futura in lastmod. */
+const clampPast = (d: Date): Date => (d.getTime() > Date.now() ? new Date() : d);
 
 /** Ultimo aggiornamento della sezione Careers. */
-const CAREERS_LASTMOD = new Date("2026-11-20T00:00:00.000Z");
+const CAREERS_LASTMOD = new Date("2026-12-27T00:00:00.000Z");
 
 function parsePostDate(date: string): Date {
   const parsed = new Date(`${date}T00:00:00.000Z`);
@@ -102,7 +105,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     entries.push({
       url: `${baseUrl}${page.path}`,
-      lastModified: isBlogIndex ? latestPostDate : CORE_LASTMOD,
+      lastModified: clampPast(isBlogIndex ? latestPostDate : CORE_LASTMOD),
       changeFrequency: page.freq,
       priority: page.priority,
       alternates: {
@@ -142,7 +145,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (pair.it && itUrl) {
       entries.push({
         url: itUrl,
-        lastModified: parsePostDate(pair.it.date),
+        lastModified: clampPast(parsePostDate(pair.it.date)),
         changeFrequency: "monthly",
         priority: 0.7,
         alternates: { languages },
@@ -151,7 +154,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (pair.en && enUrl) {
       entries.push({
         url: enUrl,
-        lastModified: parsePostDate(pair.en.date),
+        lastModified: clampPast(parsePostDate(pair.en.date)),
         changeFrequency: "monthly",
         priority: 0.7,
         alternates: { languages },
@@ -162,7 +165,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const slug of PORTFOLIO_IDS) {
     entries.push({
       url: `${baseUrl}/it/progetti/${slug}`,
-      lastModified: CORE_LASTMOD,
+      lastModified: clampPast(CORE_LASTMOD),
       changeFrequency: "monthly",
       priority: 0.6,
       alternates: {
@@ -175,7 +178,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
     entries.push({
       url: `${baseUrl}/en/projects/${slug}`,
-      lastModified: CORE_LASTMOD,
+      lastModified: clampPast(CORE_LASTMOD),
       changeFrequency: "monthly",
       priority: 0.6,
       alternates: {
@@ -196,7 +199,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const url of [careersLanguages.it, careersLanguages.en]) {
     entries.push({
       url,
-      lastModified: CAREERS_LASTMOD,
+      lastModified: clampPast(CAREERS_LASTMOD),
       changeFrequency: "weekly",
       priority: 0.6,
       alternates: { languages: careersLanguages },
@@ -212,7 +215,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const url of [languages.it, languages.en]) {
       entries.push({
         url,
-        lastModified: CAREERS_LASTMOD,
+        lastModified: clampPast(CAREERS_LASTMOD),
         changeFrequency: "monthly",
         priority: 0.5,
         alternates: { languages },

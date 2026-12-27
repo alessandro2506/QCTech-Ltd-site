@@ -5,6 +5,7 @@ import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 import { BedDouble, Building2, Code2, Search, ShoppingCart, Smartphone, Trophy, UtensilsCrossed, Wine } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
 import { HomePaths } from "@/components/home-paths";
+import { InBrief } from "@/components/in-brief";
 import { PageHero } from "@/components/content-ui";
 import { CopilotLtdPromo } from "@/components/copilot-ltd-promo";
 import { RelatedReading } from "@/components/related-reading";
@@ -80,6 +81,7 @@ export default async function ServiziPage({ params }: PageProps) {
         intro={t("intro")}
         chips={tc.raw("services") as string[]}
       />
+      <InBrief variant="services" />
       <div className="ds-wrap">
         <HomePaths bare />
 

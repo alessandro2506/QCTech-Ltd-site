@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 import { Link } from "@/i18n/routing";
+import { InBrief } from "@/components/in-brief";
 import { BulletList, Block, CtaBand, DataTable, PageHero } from "@/components/content-ui";
 import { HomePricing } from "@/components/home-pricing";
 
@@ -36,6 +37,8 @@ export default async function PricingPage({ params }: PageProps) {
     <div className="page-top">
       <PageHero eyebrow={t("eyebrow")} title={t("title")} intro={t("intro")} chips={tc.raw("pricing") as string[]} />
 
+      <InBrief variant="pricing" />
+
       <section className="ds-wrap pb-4 pt-10">
         <HomePricing bare />
       </section>
@@ -44,7 +47,7 @@ export default async function PricingPage({ params }: PageProps) {
         <DataTable head={head} rows={t.raw("sme") as string[][]} />
       </Block>
 
-      <Block title={t("portalsTitle")}>
+      <Block title={t("portalsTitle")} id="portals">
         <DataTable head={head} rows={t.raw("portals") as string[][]} />
         <div className="mt-6 rounded-2xl border border-[var(--light-border)] bg-[var(--light-surface)] p-5">
           <h3 className="text-lg font-semibold text-[var(--light-text)]">{t("ecomTitle")}</h3>
@@ -63,6 +66,10 @@ export default async function PricingPage({ params }: PageProps) {
 
       <Block title={t("welcomeTitle")}>
         <p className="max-w-3xl text-base leading-relaxed text-[var(--light-text)]">{t("welcome")}</p>
+      </Block>
+
+      <Block title={t("currencyTitle")}>
+        <p className="max-w-3xl text-base leading-relaxed text-[var(--light-text)]">{t("currencyBody")}</p>
       </Block>
 
       <Block title={t("payTitle")}>

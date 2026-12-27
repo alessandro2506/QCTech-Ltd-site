@@ -69,13 +69,15 @@ export function PageHero({
 
 export function Block({
   title,
+  id,
   children,
 }: {
   title: string;
+  id?: string;
   children: React.ReactNode;
 }) {
   return (
-    <section className="ds-wrap py-8">
+    <section id={id} className="ds-wrap scroll-mt-28 py-8">
       <h2 className="ds-title !mt-0 !text-[clamp(1.5rem,2.6vw,2rem)]">{title}</h2>
       <div className="mt-5">{children}</div>
     </section>

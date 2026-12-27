@@ -53,7 +53,7 @@ function jobMatches(
       c.title,
       c.subtitle,
       c.summary,
-      ...c.sections.flatMap((s) => (s.kind === "list" ? s.items : s.body)),
+      ...c.sections.flatMap((s) => (s.kind === "text" ? s.body : s.items)),
     ]
       .join(" ")
       .toLowerCase();

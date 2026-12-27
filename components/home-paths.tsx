@@ -27,7 +27,11 @@ export async function HomePaths({ bare = false }: { bare?: boolean } = {}) {
   const grid = (
     <div className="sol-cards">
       {cards.map(({ key, card, href, Icon, iconClass, lilac }) => (
-        <article key={key} className={`ds-card sol-card${lilac ? " ds-card--lilac" : ""}`}>
+        <article
+          key={key}
+          id={key === "portals" ? "portals" : undefined}
+          className={`ds-card sol-card scroll-mt-28${lilac ? " ds-card--lilac" : ""}`}
+        >
           <span className={iconClass} aria-hidden>
             <Icon className="h-6 w-6" />
           </span>

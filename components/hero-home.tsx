@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { useTranslations } from "next-intl";
-import { ArrowRight, Building2, MapPin, MessageCircle, MousePointerClick, ReceiptText, TrendingUp, Zap } from "lucide-react";
+import { ArrowRight, Building2, MapPin, MessageCircle, ReceiptText, TrendingUp, Workflow } from "lucide-react";
 import { QuantisFloat } from "@/components/quantis-float";
 import { Link } from "@/i18n/routing";
 
@@ -100,7 +100,7 @@ export function HeroHome() {
   const trust = t.raw("trust") as { title: string; sub: string }[];
   const cards = t.raw("cards") as { title: string; sub: string }[];
   const trustIcons = [Building2, MapPin, ReceiptText];
-  const cardIcons = [TrendingUp, Zap, MessageCircle];
+  const cardIcons = [TrendingUp, Workflow, MessageCircle];
 
   return (
     <section ref={sectionRef} className="hero-home">
@@ -137,18 +137,27 @@ export function HeroHome() {
           </h1>
 
           <p className="hero-home-support">{t("intro")}</p>
+          <p className="hero-home-support hero-home-support--portals">{t("portalsSub")}</p>
 
           <div className="hero-home-cta">
             <Link href="/audit-gratuito" className="hero-home-cta-primary">
               {t("ctaPrimary")}
               <ArrowRight className="h-5 w-5" aria-hidden />
             </Link>
-            <Link href="/progetti" className="hero-home-cta-secondary">
+            <Link
+              href={{ pathname: "/servizi", hash: "portals" }}
+              className="hero-home-cta-secondary"
+            >
               {t("ctaSecondary")}
-              <MousePointerClick className="h-4 w-4" aria-hidden />
+              <Workflow className="h-4 w-4" aria-hidden />
             </Link>
           </div>
-          <p className="mt-3 text-xs text-[var(--light-text-muted)]">{t("reply")}</p>
+          <p className="hero-home-note">
+            {t("reply")}{" "}
+            <Link href="/progetti" className="hero-home-work-link">
+              {t("ctaWork")}
+            </Link>
+          </p>
 
           <ul className="hero-home-trust" aria-label="QC Tech">
             {trust.map((item, i) => {
@@ -175,7 +184,7 @@ export function HeroHome() {
               <QuantisFloat placement="hero" />
             </div>
             {cards.map((card, i) => {
-              const Icon = cardIcons[i] ?? Zap;
+              const Icon = cardIcons[i] ?? Workflow;
               return (
                 <div
                   key={card.title}

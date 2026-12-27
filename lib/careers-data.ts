@@ -25,10 +25,15 @@ export type CareerLanguage = (typeof CAREER_LANGUAGES)[number];
 
 export type CareerSection =
   | { kind: "text"; title: string; body: string[] }
-  | { kind: "list"; title: string; items: string[] };
+  | { kind: "list"; title: string; items: string[] }
+  /** Tariffe provvigioni: componente condiviso con la landing Client Introducer; items = condizioni contrattuali. */
+  | { kind: "commission"; title: string; items: string[] };
 
 export type CareerContent = {
   slug: string;
+  /** Title/description SEO dedicati (distinti dalla landing del programma). */
+  metaTitle?: string;
+  metaDescription?: string;
   title: string;
   subtitle: string;
   summary: string;
@@ -59,9 +64,12 @@ export const CAREER_JOBS: CareerJob[] = [
     content: {
       it: {
         slug: "procacciatore-di-clienti",
-        title: "Procacciatore di clienti",
+        metaTitle: "Client Introducer (procacciatore di clienti): candidatura",
+        metaDescription:
+          "Candidati come Client Introducer, collaborazione autonoma a sola provvigione: da remoto, Italia o Regno Unito, dal 10% al 30% sui progetti firmati. Condizioni e candidatura.",
+        title: "Client Introducer",
         subtitle:
-          "Collaborazione autonoma a provvigione · Full remote · Italia o Regno Unito",
+          "Procacciatore di clienti · Collaborazione autonoma a provvigione · Da remoto · Italia o Regno Unito",
         summary:
           "Cerchiamo professionisti con una rete di contatti tra imprenditori, studi e attività che possano aver bisogno di un sito, di un'applicazione o di un'automazione. Il ruolo è segnalarci potenziali clienti e accompagnarli fino alla firma del contratto. Preventivi, contratti e realizzazione sono a carico di QC Tech.",
         sections: [
@@ -102,12 +110,9 @@ export const CAREER_JOBS: CareerJob[] = [
             ],
           },
           {
-            kind: "list",
+            kind: "commission",
             title: "Cosa offriamo",
             items: [
-              "Provvigione sull'intero valore di sviluppo una tantum (IVA esclusa) di ogni contratto firmato, a scaglioni: 10% fino a £999; 15% da £1.000 a £2.799; 20% da £2.800 a £7.999; 25% da £8.000 a £9.999; 30% da £10.000.",
-              "Sulla manutenzione: 10% delle mensilità incassate nei primi 12 mesi.",
-              "Bonus: £500 al raggiungimento di £25.000 incassati in 12 mesi e ulteriori £1.500 a £50.000 incassati nello stesso periodo. Conta solo l'incassato, non il firmato o il fatturato.",
               "Pagamento 30 giorni dopo l'incasso della prima quota del cliente; per la manutenzione, 30 giorni dopo l'incasso della mensilità; per il bonus, 30 giorni dal raggiungimento della soglia. Importi in sterline, secondo contratto.",
               "Nessun tetto ai compensi.",
               "Collaborazione non esclusiva, compatibile con altre attività.",
@@ -115,13 +120,10 @@ export const CAREER_JOBS: CareerJob[] = [
             ],
           },
           {
-            kind: "list",
+            kind: "text",
             title: "Regole sui lead",
-            items: [
-              "Registra il lead prima del contatto autonomo del cliente con QC Tech. Entro 48 ore lavorative confermiamo se è libero o già noto.",
-              "Un lead confermato è protetto per 90 giorni. Se due introducer segnalano lo stesso cliente, prevale il primo arrivato.",
-              "Non sono registrabili i clienti già di QC Tech né i contatti già documentati negli ultimi 12 mesi.",
-              "Se per 90 giorni non invii alcuna segnalazione qualificata, la collaborazione si chiude via email. I lead già confermati restano validi fino alla loro scadenza; provvigioni e bonus già maturati restano dovuti.",
+            body: [
+              "Le regole di registrazione e conferma dei lead sono nella pagina del programma: un lead confermato è protetto per 90 giorni e, se per 90 giorni non invii alcuna segnalazione qualificata, la collaborazione si chiude via email. Provvigioni e bonus già maturati restano dovuti.",
             ],
           },
           {
@@ -151,6 +153,9 @@ export const CAREER_JOBS: CareerJob[] = [
       },
       en: {
         slug: "client-introducer",
+        metaTitle: "Client Introducer Role: Self-Employed, Commission Only",
+        metaDescription:
+          "Apply for the self-employed, commission-only Client Introducer role: remote, Italy or UK, 10–30% on signed projects. Contract terms and application.",
         title: "Client Introducer",
         subtitle:
           "Self-employed, commission only · Fully remote · Italy or United Kingdom",
@@ -194,12 +199,9 @@ export const CAREER_JOBS: CareerJob[] = [
             ],
           },
           {
-            kind: "list",
+            kind: "commission",
             title: "What we offer",
             items: [
-              "Commission on the full one-off development value (excluding VAT) of each signed contract, tiered: 10% up to £999; 15% from £1,000 to £2,799; 20% from £2,800 to £7,999; 25% from £8,000 to £9,999; 30% from £10,000.",
-              "On maintenance: 10% of the monthly fees collected in the first 12 months.",
-              "Bonus: £500 when £25,000 has been collected within 12 months, and a further £1,500 at £50,000 collected in the same period. Only money collected counts, not signed or invoiced.",
               "Payment 30 days after the client's first instalment is collected; for maintenance, 30 days after the monthly fee is collected; for the bonus, 30 days from reaching the threshold. Amounts in pounds sterling, as set out in the contract.",
               "No cap on earnings.",
               "A non-exclusive arrangement you can take on alongside your current work.",
@@ -207,13 +209,10 @@ export const CAREER_JOBS: CareerJob[] = [
             ],
           },
           {
-            kind: "list",
+            kind: "text",
             title: "Lead rules",
-            items: [
-              "Register the lead before the client contacts QC Tech independently. Within 48 working hours we confirm whether it is free or already known to us.",
-              "A confirmed lead is protected for 90 days. If two introducers refer the same client, the first to arrive prevails.",
-              "Existing QC Tech clients, and contacts already documented in the last 12 months, cannot be registered.",
-              "If you send no qualified referral for 90 days, the arrangement ends by email. Leads already confirmed remain valid until they expire; commission and bonus already earned remain due.",
+            body: [
+              "Lead registration and confirmation rules are on the programme page: a confirmed lead is protected for 90 days, and if you send no qualified referral for 90 days the arrangement ends by email. Commission and bonus already earned remain due.",
             ],
           },
           {

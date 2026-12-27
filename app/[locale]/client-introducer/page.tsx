@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 import { Link } from "@/i18n/routing";
-import { BulletList, Block, CardGrid, DataTable, PageHero } from "@/components/content-ui";
+import { BulletList, Block, CardGrid, PageHero } from "@/components/content-ui";
+import { IntroducerCommission } from "@/components/introducer-commission";
 import { IntroducerLeadForm } from "@/components/introducer-lead-form";
 
 type PageProps = { params: Promise<{ locale: string }> };
@@ -42,14 +43,8 @@ export default async function IntroducerPage({ params }: PageProps) {
         <CardGrid numbered items={t.raw("steps") as { title: string; body: string }[]} />
       </Block>
 
-      <Block title={t("ratesTitle")}>
-        <p className="mb-4 max-w-3xl text-base text-[var(--light-text-muted)]">{t("ratesIntro")}</p>
-        <DataTable head={t.raw("ratesHead") as string[]} rows={t.raw("rates") as string[][]} />
-        <p className="mt-3 text-sm text-[var(--light-text-muted)]">{t("currencyNote")}</p>
-      </Block>
-
-      <Block title={t("maintenanceTitle")}>
-        <BulletList items={t.raw("maintenance") as string[]} />
+      <Block title={t("ratesTitle")} id="commission">
+        <IntroducerCommission />
       </Block>
 
       <Block title={t("rulesTitle")}>

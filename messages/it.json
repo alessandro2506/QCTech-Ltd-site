@@ -2,12 +2,12 @@
   "meta": {
     "defaultTitle": "QC Tech | Web, E-commerce & Mobile",
     "defaultDescription": "Lo studio digitale con sede in UK, costruito per lavorare con il mondo.",
-    "servicesTitle": "Servizi",
-    "servicesDescription": "Siti web, app mobile e SEO orientati al ROI. Con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge.",
-    "visionTitle": "Chi siamo",
-    "visionDescription": "Chi siamo: Quantum Code Technologies Ltd, società britannica con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge.",
-    "contactsTitle": "Contatti",
-    "contactsDescription": "Richiedi un preventivo o un audit gratuito a Quantum Code Technologies Ltd, con sede a Bishop's Stortford e al servizio di Hertfordshire, Londra e Cambridge."
+    "servicesTitle": "Siti web e portali clienti a Bishop's Stortford",
+    "servicesDescription": "Siti da €1.100, portali clienti e automazione da €11.900. Con sede a Bishop's Stortford, operiamo in Hertfordshire, Londra e Cambridge.",
+    "visionTitle": "Chi siamo: studio web a Bishop's Stortford",
+    "visionDescription": "Chi siamo: Quantum Code Technologies Ltd, società britannica con sede a Bishop's Stortford, che opera in Hertfordshire, Londra e Cambridge.",
+    "contactsTitle": "Contatti: richiedi un preventivo per il tuo sito",
+    "contactsDescription": "Richiedi un preventivo o un audit gratuito a Quantum Code Technologies Ltd, con sede a Bishop's Stortford e che opera in Hertfordshire, Londra e Cambridge."
   },
   "nav": {
     "home": "Home",
@@ -45,7 +45,7 @@
     "registered": "Registrata nel Regno Unito",
     "ico": "Registrazione ICO ZC288640",
     "terms": "Termini e Condizioni",
-    "area": "Con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge."
+    "area": "Con sede a Bishop's Stortford, operiamo in Hertfordshire, Londra e Cambridge."
   },
   "common": {
     "scrollToTop": "Torna in cima",
@@ -88,14 +88,14 @@
   },
   "hero": {
     "headline": "Siti che portano richieste. Sistemi che fanno risparmiare tempo.",
-    "badge": "Web Design • Sistemi • Automazione",
+    "badge": "Siti web · Portali clienti · Automazione",
     "headlineA": "Siti web che portano",
     "headlineAEm": "richieste.",
     "headlineB": "Sistemi che",
     "headlineBEm": "fanno risparmiare tempo.",
-    "intro": "Progettiamo siti chiari e veloci e costruiamo sistemi pratici per attività locali in Hertfordshire, Londra e Cambridge: più richieste, meno burocrazia e più tempo per ciò che sai fare meglio.",
+    "intro": "Progettiamo siti web chiari, pensati anche per il telefono, e costruiamo sistemi pratici per attività locali in Hertfordshire, Londra e Cambridge: più richieste, meno lavoro amministrativo e più tempo per il tuo lavoro.",
     "ctaPrimary": "Richiedi il tuo audit gratuito",
-    "ctaSecondary": "Guarda i nostri lavori",
+    "ctaSecondary": "Scopri portali e automazione",
     "reply": "Risposta entro 48 ore lavorative.",
     "trust": [
       {
@@ -103,7 +103,7 @@
         "sub": "con sede a Bishop's Stortford"
       },
       {
-        "title": "Al servizio di Hertfordshire,",
+        "title": "Operiamo in Hertfordshire,",
         "sub": "Londra e Cambridge"
       },
       {
@@ -117,15 +117,17 @@
         "sub": "Dal tuo sito"
       },
       {
-        "title": "Meno lavoro manuale",
-        "sub": "Sistemi e flussi automatizzati"
+        "title": "Portali e Automazione",
+        "sub": "Meno lavoro manuale"
       },
       {
         "title": "Risposte più rapide",
         "sub": "Prenotazioni, moduli e CRM"
       }
     ],
-    "tagline": "Siti che portano richieste. Sistemi che fanno risparmiare tempo."
+    "tagline": "Siti che portano richieste. Sistemi che fanno risparmiare tempo.",
+    "portalsSub": "Quando richieste, prenotazioni e gestione superano email e fogli di calcolo, costruiamo portali clienti e automazioni attorno al tuo modo di lavorare.",
+    "ctaWork": "Guarda i nostri lavori"
   },
   "home": {
     "projects": {
@@ -220,7 +222,7 @@
         "bullets": [
           "Fino a 5 pagine (Home, Chi siamo, Servizi, Blog, Contatti)",
           "Design custom: nessun template",
-          "SEO on-page e Core Web Vitals",
+          "SEO on-page e controllo della velocità",
           "Mobile-first e SSL inclusi",
           "Opzione CMS disponibile"
         ]
@@ -427,7 +429,7 @@
   "contactsPage": {
     "eyebrow": "Contatti",
     "title": "Parliamo del tuo progetto",
-    "intro": "Dicci di cosa hai bisogno. Rispondiamo entro 48 ore lavorative con un passo successivo chiaro. Con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge.",
+    "intro": "Dicci di cosa hai bisogno. Rispondiamo entro 48 ore lavorative con un passo successivo chiaro. Con sede a Bishop's Stortford, operiamo in Hertfordshire, Londra e Cambridge.",
     "addressLabel": "Sede legale",
     "formTitle": "Modulo richiesta",
     "formHint": "Le richieste sono inviate in modo sicuro al nostro team via email.",
@@ -456,8 +458,8 @@
   },
   "servicesPage": {
     "eyebrow": "Servizi",
-    "title": "Siti e sistemi per attività locali",
-    "intro": "Due percorsi chiari: un sito professionale, oppure un sistema su misura che ti toglie la burocrazia di dosso. I prezzi di partenza sono pubblici; il prezzo finale è definito in un preventivo scritto. Con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge.",
+    "title": "Siti web, portali clienti e automazione per attività locali",
+    "intro": "Due percorsi chiari: un sito professionale, oppure un sistema su misura che ti toglie la burocrazia di dosso. I prezzi di partenza sono pubblici; il prezzo finale è definito in un preventivo scritto. Con sede a Bishop's Stortford, operiamo in Hertfordshire, Londra e Cambridge.",
     "sectorsEyebrow": "Collaborazioni attive",
     "sectorsTitle": "Settori in cui operiamo",
     "sectorsIntro": "Siti, portali, integrazioni e strumenti digitali per attività di questi settori.",
@@ -468,7 +470,7 @@
         "title": "Ospitalità e direct booking",
         "description": "Progetti per strutture ricettive: motori di prenotazione, multilingua, upsell servizi e integrazioni con channel manager / PMS.",
         "bullets": [
-          "Siti veloci e mobile-first per ricerca locale e internazionale",
+          "Siti mobile-first per la ricerca locale e internazionale",
           "Form e flussi prenotazione con tracciamento conversioni",
           "SEO hospitality e contenuti stagionali (offerte, eventi)"
         ]
@@ -581,7 +583,7 @@
     "welcome": {
       "eyebrow": "Promo Welcome",
       "title": "Siti web e restyle a prezzo di lancio per i primi 50 clienti",
-      "body": "Firma il contratto del progetto insieme al piano di manutenzione mensile Basic e ottieni:",
+      "body": "Pensata per professionisti, microimprese, startup e attività locali che partono online. Firma il contratto di progetto insieme al piano mensile di manutenzione Basic e ottieni:",
       "items": [
         {
           "label": "Sito web",
@@ -695,8 +697,8 @@
     "consent": "Conferma di aver letto la Privacy Policy."
   },
   "Metadata": {
-    "title": "Siti web a Bishop's Stortford, al servizio di Londra e Cambridge | QC Tech",
-    "description": "Siti nuovi e restyle per studi, artigiani e ristoranti. Con sede a Bishop's Stortford e al servizio di Londra e Cambridge, con un preventivo che non cambia a metà lavoro.",
+    "title": "Siti web a Bishop's Stortford, per Londra e Cambridge | QC Tech",
+    "description": "Siti nuovi e restyle per studi, artigiani e ristoranti. Con sede a Bishop's Stortford, operiamo a Londra e Cambridge, con un preventivo che non cambia a metà lavoro.",
     "keywords": "agenzia web UK, sviluppo web Hertfordshire, siti web Londra, siti web Cambridge, sviluppo app mobile UK, e-commerce UK Italia, agenzia web italiana UK, React Native UK, Next.js UK, agenzia digitale italiani in UK"
   },
   "Hero": {
@@ -719,11 +721,11 @@
   "Services": {
     "web": {
       "title": "Siti web che generano contatti",
-      "description": "Dalla landing page al sito corporate completo. Costruiti per farsi trovare nelle ricerche locali e trasformare i visitatori in richieste. Veloci, mobile-first e pronti per la SEO."
+      "description": "Dalla landing page al sito corporate completo. Progettati per farsi trovare nelle ricerche locali e trasformare le visite in richieste. Adatti al telefono e con una struttura pensata per la ricerca."
     },
     "ecommerce": {
       "title": "E-commerce ottimizzato per vendere",
-      "description": "Negozi online progettati per la conversione. UX, velocità e flussi di acquisto pensati per ridurre l'abbandono e aumentare il valore medio del carrello."
+      "description": "Negozi online costruiti attorno a catalogo, pagamento e magazzino. UX e flussi di acquisto pensati per ridurre i carrelli abbandonati."
     },
     "mobile": {
       "title": "App mobile con integrazione AI",
@@ -741,14 +743,14 @@
     "cta": "Richiedi un audit gratuito del sito dal modulo contatti. Senza impegno."
   },
   "FAQ": {
-    "title": "Domande frequenti",
+    "title": "Siti e portali: prezzi, tempi e come lavoriamo",
     "ctaTitle": "Pronto a iniziare? Richiedi un preventivo gratuito. Risposta entro 48 ore lavorative.",
     "ctaBody": "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore lavorative ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
     "ctaButton": "Richiedi Preventivo",
     "q1": "Quanto costa un sito web?",
-    "a1": "Le landing page partono da €1.100. L'offerta Welcome è €490 per i primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi) e con un ambito selezionato. Fuori dall'offerta, i siti vetrina partono da €1.400, la Vetrina Pro da €3.300 e i siti corporate da €9.500. Web app e portali partono da €11.900. Ogni progetto riceve un preventivo personalizzato.",
+    "a1": "Le landing page partono da €1.100. L'offerta Welcome è €490 per professionisti, microimprese, startup e attività locali che partono online: è riservata ai primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi) e con un perimetro definito e concordato. Fuori dall'offerta, i siti vetrina partono da €1.400, la Vetrina Pro (per PMI strutturate) da €3.300 e i siti corporate da €9.500. Web app e portali partono da €11.900. Ogni progetto riceve un preventivo scritto. Gli importi in euro sono indicativi, perché basati sul valore della sterlina.",
     "q2": "Lavorate con aziende italiane?",
-    "a2": "Sì. Operiamo sia in UK che in Italia. Gestiamo contenuti in IT e EN, lavoriamo tenendo conto di UK GDPR e GDPR UE, e fatturiamo in GBP ed EUR.",
+    "a2": "Sì. Lavoriamo con clienti nel Regno Unito e in Italia. Gestiamo contenuti in IT e EN e lavoriamo tenendo conto di UK GDPR e GDPR UE. I prezzi di riferimento sono in sterline; sul sito italiano gli importi in euro sono indicativi e fa fede il preventivo scritto.",
     "q3": "Cos'è l'audit gratuito del sito?",
     "a3": "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore lavorative ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
     "q4": "Quanto tempo richiede un progetto web?",
@@ -766,7 +768,7 @@
     "q10": "Potete ridisegnare il mio sito esistente senza perdere il posizionamento su Google?",
     "a10": "Sì, e questo è fondamentale. Un redesign fatto senza cura per la SEO può distruggere anni di posizionamento. Conduciamo un audit SEO completo prima di qualsiasi redesign, preserviamo tutti gli URL esistenti o impostiamo i redirect corretti, e trasferiamo tutti i dati strutturati e i metadati. La tua visibilità su Google è protetta durante l'intero processo.",
     "q11": "Offrite manutenzione del sito web dopo il lancio?",
-    "a11": "Sì. Offriamo piani di manutenzione mensile a partire da €110/mese. I piani comprendono aggiornamenti di sicurezza, monitoraggio delle performance, modifiche ai contenuti e correzione di bug, e l'ambito cresce con il piano: €110, €190, €335 o €600 al mese per i siti. Web app e app hanno piani dedicati (€260, €450 o €775 al mese). Un sito senza manutenzione è una passività: ci assicuriamo che il tuo resti veloce, sicuro e aggiornato.",
+    "a11": "Sì. Offriamo piani di manutenzione mensile a partire da €110/mese. I piani comprendono aggiornamenti di sicurezza, monitoraggio delle prestazioni, modifiche ai contenuti e correzione di bug, e il perimetro cresce con il piano: €110, €190, €335 o €600 al mese per i siti. Web app e app hanno piani dedicati (€260, €450 o €775 al mese). Un sito senza manutenzione si degrada col tempo: noi ci occupiamo di tenere il tuo aggiornato e monitorato.",
     "q12": "Potete integrare l'AI nel mio sito o nella mia app?",
     "a12": "Assolutamente sì. L'integrazione AI è una delle nostre competenze principali. Implementiamo AI per: chatbot intelligenti e automazione del servizio clienti, analisi e moderazione dei contenuti, motori di personalizzazione, ricerca predittiva, riconoscimento delle immagini e reportistica automatizzata. Utilizziamo OpenAI, Google AI e modelli personalizzati in base al caso d'uso, sempre dove aggiunge valore reale al business.",
     "q13": "Cos'è un MVP e ne ho bisogno per la mia idea di app?",
@@ -786,13 +788,15 @@
     "q20": "Potete aggiungere un'area clienti, le prenotazioni online o collegare il negozio al magazzino?",
     "a20": "Sì. Portali clienti, prenotazioni e integrazioni con magazzino, ERP o marketplace si quotano dopo una call, perché il prezzo dipende da cosa devono fare.",
     "q21": "Quanto costa un portale o una web app?",
-    "a21": "Portali e web app partono da €11.900. Si parte da una discovery a pagamento, poi si concorda per iscritto un ambito chiuso, così il preventivo non cambia se l'ambito non cambia.",
+    "a21": "Portali e web app partono da €11.900 (circa £10.000), per aziende con processi, prenotazioni, CRM o aree clienti. Si parte da un'analisi preliminare a pagamento, poi si concorda per iscritto un perimetro definito, così il preventivo non cambia se il perimetro non cambia.",
     "q22": "Quanto costa la manutenzione di un sito?",
     "a22": "La manutenzione di un sito costa €110, €190, €335 o €600 al mese, a seconda del piano. Web app e app hanno piani dedicati (€260, €450 o €775 al mese). Il piano si sceglie nel preventivo.",
     "q23": "Quanto costa Q.U.A.N.T.I.S. P.A.?",
     "a23": "Q.U.A.N.T.I.S. P.A., il nostro assistente AI per il tuo sito, parte da €95 al mese. Il prezzo finale dipende dall'allestimento e lo confermiamo nel preventivo.",
     "q24": "Cos'è il programma Client Introducer?",
-    "a24": "Se conosci un'azienda che ha bisogno di un sito, un portale o un'automazione, puoi presentarla a QC Tech e ricevere una provvigione su ogni progetto firmato: 10% fino a £999, 15% da £1.000 a £2.799, 20% da £2.800 a £7.999, 25% da £8.000 a £9.999 e 30% da £10.000 (importi in sterline, equivalente in euro indicativo). Confermiamo ogni lead per iscritto entro 48 ore lavorative."
+    "a24": "Se conosci un'azienda che ha bisogno di un sito, un portale o un'automazione, puoi presentarla a QC Tech e ricevere una provvigione su ogni progetto firmato: 10% fino a £999, 15% da £1.000 a £2.799, 20% da £2.800 a £7.999, 25% da £8.000 a £9.999 e 30% da £10.000 (importi in sterline, equivalente in euro indicativo). Confermiamo ogni lead per iscritto entro 48 ore lavorative.",
+    "metaTitle": "FAQ: prezzi, tempi e portali clienti",
+    "metaDescription": "Risposte dirette su prezzi dei siti da €1.100, portali da €11.900, tempi, manutenzione e modo di lavorare. Con sede a Bishop's Stortford, operiamo in Hertfordshire, Londra e Cambridge."
   },
   "FinalCTA": {
     "headline": "Pronto a trasformare il tuo sito in un generatore di clienti?",
@@ -808,7 +812,7 @@
     },
     "chips": [
       "Società registrata nel Regno Unito",
-      "Al servizio di Hertfordshire, Londra e Cambridge",
+      "Operiamo in Hertfordshire, Londra e Cambridge",
       "Inghilterra e Italia"
     ],
     "story": {
@@ -824,7 +828,7 @@
       "v1_title": "Niente gergo tecnico",
       "v1_body": "Spieghiamo quello che facciamo in modo chiaro. Sai sempre cosa stai pagando e perché.",
       "v2_title": "Costruito sui tuoi obiettivi",
-      "v2_body": "Ogni progetto parte da ciò che vuoi ottenere: più richieste, risposte più rapide, meno burocrazia ripetitiva.",
+      "v2_body": "Ogni progetto parte da ciò che vuoi ottenere: più richieste, risposte più rapide, meno lavoro amministrativo ripetitivo.",
       "v3_title": "Fatto per durare",
       "v3_body": "Puntiamo a un lavoro pulito e manutenibile e a una consegna chiara, così non resti mai con dei dubbi.",
       "v4_title": "Prezzi chiari, per iscritto",
@@ -1059,7 +1063,7 @@
     "meta": {
       "title": "Lavora con noi",
       "description": "Posizioni aperte in QC Tech: collaborazioni da remoto per chi risiede in Italia o nel Regno Unito.",
-      "jobDescriptionSuffix": "Lavora con noi | QC Tech"
+      "jobDescriptionSuffix": "Lavora con noi"
     },
     "list": {
       "eyebrow": "Lavora con noi",
@@ -1109,7 +1113,11 @@
       "detailMode": "Modalità",
       "detailCountries": "Paesi",
       "detailLanguages": "Lingue",
-      "applyCta": "Candidati"
+      "applyCta": "Candidati",
+      "rulesLinkTitle": "Regole complete del programma",
+      "rulesLinkBody": "Registrazione del lead, conferma scritta, protezione di 90 giorni e cosa non fa l'introducer sono indicati nella pagina del programma Client Introducer.",
+      "rulesLinkCta": "Leggi le regole del programma",
+      "leadRulesShort": "Le regole di registrazione e conferma dei lead sono nella pagina del programma: un lead confermato è protetto per 90 giorni e, se per 90 giorni non invii alcuna segnalazione qualificata, la collaborazione si chiude via email."
     },
     "form": {
       "title": "Candidatura",
@@ -1184,7 +1192,7 @@
   },
   "freeAudit": {
     "meta": {
-      "title": "Audit gratuito del sito",
+      "title": "Audit gratuito del sito per piccole imprese",
       "description": "Inviaci il tuo sito e lo analizziamo gratis: design, velocità, visibilità su Google e richieste di contatto. Video e riepilogo scritto entro 48 ore lavorative."
     },
     "badge": "Gratis · Senza impegno · Risposta entro 48 ore lavorative",
@@ -1193,7 +1201,7 @@
     "points": [
       "Analizzato da una persona, non da un punteggio automatico",
       "Priorità chiare da applicare con noi o in autonomia",
-      "Azienda UK con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge; operativa anche in Italia"
+      "Azienda UK con sede a Bishop's Stortford, che opera in Hertfordshire, Londra e Cambridge; operativa anche in Italia"
     ],
     "form": {
       "title": "Richiedi l'audit gratuito",
@@ -1232,7 +1240,7 @@
         },
         {
           "title": "Velocità e smartphone",
-          "body": "Quanto è veloce e come funziona sul telefono dei tuoi clienti."
+          "body": "Quanto si carica in fretta e come funziona sul telefono dei tuoi clienti."
         },
         {
           "title": "Visibilità su Google",
@@ -1285,8 +1293,8 @@
   },
   "introducerPage": {
     "meta": {
-      "title": "Programma Client Introducer",
-      "description": "Presenta un'azienda a QC Tech e ricevi una provvigione su ogni progetto firmato. Scaglioni chiari, conferma del lead entro 48 ore lavorative e protezione del lead per 90 giorni."
+      "title": "Programma Client Introducer: provvigioni dal 10% al 30%",
+      "description": "Presenta un'azienda a QC Tech e ricevi dal 10% al 30% di provvigione su ogni progetto firmato. Scaglioni per valore, conferma del lead entro 48 ore lavorative, protezione di 90 giorni."
     },
     "eyebrow": "Client Introducer",
     "title": "Presenta un cliente. Guadagni quando il progetto viene firmato.",
@@ -1305,7 +1313,7 @@
       },
       {
         "title": "Ce ne occupiamo noi",
-        "body": "QC Tech gestisce discovery, preventivo, contratto e realizzazione. Prezzi, sconti, firma e incasso restano sempre a QC Tech."
+        "body": "QC Tech gestisce analisi preliminare, preventivo, contratto e realizzazione. Prezzi, sconti, firma e incasso restano sempre a QC Tech."
       },
       {
         "title": "Vieni pagato",
@@ -1313,40 +1321,6 @@
       }
     ],
     "ratesTitle": "Provvigione",
-    "ratesIntro": "L'aliquota dipende dal valore di sviluppo una tantum di ogni contratto cliente firmato, IVA esclusa. L'aliquota dello scaglione raggiunto si applica sull'intero importo.",
-    "ratesHead": [
-      "Valore del progetto",
-      "Provvigione"
-    ],
-    "rates": [
-      [
-        "Fino a £999",
-        "10%"
-      ],
-      [
-        "£1.000 – £2.799",
-        "15%"
-      ],
-      [
-        "£2.800 – £7.999",
-        "20%"
-      ],
-      [
-        "£8.000 – £9.999",
-        "25%"
-      ],
-      [
-        "Da £10.000",
-        "30%"
-      ]
-    ],
-    "maintenanceTitle": "Manutenzione e bonus",
-    "maintenance": [
-      "Manutenzione: 10% di ogni canone mensile effettivamente incassato nei primi 12 mesi.",
-      "Bonus: £500 al raggiungimento di £25.000 incassati in 12 mesi e ulteriori £1.500 a £50.000 incassati nello stesso periodo.",
-      "Conta solo l'incassato, non il firmato o il fatturato."
-    ],
-    "currencyNote": "Gli importi sono in sterline (£), valuta del contratto. Equivalente in euro indicativo al cambio di £1 ≈ €1,19.",
     "rulesTitle": "Regole sui lead",
     "rules": [
       "Registra il lead prima che l'azienda contatti QC Tech in autonomia.",
@@ -1367,7 +1341,61 @@
     "applyBody": "Leggi le condizioni complete e invia la candidatura. Il ruolo è autonomo, a sola provvigione e interamente da remoto.",
     "applyCta": "Vedi condizioni e candidati",
     "seeAlso": "Scopri cosa vendiamo: siti per PMI, portali e automazione.",
-    "seeAlsoCta": "Servizi e prezzi"
+    "seeAlsoCta": "Servizi e prezzi",
+    "commission": {
+      "tiersTitle": "Provvigione in base al valore del progetto",
+      "tiersNote": "L'aliquota dipende dal valore di sviluppo una tantum di ogni contratto cliente firmato, IVA esclusa. L'aliquota dello scaglione raggiunto si applica sull'intero importo. Gli importi sono in sterline (£); gli equivalenti in euro sono indicativi, al cambio di £1 ≈ €1,19.",
+      "tiers": [
+        {
+          "range": "Fino a £999",
+          "rate": "10%",
+          "eur": "circa €1.190"
+        },
+        {
+          "range": "£1.000 – £2.799",
+          "rate": "15%",
+          "eur": "circa €1.190 – €3.330"
+        },
+        {
+          "range": "£2.800 – £7.999",
+          "rate": "20%",
+          "eur": "circa €3.330 – €9.520"
+        },
+        {
+          "range": "£8.000 – £9.999",
+          "rate": "25%",
+          "eur": "circa €9.520 – €11.900"
+        },
+        {
+          "range": "Da £10.000",
+          "rate": "30%",
+          "eur": "da circa €11.900"
+        }
+      ],
+      "maintenance": {
+        "label": "Manutenzione",
+        "rate": "10%",
+        "body": "di ogni canone mensile effettivamente incassato nei primi 12 mesi."
+      },
+      "bonusLabel": "Bonus",
+      "bonus": [
+        {
+          "amount": "£500",
+          "body": "al raggiungimento di £25.000 incassati in 12 mesi (circa €595).",
+          "eur": ""
+        },
+        {
+          "amount": "+ £1.500",
+          "body": "a £50.000 incassati nello stesso periodo (circa €1.785)."
+        }
+      ],
+      "pills": [
+        "Conferma scritta del lead entro 48 ore lavorative",
+        "Lead confermato protetto per 90 giorni",
+        "Conta solo l'incassato"
+      ],
+      "currency": "Gli importi sono in sterline (£), valuta del contratto. Equivalenti in euro indicativi, perché basati sul valore della sterlina."
+    }
   },
   "introducerLead": {
     "yourDetails": "I tuoi dati",
@@ -1409,13 +1437,13 @@
   },
   "pricingPage": {
     "meta": {
-      "title": "Prezzi e manutenzione",
-      "description": "Prezzi di partenza pubblici per siti, portali, automazione e manutenzione. Ogni progetto riceve un preventivo scritto dopo una breve conversazione."
+      "title": "Prezzi dei siti web e dei portali clienti",
+      "description": "Siti da €1.100, portali e automazione da €11.900, manutenzione da €110 al mese. Prezzi indicativi in euro, preventivo scritto per ogni progetto."
     },
     "eyebrow": "Prezzi",
-    "title": "Prezzi di partenza semplici, preventivo scritto per ogni progetto",
-    "intro": "I prezzi sono in euro, IVA esclusa dove applicabile. “Da” indica il punto di partenza: il prezzo finale è definito nel preventivo, dopo aver concordato l'ambito. Con sede a Bishop's Stortford, al servizio di Hertfordshire, Londra e Cambridge.",
-    "smeTitle": "Siti per PMI",
+    "title": "Prezzi di siti e portali, con preventivo scritto per ogni progetto",
+    "intro": "I prezzi sono in euro (€), indicativi perché basati sul valore della sterlina, e al netto di IVA. “Da” indica il punto di partenza: il prezzo finale è definito nel preventivo scritto, dopo aver concordato il perimetro. Con sede a Bishop's Stortford, operiamo in Hertfordshire, Londra e Cambridge.",
+    "smeTitle": "Siti per professionisti e PMI",
     "head": [
       "Servizio",
       "Prezzo",
@@ -1425,7 +1453,7 @@
       [
         "Offerta Welcome",
         "€490",
-        "Per i primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi). Ambito selezionato, non illimitato."
+        "Per professionisti, microimprese, startup e attività locali che partono online: primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi). Perimetro definito e concordato, non illimitato."
       ],
       [
         "Landing page",
@@ -1440,7 +1468,7 @@
       [
         "Vetrina Pro",
         "da €3.300",
-        "6–10 pagine, CMS, blog e mappa."
+        "Per PMI strutturate: 6–10 pagine, CMS, blog e mappa."
       ],
       [
         "Sito corporate",
@@ -1463,7 +1491,7 @@
       [
         "Web app o portale",
         "da €11.900",
-        "Prima una discovery a pagamento, poi un ambito chiuso. Accesso, ruoli, integrazioni."
+        "Per aziende con processi, prenotazioni, CRM o aree clienti. Prima un'analisi preliminare a pagamento, poi un perimetro definito e concordato. Accesso, ruoli, integrazioni."
       ],
       [
         "E-commerce complesso",
@@ -1520,15 +1548,17 @@
     "ctaTitle": "Non sai quale fa per te?",
     "ctaBody": "Parti da un audit gratuito del tuo sito attuale, oppure raccontaci il progetto.",
     "ctaAudit": "Richiedi un audit gratuito del sito",
-    "ctaContact": "Richiedi una discovery call"
+    "ctaContact": "Richiedi una discovery call",
+    "currencyTitle": "Valuta e IVA",
+    "currencyBody": "Sul sito italiano i prezzi sono in euro (€) per clienti in Italia e nell'UE: sono indicativi, perché basati sul valore della sterlina, e fa fede l'importo indicato nel preventivo scritto. Sul sito inglese i prezzi sono in sterline (£), la valuta dei nostri contratti. Gli importi sono al netto di IVA. L'IVA si aggiunge solo dove è dovuta e il preventivo indica se si applica al tuo caso: cliente nel Regno Unito, oppure impresa in Italia o nell'UE."
   },
   "processPage": {
     "meta": {
-      "title": "Il nostro processo",
-      "description": "Dall'audit gratuito al lancio e al supporto: come lavoriamo, cosa ci serve da te e cosa ricevi a ogni passo."
+      "title": "Il nostro processo: dall'audit gratuito al lancio",
+      "description": "Come funziona un progetto di sito o portale: audit gratuito, perimetro scritto, pagamenti a rate, lancio e supporto. Cosa ci serve da te a ogni passo."
     },
     "eyebrow": "Processo",
-    "title": "Dal primo contatto al supporto dopo il lancio",
+    "title": "Come funziona un progetto web: dall'audit gratuito al lancio e al supporto",
     "intro": "Un processo breve e prevedibile. Sai sempre qual è il prossimo passo, quanto costa e quando devi decidere.",
     "steps": [
       {
@@ -1536,8 +1566,8 @@
         "body": "Analizziamo il tuo sito attuale e ti diciamo cosa frena le richieste: un breve video e un riepilogo scritto con 3–5 priorità, entro 48 ore lavorative. Senza impegno."
       },
       {
-        "title": "Discovery e preventivo",
-        "body": "Concordiamo per iscritto obiettivi, utenti e ambito, così il preventivo resta lo stesso. Per portali e web app la discovery è un primo passo a pagamento. Un preventivo scritto con ambito chiuso e pagamenti a rate, indicati nel contratto."
+        "title": "Analisi preliminare e preventivo",
+        "body": "Concordiamo per iscritto obiettivi, utenti e ambito, così il preventivo resta lo stesso. Per portali e web app l'analisi preliminare è un primo passo a pagamento. Un preventivo scritto con perimetro definito e concordato e pagamenti a rate, indicati nel contratto."
       },
       {
         "title": "Sprint di sviluppo",
@@ -1561,11 +1591,11 @@
   },
   "sectorsPage": {
     "meta": {
-      "title": "Settori",
-      "description": "I tipi di attività per cui lavoriamo: ospitalità, trasporti, traslochi, servizi locali, cliniche e studi professionali."
+      "title": "Siti per ospitalità, artigiani e servizi locali",
+      "description": "Siti e sistemi per hotel, ristoranti, noleggio con conducente, traslochi, servizi locali, cliniche e studi professionali in Hertfordshire, Londra e Cambridge."
     },
     "eyebrow": "Settori",
-    "title": "Per chi lavoriamo",
+    "title": "Siti e sistemi per ospitalità, artigiani e studi professionali",
     "intro": "Attività locali e studi professionali in Hertfordshire, Londra e Cambridge, con base a Bishop's Stortford. I settori qui sotto sono quelli che conosciamo meglio; sono esempi del tipo di lavoro, non un elenco di clienti.",
     "workTitle": "Cosa costruiamo di solito",
     "work": [
@@ -1594,9 +1624,9 @@
       "title": "Pensato per crescere • Costruito per le prestazioni",
       "items": [
         "Siti moderni, mobile-first",
-        "Veloci e sicuri",
-        "Sistemi che fanno risparmiare tempo",
-        "Fatti per convertire"
+        "Adatti al telefono e curati nel tempo",
+        "Sistemi costruiti sul tuo flusso di lavoro",
+        "Pensati per portare richieste"
       ]
     },
     "solutions": {
@@ -1604,8 +1634,8 @@
       "title": "Soluzioni che lavorano quanto te",
       "lead": "Da una presenza online professionale a sistemi aziendali completamente automatizzati: scegli ciò che ti serve ora e cresci quando sei pronto.",
       "sme": {
-        "title": "Siti per PMI",
-        "sub": "Professionali, veloci e pensati per trasformare i visitatori in richieste.",
+        "title": "Siti per professionisti e PMI",
+        "sub": "Siti chiari, adatti al telefono, pensati per trasformare le visite in richieste.",
         "points": [
           "Design mobile-first",
           "Struttura pronta per la SEO",
@@ -1615,12 +1645,12 @@
         "priceLabel": "Offerta Welcome",
         "price": "€490",
         "priceAlt": "Pro da €3.300",
-        "note": "Welcome: primi 50 clienti, si applicano condizioni.",
+        "note": "Welcome: per professionisti e microimprese, primi 50 clienti, si applicano condizioni.",
         "cta": "Scopri i siti"
       },
       "portals": {
         "title": "Portali e Automazione",
-        "sub": "Sistemi su misura che semplificano prenotazioni, amministrazione e gestione clienti.",
+        "sub": "Sistemi su misura per aziende con processi, prenotazioni, CRM o aree clienti.",
         "points": [
           "Portali clienti e dashboard",
           "Automazione di prenotazioni e flussi",
@@ -1630,10 +1660,10 @@
         "priceLabel": "da",
         "price": "€11.900",
         "priceAlt": "",
-        "note": "Prima una discovery a pagamento, poi un ambito chiuso.",
+        "note": "Prima un'analisi preliminare a pagamento, poi un perimetro definito e concordato.",
         "cta": "Scopri i sistemi"
       },
-      "guide": "Quale è quale? La Landing (da €1.100) è una singola pagina mirata. Welcome (€490) è un'offerta ad ambito limitato per i primi 50 clienti, con condizioni. Pro (da €3.300) è un sito più ampio con CMS, blog e mappa.",
+      "guide": "Quale è quale? Welcome (€490, con condizioni) è per professionisti, microimprese, startup e attività locali che partono online. Pro (da €3.300) è per PMI strutturate che hanno bisogno di un sito più ampio con CMS, blog e mappa. Portali e Automazione (da €11.900) è per aziende con processi, prenotazioni, CRM o aree clienti. Le landing page partono da €1.100.",
       "guideLink": "Vedi tutti i prezzi"
     },
     "sectors": {
@@ -1681,7 +1711,7 @@
           "body": "Analizziamo il tuo sito, i tuoi sistemi e i tuoi obiettivi e ti mostriamo dove sono i miglioramenti rapidi."
         },
         {
-          "title": "Discovery",
+          "title": "Analisi preliminare",
           "body": "Ascoltiamo, pianifichiamo e definiamo la soluzione migliore per la tua attività e il tuo budget."
         },
         {
@@ -1705,23 +1735,23 @@
         "name": "Starter · Offerta Welcome",
         "label": "Offerta Welcome",
         "price": "€490",
-        "desc": "Ideale per le nuove attività che vanno online.",
+        "desc": "Per professionisti, microimprese, startup e attività locali che partono online.",
         "points": [
           "Fino a 5 pagine, design su misura",
           "Mobile-first, SSL incluso",
           "Modulo di contatto e mappa",
-          "SEO on-page e Core Web Vitals",
+          "Basi di SEO on-page e controllo della velocità",
           "Indicazioni sull'hosting"
         ],
-        "cond": "Per i primi 50 clienti, con il piano di manutenzione Basic (minimo 24 mesi). Ambito selezionato, non illimitato.",
-        "cta": "Parti con Welcome"
+        "cond": "Per i primi 50 clienti, con il piano di manutenzione Basic (minimo 24 mesi). Perimetro definito e concordato, non illimitato.",
+        "cta": "Inizia con Welcome"
       },
       "pro": {
         "badge": "Più richiesto",
         "name": "Sito Pro",
         "label": "da",
         "price": "€3.300",
-        "desc": "Per le attività consolidate pronte a crescere.",
+        "desc": "Per PMI strutturate pronte a crescere.",
         "points": [
           "6–10 pagine, design su misura",
           "CMS e blog: facile da aggiornare",
@@ -1730,13 +1760,13 @@
           "Integrazioni di base"
         ],
         "cond": "Il prezzo finale è definito in un preventivo scritto.",
-        "cta": "Parti con Pro"
+        "cta": "Inizia con Pro"
       },
       "portals": {
         "name": "Portali e Automazione",
         "label": "da",
         "price": "€11.900",
-        "desc": "Sistemi su misura costruiti attorno al tuo flusso di lavoro.",
+        "desc": "Per aziende con processi, prenotazioni, CRM o aree clienti.",
         "points": [
           "Portale o web app su misura",
           "Accesso, ruoli e integrazioni",
@@ -1744,7 +1774,7 @@
           "CRM e integrazioni",
           "Pagamenti a fasi"
         ],
-        "cond": "Prima una discovery a pagamento, poi un ambito chiuso.",
+        "cond": "Prima un'analisi preliminare a pagamento, poi un perimetro definito e concordato.",
         "cta": "Parliamo del tuo progetto"
       }
     },
@@ -1752,11 +1782,11 @@
       "town": {
         "small": "Con sede a",
         "name": "Bishop's Stortford",
-        "sub": "Al servizio di Hertfordshire, Londra e Cambridge.",
+        "sub": "Operiamo in Hertfordshire, Londra e Cambridge.",
         "alt": "Foto illustrativa di un prato in un villaggio dell'Hertfordshire"
       },
       "title": "Pronto a crescere online?",
-      "body": "Richiedi un audit gratuito e senza impegno del tuo sito e scopri come possiamo aiutarti ad avere più richieste e a risparmiare tempo con sistemi più intelligenti.",
+      "body": "Richiedi un audit gratuito e senza impegno del tuo sito e scopri dove può portarti più richieste.",
       "cta": "Richiedi il tuo audit gratuito",
       "ticks": [
         "Senza impegno",
@@ -1767,7 +1797,7 @@
   },
   "pageChips": {
     "services": [
-      "Siti per PMI",
+      "Siti per professionisti e PMI",
       "Portali e Automazione",
       "Preventivo scritto per ogni progetto"
     ],
@@ -1780,12 +1810,12 @@
     ],
     "process": [
       "Audit gratuito",
-      "Ambito scritto",
+      "Perimetro scritto",
       "Pagamenti a rate"
     ],
     "pricing": [
       "Prezzi indicati per iscritto",
-      "Euro, IVA esclusa dove applicabile",
+      "Euro indicativi, IVA esclusa",
       "Pagamenti a rate"
     ],
     "contact": [
@@ -1806,5 +1836,23 @@
       "Portfolio e demo",
       "Concept indicati come tali"
     ]
+  },
+  "inBrief": {
+    "home": {
+      "title": "In breve",
+      "text": "QC Tech (Quantum Code Technologies Ltd) è uno studio web britannico con sede a Bishop's Stortford, nell'Hertfordshire. Operiamo in Hertfordshire, Londra e Cambridge e con clienti in Italia. Le landing page partono da €1.100, l'offerta Welcome costa €490 per i primi 50 clienti (si applicano condizioni), portali clienti e automazione partono da €11.900. Ogni progetto parte da un audit gratuito o da una chiamata, poi un preventivo scritto. Rispondiamo entro 48 ore lavorative."
+    },
+    "services": {
+      "title": "In breve",
+      "text": "QC Tech realizza due tipi di progetto: siti per professionisti e PMI (landing page da €1.100, Vetrina Pro da €3.300, siti corporate da €9.500) e portali clienti e automazione dei flussi per aziende con prenotazioni, CRM o aree clienti (da €11.900). Abbiamo sede a Bishop's Stortford e operiamo in Hertfordshire, Londra e Cambridge. I prezzi sono indicati in un preventivo scritto."
+    },
+    "pricing": {
+      "title": "In breve",
+      "text": "I siti partono da €1.100 per una landing page, €1.400 per un sito vetrina, €3.300 per la Vetrina Pro e €9.500 per un sito corporate. L'offerta Welcome costa €490 per i primi 50 clienti, con il piano di manutenzione Basic (minimo 24 mesi). Portali e web app partono da €11.900. La manutenzione dei siti va da €110 a €600 al mese. Ogni prezzo è confermato in un preventivo scritto e i pagamenti sono a rate. Gli importi in euro sono indicativi."
+    },
+    "faq": {
+      "title": "In breve",
+      "text": "QC Tech è uno studio web britannico con sede a Bishop's Stortford, che opera in Hertfordshire, Londra e Cambridge. I siti partono da €1.100, i portali da €11.900. Il preventivo è fissato per iscritto e non cambia se non cambia il perimetro. Una landing page richiede 1–2 settimane, un sito completo 4–8 settimane. Rispondiamo entro 48 ore lavorative."
+    }
   }
 }

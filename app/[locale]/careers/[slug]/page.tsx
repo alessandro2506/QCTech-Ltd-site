@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowLeft } from "lucide-react";
 import { siteConfig } from "@/app.config";
 import { CareersApplyForm } from "@/components/careers-apply-form";
+import { IntroducerCommission } from "@/components/introducer-commission";
 import { Link, redirect } from "@/i18n/routing";
 import {
   CAREER_JOBS,
@@ -38,8 +39,8 @@ export async function generateMetadata({
   const enPath = jobPath("en", found.job.content.en.slug);
 
   return {
-    title: `${c.title} | ${t("jobDescriptionSuffix")}`,
-    description: c.subtitle,
+    title: c.metaTitle ?? `${c.title} | ${t("jobDescriptionSuffix")}`,
+    description: c.metaDescription ?? c.subtitle,
     alternates: {
       canonical: `${siteConfig.url}${jobPath(loc, c.slug)}`,
       languages: {
@@ -150,6 +151,17 @@ export default async function CareerJobPage({ params }: PageProps) {
                     {p}
                   </p>
                 ))
+              ) : s.kind === "commission" ? (
+                <>
+                  <div className="mt-4">
+                    <IntroducerCommission />
+                  </div>
+                  <ul className="mt-5 list-disc space-y-2 pl-5 leading-relaxed text-[var(--light-text)]">
+                    {s.items.map((it) => (
+                      <li key={it.slice(0, 32)}>{it}</li>
+                    ))}
+                  </ul>
+                </>
               ) : (
                 <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-[var(--light-text)]">
                   {s.items.map((it) => (
@@ -160,6 +172,23 @@ export default async function CareerJobPage({ params }: PageProps) {
             </section>
           ))}
         </div>
+
+        {job.id === "introducer" ? (
+          <aside className="mt-10 rounded-2xl border border-[var(--light-border)] bg-[var(--light-surface)] p-5 sm:p-6">
+            <h2 className="text-base font-bold text-[var(--light-emphasis)]">
+              {t("job.rulesLinkTitle")}
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed text-[var(--light-text-muted)]">
+              {t("job.rulesLinkBody")}
+            </p>
+            <Link
+              href="/client-introducer"
+              className="mt-3 inline-flex text-sm font-semibold text-[var(--light-primary)] underline"
+            >
+              {t("job.rulesLinkCta")}
+            </Link>
+          </aside>
+        ) : null}
 
         <p className="mt-10 text-sm italic text-[var(--light-text-muted)]">
           {c.closing}

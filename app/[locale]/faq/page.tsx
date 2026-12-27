@@ -4,6 +4,7 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import { FaqAccordion } from "@/components/faq-accordion";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
+import { InBrief } from "@/components/in-brief";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -12,8 +13,10 @@ export async function generateMetadata({
 }: PageProps): Promise<Metadata> {
   const { locale } = await params;
   const loc = locale as "it" | "en";
+  const t = await getTranslations({ locale, namespace: "FAQ" });
   return {
-    title: "FAQ",
+    title: t("metaTitle"),
+    description: t("metaDescription"),
     alternates: buildAlternates("/faq", loc),
     openGraph: {
       images: OG_IMAGES,
@@ -39,6 +42,21 @@ export default async function FAQPage() {
         intro={tc("faqIntro")}
         chips={tc.raw("faq") as string[]}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: items.map((item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: { "@type": "Answer", text: item.answer },
+            })),
+          }),
+        }}
+      />
+      <InBrief variant="faq" />
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
         <div className="mt-4">
           <FaqAccordion items={items} />

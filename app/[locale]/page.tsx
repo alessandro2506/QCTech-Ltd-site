@@ -11,6 +11,7 @@ import { HomeFinalCta } from "@/components/home-final-cta";
 import { HomeProducts } from "@/components/home-products";
 import { HomePaths } from "@/components/home-paths";
 import { HomeSectors } from "@/components/home-sectors";
+import { InBrief } from "@/components/in-brief";
 import { buildAlternates, OG_IMAGES } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -37,6 +38,7 @@ export default async function HomePage() {
     <>
       <HeroHome />
       <HomeStrip />
+      <InBrief variant="home" />
       <HomePaths />
       <HomeSectors />
       <HomeMethod />

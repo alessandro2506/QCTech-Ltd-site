@@ -1,11 +1,21 @@
 import { siteConfig } from "@/app.config";
 
+/** Prezzi di partenza pubblici (sterline, IVA esclusa), allineati a Pricing. Welcome è condizionata ai primi 50 clienti. */
+const OFFERS = [
+  { from: 480, en: "Welcome offer: website for professionals and micro-businesses (first 50 clients, conditions apply)", it: "Offerta Welcome: sito per professionisti e microimprese (primi 50 clienti, con condizioni)" },
+  { from: 900, en: "Landing page", it: "Landing page" },
+  { from: 1200, en: "Brochure website", it: "Sito vetrina" },
+  { from: 2800, en: "Brochure Pro website for structured SMEs", it: "Sito Vetrina Pro per PMI strutturate" },
+  { from: 8000, en: "Corporate website", it: "Sito corporate" },
+  { from: 10000, en: "Client portal, web app and workflow automation", it: "Portale clienti, web app e automazione dei flussi" },
+] as const;
+
 export function SchemaOrg({ locale }: { locale: string }) {
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["Organization", "LocalBusiness"],
+        "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
         "@id": "https://www.qc-tech.co.uk/#organization",
         name: "QC Tech",
         legalName: "Quantum Code Technologies Ltd",
@@ -46,6 +56,26 @@ export function SchemaOrg({ locale }: { locale: string }) {
           "Digital Marketing",
         ],
         priceRange: "££",
+        knowsLanguage: ["en-GB", "it-IT"],
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: locale === "it" ? "Servizi e prezzi di partenza (sterline, IVA esclusa)" : "Services and starting prices (pounds sterling, excluding VAT)",
+          itemListElement: OFFERS.map((o) => ({
+            "@type": "Offer",
+            priceSpecification: {
+              "@type": "PriceSpecification",
+              minPrice: o.from,
+              priceCurrency: "GBP",
+              valueAddedTaxIncluded: false,
+            },
+            itemOffered: {
+              "@type": "Service",
+              name: locale === "it" ? o.it : o.en,
+              provider: { "@id": "https://www.qc-tech.co.uk/#organization" },
+              areaServed: ["Hertfordshire", "London", "Cambridge", "Italy"],
+            },
+          })),
+        },
       },
       {
         "@type": "WebSite",
@@ -54,63 +84,6 @@ export function SchemaOrg({ locale }: { locale: string }) {
         name: "QC Tech",
         publisher: { "@id": "https://www.qc-tech.co.uk/#organization" },
         inLanguage: ["en-GB", "it-IT"],
-      },
-      {
-        "@type": "FAQPage",
-        mainEntity:
-          locale === "it"
-            ? [
-                {
-                  "@type": "Question",
-                  name: "Quanto costa un sito web?",
-                  acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "Le landing page partono da €1.100. L'offerta Welcome è €490 per i primi 50 clienti, insieme al piano di manutenzione Basic (minimo 24 mesi) e con un ambito selezionato. Fuori dall'offerta, i siti vetrina partono da €1.400, la Vetrina Pro da €3.300 e i siti corporate da €9.500. Web app e portali partono da €11.900. Ogni progetto riceve un preventivo personalizzato.",
-                  },
-                },
-                {
-                  "@type": "Question",
-                  name: "Lavorate con aziende italiane?",
-                  acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "Sì. Operiamo sia in UK che in Italia, con gestione di contenuti IT e EN, conformità GDPR e fatturazione in GBP ed EUR.",
-                  },
-                },
-                {
-                  "@type": "Question",
-                  name: "Cos'è l'audit gratuito del sito?",
-                  acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "L'audit gratuito è un'analisi del tuo sito attuale, che richiedi dal modulo nella pagina Audit gratuito. Entro 48 ore lavorative ti inviamo un breve video e un riepilogo scritto su cosa impedisce le conversioni, senza impegno.",
-                  },
-                },
-              ]
-            : [
-                {
-                  "@type": "Question",
-                  name: "How much does a website cost?",
-                  acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "Landing pages start from £900. Our Welcome offer is £480 for the first 50 clients, together with the Basic maintenance plan (minimum 24 months) and a selected scope. Outside the offer, brochure sites start from £1,200, Brochure Pro from £2,800 and corporate sites from £8,000. Web apps and portals start from £10,000. Every project gets a personalised quote.",
-                  },
-                },
-                {
-                  "@type": "Question",
-                  name: "Do you work with Italian companies?",
-                  acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "Yes. We operate across both UK and Italy, handling IT and EN content, GDPR compliance, and billing in both GBP and EUR.",
-                  },
-                },
-                {
-                  "@type": "Question",
-                  name: "What is a free site audit?",
-                  acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "The free website audit is a review of your current site, requested through the form on our free audit page. Within 48 working hours we send you a short video walkthrough and a written summary of what is stopping conversions, with no obligation.",
-                  },
-                },
-              ],
       },
     ],
   };
