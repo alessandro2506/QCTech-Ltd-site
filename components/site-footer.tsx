@@ -26,7 +26,7 @@ export function SiteFooter() {
           </div>
         </div>
         <nav className="site-footer-nav" aria-label={tf("navLabel")}>
-          <ul>
+          <ul className="site-footer-nav-primary">
             {primaryNavRoutes.map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className={linkCls}>
@@ -48,16 +48,16 @@ export function SiteFooter() {
                 {tf("careers")}
               </Link>
             </li>
-            <li className="site-footer-lang">
-              <Link href="/" locale="it" className={`${linkCls}${locale === "it" ? " font-bold text-[var(--light-primary)]" : ""}`}>
-                {t("langIt")}
-              </Link>
-              <span aria-hidden className="text-[var(--light-border)]">/</span>
-              <Link href="/" locale="en" className={`${linkCls}${locale === "en" ? " font-bold text-[var(--light-primary)]" : ""}`}>
-                {t("langEn")}
-              </Link>
-            </li>
           </ul>
+          <div className="site-footer-lang">
+            <Link href="/" locale="it" className={`${linkCls}${locale === "it" ? " font-bold text-[var(--light-primary)]" : ""}`}>
+              {t("langIt")}
+            </Link>
+            <span aria-hidden className="text-[var(--light-border)]">/</span>
+            <Link href="/" locale="en" className={`${linkCls}${locale === "en" ? " font-bold text-[var(--light-primary)]" : ""}`}>
+              {t("langEn")}
+            </Link>
+          </div>
         </nav>
         <ul className="site-footer-contact">
           <li>
